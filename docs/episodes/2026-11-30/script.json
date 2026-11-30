@@ -1,0 +1,412 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, november harmincadika, hétfő. Noémi vagyok, és itt van velem Tamás, az elemzőnk. Ma kicsit később jelentkezünk, de a hétvége bőven hozott témát: hitelminősítők, rekord minimálbér, Európa első kvantumtörvénye és egy újabb amerikai vámhullám."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! Egy mondatban: Magyarország megítélése a piacokon gyorsan javul, a világkereskedelem viszont januárra újabb vámháború felé tart, a technológiában pedig a szuverenitás lett a pénz fő iránytűje."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Milyen hetet zárt a Wall Street?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A legjobbat hat hónap óta. A rövidített pénteki napon az S&P 500 egy egész hat tized százalékot emelkedett, és a héten öt egész hat tizedet, az Nvidia egy hét alatt húsz százalékot ment. Ennek ellenére a november mínuszban zárhat, a Nasdaq nagyjából öt százalékkal. Hétfő reggel Ázsia folytatta, a koreai Kospi közel öt százalékot emelkedett."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "És a kamatok?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A piac szinte biztosra veszi, hogy az amerikai jegybank december kilencedikén emel. A tízéves hozam négy egész kilencvenhárom századra nőtt, a dollár tizenkilenc hónapos csúcs közelében van. Az olaj közben enged: az OPEC plusz vasárnap nem döntött a jövő évi kvótákról, a Brent kilencvenöt dollár körül jár. Az arany háromezer-hétszáz dollár közelében, a bitcoin hatvanezer körül."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Technológia. A Black Friday mindig fontos jelzés, de idén van egy új szál."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Igen. Az Adobe szerint az amerikaiak tizenhárom egész egy tized milliárd dollárt költöttek online, tizenegy százalékkal többet, mint tavaly. A meglepetés az, hogy a chatbotokból és mesterséges intelligenciás keresőkből érkező forgalom megduplázódott, és ezek a vásárlók hatvannyolc százalékkal jobban konvertáltak. Egy webshopnak tehát ma már nem csak a Google-re kell optimalizálnia, hanem arra is, hogy egy AI-asszisztens ajánlja a termékét."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Volt egy nyugtalanító hír is a titkosításról."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Huszonegy kriptográfus megalakított egy incidenskezelő csoportot, mert pletykák keringenek arról, hogy élvonalbeli AI-laborok áttörést értek el a titkosítás feltörésében. Ezt senki nem erősítette meg, a Coinbase szerint nincs jele közvetlen fenyegetésnek. De a szakma már felkészül, és ez a vállalatoknak is jelzés: a kvantumbiztos titkosításra való átállást érdemes most megtervezni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És a chipek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Az USA vámmal fenyegeti Dél-Koreát, mert szerinte a Samsung és az SK hynix állami támogatásai túlkapacitást okoznak a memóriachipeknél: tizenöt, rossz esetben huszonöt százalékos vámról van szó. Mivel a memória az AI-szerverek szűk keresztmetszete, ez drágíthatja az egész AI-infrastruktúrát. Az Nvidia közben a The Information szerint elkéri a GPU-felhőktől az ügyfeleik listáját, mielőtt chipet oszt, ami versenyjogi kérdéseket vet fel."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Musk-hírek nélkül nincs hét."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A Wall Street Journal szerint a SpaceX és a Tesla közel áll az összeolvadáshoz, akár év végéig bejelenthetik, és az uniós és a kínai hatóság is vizsgálhatja. Közben a Washington Post azt írta, hogy Irán a háború elején a Starlinket is használta amerikai erők ellen, amit a SpaceX hamisnak nevezett. Ma kezdődik az Amazon felhőkonferenciája is, a fő téma az AI-ügynökök, a vezérigazgatói előadás kedden fél hatkor lesz magyar idő szerint."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Mit vigyen ebből haza egy kisvállalkozó?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Két dolgot. Az egyik, hogy a mesterséges intelligencia átrendezi, honnan jönnek a vásárlók: aki terméket árul, annak a strukturált termékadat, a kérdés-válasz típusú tartalom és a vásárlói értékelések most többet érnek, mint valaha. A másik, hogy az AI-infrastruktúra minden eleme, a memóriachip, a grafikus processzor és a tréningadat is geopolitikai fegyverré vált. Ez az árakban és a szállítási időkben is meg fog látszani, ezért az informatikai beszerzéseket érdemes előre tervezni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotok. Megint az autóipar a főszereplő?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Igen. A Volvo a genti gyárában kezdte betanítani a Hexagon AEON robotjait, 2027 közepére éles üzemet terveznek. A kínai Xpeng januárban indítja az IRON tömeggyártását, a soron két és fél percenként készül el egy robot, Európába a második félévben jönnének. A Tesla pedig céget jegyeztetett be egy német fogaskerékgyártó, az EMAG székhelyén. Musk szerint épp a precíziós fogaskerekek az Optimus gyenge pontja."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "És az árak?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Már nyilvánosak, legalábbis a kínaiaknál. Az AgiBot humanoidjai harmincezer dollártól kaphatók Amerikában, a cég szerint a globális piac harmincöt százaléka az övék. Musk közben azt mondta, hogy a Tesla legjobb új chipje, az AI5 a robotba kerül, nem az autókba. A közös nevező: minden idővonal 2027-re esik, és a hardver, a fogaskerék, az aktuátor és a memória a szűk keresztmetszet. Ez a magyar autóipari beszállítóknak is lehetőség."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Mennyire reálisak ezek a dátumok?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Óvatosan kezelném őket. A humanoidgyártók eddig rendre csúsztak, és az élő bemutatókon is akadnak hibák: az Xpeng bemutatóján például a beszélgető mesterséges intelligencia tévedett. De az, hogy a gyárak már betanítási programot indítanak, komolyabb jel, mint a puszta bejelentés."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Van magyar hír is."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Van, és jelképes. Magyarország csatlakozott az Europe Startup Nations Alliance-hoz, Tanács Zoltán miniszter írta alá. Ezzel mind a huszonhét uniós tagállam tag, 2021-ben még mi maradtunk ki egyedül. Ez nem hoz közvetlenül pénzt, de részt veszünk az uniós szabályok kidolgozásában, például a munkavállalói opciók adózásában és a startupvízumban. A Kifli pedig nyilvánosságra hozta a számait: hetvenhárom milliárd forint bevétel, a működés nyereséges, a beruházások miatt viszont veszteséges, és holnaptól Egerben is elérhető."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Volt egy figyelmeztető bukás is."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Bezár az indiai Rocket, a Lovable és a Replit vetélytársa. A befektetők visszaléptek egy negyven-ötvenmillió dolláros körből, mert az átvilágítás szerint a bemutatott hatvanmillió dolláros éves ismétlődő bevétel helyett csak néhány millió volt valódi. A cég vitatja ezt. A tanulság egy kezdő alapítónak: a számok hitelessége és a kulcsember-kockázat ma döntő. Európában közben a pénz a védelem, a deeptech és a hitelfinanszírozás felé megy, a régióban Lengyelország vezet, magyar ügylet a héten nem volt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Volt még érdekes kör?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Az indiai Astrobase hetvenötmillió dollárt gyűjtött újrahasznosítható rakétákra, és a befektetők között az abu-dzabi szuverén alap egyik leánycége is ott van. Ez is azt mutatja, hogy a geopolitikához kötődő technológiákra, mint az űr, a védelem vagy a chipek, most könnyebb pénzt szerezni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum. Brüsszel törvényt hozna."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Az Európai Bizottság benyújtotta az első uniós kvantumtörvényt, és mellé egy legfeljebb ötvenmilliárd eurós szuverén technológiai tőkealapot javasolt. A cél, hogy az európai kvantumcégek európaiak maradjanak, és állami megrendelést is kapjanak. Az iparág szerint 2028-ban léphet hatályba. Közben a Bank of England arra kéri a bankokat, hogy a tervezettnél gyorsabban álljanak át kvantumbiztos titkosításra, és az Ethereum is lecserélné az aláírásait."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "És a pénz?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Az állam egyre inkább befektetőként lép fel: a Diraq harmincnyolcmillió dolláros amerikai támogatást kapott, az ír Equal1 akár harmincmillió eurós uniós tőkét. Az unió negyvenhét és félmillió eurót ad egy európai kvantuminternet-prototípusra, a finn IQM pedig egy szöuli adatközpontba szállít gépet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Ez egy magyar cégnek mit jelent?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Leginkább azt, hogy a kvantumbiztos titkosítás már nem tudományos téma, hanem beszerzési és megfelelési kérdés. Aki bankoknak, közműveknek vagy közszférának szállít, arra hamarosan rákérdeznek. Az első lépés egyszerű és olcsó: egy leltár arról, hol és milyen titkosítást használ a cég, és melyik beszállítója mit használ."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Jöjjön Magyarország. Péntek este jó hír jött."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Az S&P megerősítette a BBB mínusz besorolást, és a kilátást negatívról stabilra javította, egy héttel a Moody's hasonló döntése után. Az indok a felszabaduló uniós pénz és az intézményi reform. A forint erre a hírre és a jobb hangulatra háromszázhetven alá erősödött. Pénteken a Fitch következik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "És a minimálbér?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Rekordot hoz. Januártól a bruttó minimálbér hét és fél százalékkal háromszáznegyvenhétezer forintra nő, de az adókedvezmény miatt a nettó tizenhét százalékkal, havonta közel harminchétezer forinttal emelkedik. A munkáltatónak tehát hét és fél százalékkal nő a költsége, a különbséget az állam állja. Közben Brüsszel szigorítaná a túlzottdeficit-eljárást, Kármán András pénzügyminiszter jövőre ezermilliárdos megtakarítást ígér. Egy gyakorlati hír is van: januártól a vállalkozások részkapacitással is csatlakozhatnak az áramhálózatra, ha a teljes kapacitásra évekig kellene várniuk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Paksról is jött hír."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A Roszatom egyik vezetője szerint a kormánynak nincs jogalapja felmondani a Paks II-szerződést, felmondás esetén kártérítés járna, és magyar beszállítók százai maradnának megrendelés nélkül. A kormány év végéig dönt. Kedden pedig az osztrák gazdasági miniszter huszonhat cégvezetővel érkezik Budapestre Kapitány Istvánhoz, mert vonzza őket a felszabaduló, több mint tizenhatmilliárd eurónyi uniós pénz. A magyar kisvállalkozásoknak ez alvállalkozói megrendeléseket hozhat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Spanyolországban a Néppárt nyert, és a szélsőjobboldali Voxszal együtt többséget szerezhet. Franciaország kilátását az S&P negatívra rontotta a költségvetési válság miatt, vagyis egy hétvégén javult a magyar és romlott a francia megítélés. Az Európai Központi Bank élére Pablo Hernández de Cos lehet Lagarde utódja, és a Kormányzótanácsban már decemberi kamatemelést is sürgetnek. Szombat óta pedig érvényes az Euro 7 szabvány, amely először szabályozza a fékport, és tartóssági garanciát ír elő az autóakkumulátorokra."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Ez a magyar autóiparnak fontos."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Nagyon. Az akkumulátornak nyolc év vagy százhatvanezer kilométer után is meg kell tartania kapacitása hetvenkét százalékát, ami minőségi elvárás a magyarországi cellagyárak felé, és piacot nyit a fék- és szűrőtechnológiai beszállítóknak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az Egyesült Államok."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az amerikai kereskedelmi képviselet tizennégy gazdaság, köztük az EU és Kína ellen javasolt legfeljebb húsz százalékos új vámokat, legkorábban januártól. Az EU elutasítja a vádakat, és a megállapodott tizenöt százalékos plafont kéri. A harmadik negyedéves amerikai növekedést négy egész három tizedre javították, Trump vizsgálatot követel, mert szerinte szándékosan becsülték alá."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "És India?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Trump megdicsérte Modit és az indiai gazdaságot, pedig tavaly még halottnak nevezte. Washington tehát Indiát közelíti, miközben az EU-t és Kínát vámokkal fenyegeti."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Peking pénteken piactámogatást ígért, a kínai részvények közel négy százalékot emelkedtek, a Morgan Stanley szerint elérték a mélypontot. A gyár viszont gyenge: a feldolgozóipari index ötven alatt maradt. A vámfegyverszünet az Egyesült Államokkal január tizedikén jár le."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Mi a helyzet a tárgyalásokkal?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Peking bírálja az új amerikai vámterveket, de az elemzők szerint a tárgyalások mennek tovább. A kétoldalú, harmincmilliárd dolláros vámcsökkentési megállapodás mentesülne az új vámok alól."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Röviden a világpolitika."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "A Kreml még idén új háromoldalú ukrajnai tárgyalást vár, a fő vitapont továbbra is a Donbasz. Izrael szerint Irán vegyi fegyvereket fejleszt, és a CBS szerint újabb amerikai–izraeli csapás is szóba került. Ez az olajár legnagyobb kockázata."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Tehát az energiaárak továbbra is a geopolitikán múlnak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Igen: egy ukrajnai áttörés lefelé, egy újabb iráni csapás felfelé lökheti az olajat, és ezzel az inflációt is."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "És a pályázatok, Tamás. Mi a legsürgősebb?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Ma éjfélig lehet jelentkezni a Startup Hungary AI Builders Hackathonjára, amelyet december negyedike és hatodika között rendeznek Budapesten. Ötletfázisú csapatok és egyéni alkotók is jöhetnek, a díjalap tízezer euró, tulajdonrész nélkül, és csak egy online regisztráció kell. Kutatóknak a Frontier Fellowship a belépő: háromhónapos, ingyenes, mentorált program, december tizenegyedikéig, kész ötlet nélkül is. A szabadalmi támogatás, az IPARJOG utolsó határideje december tizennyolcadika."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "És nagyobb pénz?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Január ötödikén nyílik a tizenötmilliárd forintos Life Sciences Catalyst egészségipari kutatásra, ide konzorciumot érdemes már decemberben szervezni. Nő vezette startupoknak holnap délután ötig adható be az uniós női innovátor-díj, a Women TechEU pedig hetvenötezer eurót ad, a teljes pályázat határideje január tizennegyedike. Az Európai Innovációs Tanács jövő évi programja egyszerűbb belépést hoz: rövid, tízoldalas első kör és konzorcium nélküli pályázás."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Mit posztoltak a hétvégén a kormány tagjai, amit egy vállalkozónak érdemes tudni?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Új pályázati kiírást egyikük sem jelentett be, de van miről beszélni. Tanács Zoltán miniszter azt írta, hogy támogatják a Debreceni Egyetem kérelmét az ország első önálló mesterségesintelligencia-alapszakjára, ami hosszabb távon több hazai szakembert hozhat. Kapitány István gazdasági miniszter a hitelminősítők döntéseit fontos visszajelzésnek nevezte, de szerinte a valódi mérce a vállalkozások fejlődése és az új beruházások lesznek. Magyar Péter miniszterelnök hétvégi posztjai politikai üzenetek voltak, hétfőn pedig arról írt, hogy Nagy Ervin felajánlott lemondásáról a független színházak hárommilliárdos támogatásának vitatott kiosztása miatt még nem döntött."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Kössük össze a szálakat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az első szál a forint: a hitelminősítők javítanak, de a Fed és talán az Európai Központi Bank is emel, itthon pedig kamatcsökkentést várnak, ez fékezheti a forint erősödését. A második a vámhullám: januárban az EU, Kína és Korea is új amerikai vámokat kaphat, és az ellátási láncok India és Délkelet-Ázsia felé tolódnak. A harmadik a szuverenitás: kvantumtörvény, védelmi startupok, állami tőke a chipekben, a pénz oda megy, ahol a technológia geopolitikai kérdés."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "És a lehetőségek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Aki AI-val épít valamit, ma éjfélig jelentkezhet a hackathonra. A webshopoknak érdemes az AI-ajánlásokra optimalizálni, mert ott jönnek a legjobban vásárló ügyfelek. Akinek áramcsatlakozásra kell várnia, januártól részkapacitással indulhat. Aki eurós bevételt kap, a háromszázhetven alatti árfolyamot fedezésre használhatja. A kockázat: az MNB gyors kamatcsökkentése gyengítheti a forintot, és egy vámháború felboríthatja a terveket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért bele a mai adásba. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Jó hetet!"
+  }
+ ]
+}

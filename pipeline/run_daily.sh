@@ -25,8 +25,14 @@ exec >>"$LOG" 2>&1
 notify() { osascript -e "display notification \"$1\" with title \"Reggeli Brief\"" >/dev/null 2>&1; }
 echo "=== $(date '+%F %T') start $DATE"
 
-# wait up to 10 minutes for the network after wake
-for i in {1..40}; do curl -sfI https://github.com >/dev/null && break; sleep 15; done
+# wait up to 2 minutes for the network after wake; without it, exit without using up an attempt
+# (the LaunchAgent fires again on the next network change, see WatchPaths in the plist)
+NET=0
+for i in {1..8}; do
+  curl -sfI https://github.com >/dev/null && curl -sI https://api.anthropic.com >/dev/null && { NET=1; break; }
+  sleep 15
+done
+[ "$NET" = 1 ] || { echo "no network yet, waiting for the next connection"; exit 0; }
 
 cd "$PROJ" || exit 1
 git pull --rebase --autostash -q origin main || echo "git pull failed"
@@ -48,6 +54,7 @@ export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=2400000
 caffeinate -i -s "$CLAUDE" -p "$(cat pipeline/DAILY_PROMPT.md)
 
 DATE=$DATE" \
+  --model claude-opus-5-5 \
   --permission-mode acceptEdits \
   --allowedTools "Agent WebSearch WebFetch Read Write Edit Glob Grep Bash" \
   --max-turns 300 < /dev/null
