@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Reggeli Brief – daily runner, started by the LaunchAgent hu.reggelibrief.daily
-# (at login/wake, every 15 min, and weekdays 05:45). Does real work at most once per weekday, after 05:00.
+# (at login/wake, every 15 min, on network change, and weekdays 02:30). Does real work at most once per weekday, after 02:00.
 set -u
 PROJ="$HOME/Claude/reggeli-brief"
 STATE="$PROJ/.state"
@@ -10,7 +10,7 @@ DOW=$(TZ=Europe/Budapest date +%u)
 HOUR=$(TZ=Europe/Budapest date +%H)
 
 [ "$DOW" -le 5 ] || exit 0
-[ "$HOUR" -ge 5 ] || exit 0
+[ "$HOUR" -ge 2 ] || exit 0
 mkdir -p "$STATE"
 [ -f "$STATE/done-$DATE" ] && exit 0
 

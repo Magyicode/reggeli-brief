@@ -1,6 +1,6 @@
 # Reggeli Brief – napi rutin (ütemezett Claude-ügynök)
 
-Ez a fájl az ütemezett ügynök utasítása. Hétköznap 05:30-kor (Europe/Budapest) fut, a repó gyökerében.
+Ez a fájl az ütemezett ügynök utasítása. Hétköznap 02:30-kor (Europe/Budapest) fut, a repó gyökerében; az adásnak reggelre kell elkészülnie.
 Cél: 07:00-ra kész legyen a napi adás a PWA-ban.
 
 ## 0. Időablak
