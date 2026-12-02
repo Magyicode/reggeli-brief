@@ -1,0 +1,436 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, itt a Reggeli Brief, december másodika, szerda. Noémi vagyok, és velem van Tamás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Sziasztok! Ma az Nvidia vezérigazgatója a Kongresszus előtt, az Amazon első nyílt modellje és az OpenAI elszálló költései a tech oldalon. Itthon december nyolcadikán megszűnik az árrésstop, Európában lassult az infláció, a Hormuzi-szorosnál pedig aknák miatt megint drágult az olaj."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kedden visszapattant a Wall Street: az S&P 500 nyolc tized százalékot, a Nasdaq egy egész három tizedet emelkedett, az Nvidia vezetésével. Szerda reggel viszont gyengülnek a határidős indexek, a Marvell csalódást keltő előrejelzése és az Nvidia-ügy miatt. Az olaj négy egész nyolc tized százalékot ugrott, a Brent kilencvenöt dollár körül jár. Az amerikai tízéves hozam öt százalék felett van, a dollár erős, az arany és a Bitcoin gyenge. Az euró háromszázhatvankilenc forint körül áll."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Mit jelent a drágább olaj egy hazai cégnek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Rövid távon drágább üzemanyagot és fuvart, hosszabb távon pedig azt, hogy az európai jegybank nehezebben enyhít. Novemberben még tizenkilenc százalékot esett az olaj, most egyetlen nap alatt jött vissza közel öt. Ilyen kilengéseknél a fix áras energiaszerződés biztonságot ad."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Tech. Mi történt Jensen Huang meghallgatásán?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Az Nvidia vezérigazgatójának arról kellett számot adnia, hogy a szingapúri Megaspeed nevű partneren keresztül eljutottak-e chipek Kínába. Írásos nyilatkozatában azt állította, hogy a cég betartotta a szabályokat. Egy republikánus bizottsági elnök szándékos vaksággal vádolta, egy demokrata képviselő pedig azt mondja, Huang eskü alatt elismerte, hogy egyes chipek Kínába kerültek. A New York Times szerint több mint nyolcszázmillió dollárnyi chip jutott a Megaspeedhez azután, hogy tiltólistára került."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És a Fehér Ház?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Trump megdicsérte Huangot, és azt mondta, hagyni kell, hogy visszatérjen az üzlethez, a kereskedelmi miniszter viszont a Szenátus előtt fog tanúskodni. Ez azért fontos, mert az Nvidia a legnagyobb súlyú részvény az AI-kereskedésben: egy szigorúbb exportszabály az egész szektort megmozgatná."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Az Amazon közben kiadta első nyílt modelljét."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Igen, a neve Ergo, egybillió-egyszázmilliárd paraméteres, és hosszabb, önállóan végrehajtott feladatokra készült. A lényeg, hogy a cégek letölthetik és a saját gépeiken futtathatják, így az adataik nem hagyják el a házat. Az Amazon saját Trainium chipjén nagyon gyors, és mellé egy Greenlight nevű szolgáltatást is bemutatott, amely matematikai logikával megállítja az AI-ügynököt, ha az üzleti szabályt sértene. Közben az AWS 2028 végéig további kétmillió Nvidia-grafikus processzort telepít."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És az OpenAI pénzügyei?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A The Information szerint az OpenAI idén negyvenötmilliárd dollárt éget el, nyolcvan százalékkal többet a korábbi tervnél, miközben a bevétele harmincötmilliárd lehet, ez is több a vártnál. A Financial Times szerint a tőkebevonást húszmilliárdra szűkítették, egybillió-kétszázötvenmilliárdos értékelésen. A bevétel tehát nő, de a költés még gyorsabban."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Mit jelent mindez egy kezdő cégnek, amely AI-ra épít?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Jó hírt és figyelmeztetést. A jó hír, hogy a nyílt modellek és az árverseny olcsóbbá teszik az AI-t, és az ügyféladat házon belül tartható. A figyelmeztetés, hogy ha a legnagyobb szolgáltatók finanszírozása megbicsaklik, árak és feltételek változhatnak. Érdemes úgy építeni a terméket, hogy két modellszolgáltató között is át lehessen váltani."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Volt még valami az energiáról?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Igen, az amerikai képviselőház elfogadott egy engedélyezési reformot, amely szerint az adatközpontok többet fizetnek a hálózati áramért. Az Nvidia pedig Washingtonban amerikai gyártást és űrbe szánt AI-szervereket mutat be. Mindkettő azt mutatja, hogy az áram lett az AI-verseny szűk keresztmetszete."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. Hogyan reagált a piac a kínai exportszabályra?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Kedden az Unitree részvénye nyolc százalékot esett, a UBTech közel négyet. A december huszonkilencedikétől érvényes szabály a nagyobb lábas robotokat és a mozgásvezérlő szoftvert, a tanítóadatokat köti engedélyhez. A Citi szerint az Unitree bevételének negyven százaléka külföldről jön, tehát ez komoly kitettség."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "És a Tesla?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A Tesla megvenné egy német szerszámgépgyártó, az EMAG eszközeit, amelyek a robotízületekben használt precíziós hajtóművek gyártásához kellenek. A számok beszédesek: tavaly a világon nagyjából kétmillió-négyszázötvenezer ilyen hajtómű készült, a heti húszezer Optimus pedig évente tizennégymilliót igényelne. A szűk keresztmetszet tehát az alkatrész, és ez a magyar gépipari beszállítóknak is lehetőség."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Mikor jönnek a valódi bevetések?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Az Xpeng januártól két és fél percenként gyártana egy humanoidot, a Volvo a genti gyárában tanítja a Hexagon robotjait, 2027 közepi éles gyártással. A lengyel–amerikai Lute pedig húszmillió dollárt gyűjtött tapintásalapú robotmodellekre, tehát közép-európai csapat is kap pénzt a fizikai AI-ban."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Mit érdemes figyelni december huszonkilencedikéig?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Azt, hogyan értelmezik a kínai hatóságok a szoftver- és tanítóadat-szabályt, mert az a kétlábú humanoidokat is érintheti. Aki kínai robotot vagy alkatrészt tervez beszerezni, annak érdemes a szállítási határidőket és a szoftverfrissítések feltételeit most tisztázni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Van magyar hír?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Kettő is. Magyarország az unióban utolsóként csatlakozott az Európai Startup Nemzetek Szövetségéhez, Tanács Zoltán miniszter jelentette be. A szövetség szabványai a gyors cégalapításról, a munkavállalói részvényopcióról és a tőkéhez jutásról szólnak. Egyelőre szimbolikus lépés, a hatás azon múlik, mit ültet át belőle a kormány. Egy kezdő alapítónak a legkézzelfoghatóbb a munkavállalói részvényopció lenne, mert azzal tudna jó embereket megtartani, amikor még nincs pénze piaci fizetésre. A másik: az Oszkó Péter vezette O3 Partners öt egész hét tized millió eurót vont be, főleg lakossági befektetőktől, és a Budapesti Értéktőzsde Standard kategóriájába lépett."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "És Európában?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A berlini Planet A kétszázmillió eurós második alapot zárt, az Európai Beruházási Alap is beszállt, és a klímatechről tágabb alaptechnológiákra nyit. A Cenotian negyvennyolcmillió dolláros pre-seed kört zárt, ami rendkívül nagy, és az ipari automatizálást finanszírozná. Feltűnő, hogy egyre több a hitel és a nem hígító pénz: a francia MWM százötvenmillió dollárt, az Aries Global ötszázmilliót kapott ilyen formában."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Mit tanulhat ebből egy kezdő alapító?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A berlini Reonic negyvenmillió eurót kapott egy olyan rendszerre, amely napelem- és hőszivattyú-telepítők árajánlatait és papírmunkáját végzi AI-ügynökökkel. Ez a recept: egy hagyományos szakma unalmas, ismétlődő munkáját kell automatizálni, ott van fizető ügyfél. Négyezer-ötszáz telepítő már használja."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "A francia Quandela százharmincmillió eurót gyűjtött, a francia állami befektetési bank és az uniós innovációs alap is beszállt, és 2029-re hibatűrő gépet ígér. Az európai szuperszámítógép-ügynökség tizenhat kvantum-startupot választott ki egy négymillió eurós versenyre: öt francia, négy német, magyar egy sem. Ez elég látványos hiány."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "És az Nvidia itt is ott van?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Ott: az Infleqtion atomalapú kvantumgépe az Nvidia bostoni központjába kerül, egy szuperszámítógéphez kötve. Az Nvidia a kvantumgépek hibajavító agyaként pozicionálja magát."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "És a bankok?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "A Standard Chartered bővíti kvantumkutatását: hitelkockázati modelleknél tizennyolcszor kevesebb paraméterrel ért el jó eredményt, de maga a bank mondja, hogy ez részben kvantum ihlette, klasszikus gépen futó módszer, nem valódi kvantumelőny."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Volt egy titkosítási hír is."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Igen, és itt jelezzük az átláthatóság kedvéért, hogy ez az adás az Anthropic Claude modelljével készül. Az Anthropic közzétett egy olyan kvantumalgoritmust, amelyet egy belső AI-modell talált, és amely elméletben az új, kvantumbiztos titkosítási szabványokat támadná. A gyakorlatban viszont minden valós beállításnál sokkal lassabb az ismert módszereknél, ezért az ajánlás változatlan: folytatni kell az átállást a kvantumbiztos titkosításra."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Mi lesz az árrésstoppal?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "December nyolcadikán megszűnik, a terméklistákkal és a tájékoztatási kötelezettséggel együtt. A kormány a lassuló inflációval és az erősebb forinttal indokol. A kereskedők szerint a karácsonyi akciók maradnak, de januártól megint a láncok árazása dönt. A forint kedden kéthetes csúcsra erősödött, aztán visszaesett háromszázhatvankilenc környékére. Segít, hogy a KSH felfelé javította a harmadik negyedéves növekedést, és Kármán András pénzügyminiszter szerint az aszály sújtotta mezőgazdaság nélkül két és fél százalék lett volna az éves bővülés."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Van friss pénz a kisvállalkozásoknak?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Van, és ez a nap egyik leghasznosabb híre. A Magyar Fejlesztési Bank szerint a kamatmentes Ganz Ábrahám-hitelekből még nagyjából százkilencvenötmilliárd forint elérhető, a KKV Technológia Plusz hitel határideje pedig 2027 közepéig tolódik. Jön egy hatszáznegyvenötmilliárdos új csomag is, kkv-hitellel, kockázati tőkével és bérlakásprogrammal, de az már nem lesz nulla kamatú. A jegybank közben nagyobb tőkepuffert ír elő az MBH Banknak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "És az osztrák tárgyalás?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Kapitány István az osztrák gazdasági miniszterrel a visegrádi együttműködés Ausztriával való bővítéséről tárgyalt, energiáról, vasútról és egészségiparról. A legkényesebb téma a kiskereskedelmi különadó, amely miatt uniós eljárás is folyik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Az euróövezeti infláció novemberben három egész hét tized százalékra lassult, a vártnál jobban; az energia még mindig tizennyolc százalékkal drágább, mint egy éve. December elsejétől élnek a kínai hibridautókra vonatkozó kvóták, négy évre évi háromszázötvenezer darab, Peking megtorlással fenyeget. A Ford 2028-ban leállítja a kölni autógyártást, kétezer-háromszáz állás érintett, a kínai versenytársak autónként tízezer eurós költségelőnye miatt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "És a magyar AI-javaslat Brüsszelben?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Az uniós miniszterek megvitatták a magyar dokumentumot az AI feletti emberi kontrollról. Tanács Zoltán szerint minden tagállam támogatta, hogy Európa egy hangon lépjen fel, és saját számítási kapacitást építsen."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Ma még egy energiacsomag is jön."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "A Bizottság egy tervezet szerint ma mutatja be az olajellátás biztonságáról szóló új szabályokat, a tagállamoknak tartós válságra is tesztelniük kell a készleteiket. Egy friss jelentés szerint pedig, ha Európa megháromszorozza az AI-adatközpontjait, az hetvenhárommilliárd euró többletenergia-költséggel jár."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az Egyesült Államok."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az amerikai ipar erős: a beszerzésimenedzser-index ötvenöt egész négy tized, az árindex hetven felett van, és a válaszadók negyede a vámokat panaszolja. A piac szinte biztosra veszi a december kilencedikei kamatemelést, pénteken jön a munkaerőpiaci jelentés."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Ez minket miért érdekel?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Mert az amerikai kamatemelés erősíti a dollárt és drágítja a hiteleket világszerte. Az októberi állásajánlatok száma hét egész hetvennégy század millió volt, a vártnál több, tehát a munkaerőpiac nem hűl, és ez újabb emeléseket is valószínűbbé tesz."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kettős kép: a hivatalos ipari index ötven alatt van, a magáncégeké felette, de az exportrendelések négyhavi mélyponton vannak. Január tizedikén lejár az amerikai–kínai vámkönnyítés, ez a ritkaföldfémekre és alkatrészekre épülő gyártóknak kockázat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Olcsóbb lesz a kínai áru?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "A gyári árak esnek, tehát igen, de az unió kvótákkal és vámokkal védekezik, ahogy a hibridautóknál láttuk. Egy magyar beszerzőnek ez olcsóbb inputot, egy beszállítónak erősebb árversenyt jelent."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Röviden a világpolitika."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Oroszország súlyos csapást mért Kijevre, legalább hat halottal, éppen a biztonsági garanciákról szóló tárgyalások közben. Irán szerint három tanker aknára futott a Hormuzi-szorosnál, Trump pedig azt mondta, nincs szükség megállapodásra Teheránnal. Az OPEC+ közben a kvótákban sem tudott megegyezni, így az olajár ingadozása velünk marad. Irán gazdasága közben összeomlóban van, közel kilencven százalékos az infláció, ami a belső instabilitás kockázatát is növeli."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok, Tamás. Van új kiírás?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Új hazai startupkiírás nem jelent meg, de a nyitottak között van jó. A legjobb a kezdőknek a KKV Technológia Plusz: startupoknak legfeljebb ötvenmillió forint kamatmentes hitel, 2027 közepéig, és a budapesti keret szinte érintetlen. A Hiventures korai fázisú alapja folyamatosan fogad jelentkezőket. Aki márkát épít, péntekig beadhatja az uniós szellemitulajdon-hivatal kkv-alapjához a védjegytámogatást. December tizennyolcadikán zárul az innovatív kkv-knak szóló, harminc–százmillió forintos GINOP-pályázat, és várhatóan az IPARJOG szabadalmi támogatás is. Az uniós EIC Accelerator rövid pályázata bármikor beadható."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Mit posztoltak a politikusok?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Magyar Péter kedd este Facebook-videóban jelentette be, hogy a Forbes az Év Emberének választotta, és kommentekben vitázott a kulturális támogatásokról: azt írta, aki változást követel, javasoljon megoldást is, és egy átlátható pályázati rendszer felépítése hónapokig tart. A Forbes-interjúban állami garanciás Országépítési Alapot jelentett be, amelybe a lakosság is fektethetne, de részletek még nincsenek. Kapitány István Facebookon Orbán Viktornak válaszolt: szerinte az osztrák delegáció nem kiárusítás, Ausztria a második legnagyobb befektető, hetvennégyezer munkahellyel. Tanács Zoltán videóban számolt be a brüsszeli AI-vitáról. Konkrét új pályázatot egyikük sem jelentett be."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Kössük össze a szálakat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az első szál a kontroll: az Nvidia-ügy, az Amazon saját chipje és a kínai robotexport-szabály mind azt mutatja, hogy az AI teljes ellátási lánca geopolitikai kérdés lett. A második a pénz: a drágább olaj, a Fed-emelés és az öt százalék feletti dollárhozam nyomja a forintot, és ebben a környezetben szűnik meg az árrésstop. A harmadik az autóipar: kvóták, a Ford leépítése és a kínai költségelőny, miközben a magyar növekedést épp a járműgyártás húzza. A negyedik az energia: az adatközpontok áramszámlája Amerikában és Európában is nő, és ez hosszabb távon az AI-szolgáltatások árában is megjelenik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "És a lehetőségek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Egy kezdő cégnek most a kamatmentes KKV Technológia Plusz hitel a legolcsóbb pénz, és a védjegytámogatás is gyors, ha pénteken belül beadja. Ötletként a Reonic-modell: egy hagyományos szakma papírmunkáját automatizálni, nyílt modellel, hogy az ügyféladat házon belül maradjon. A kockázat: a nagyok gyorsan másolnak, és a decemberi kamatdöntések előtt érdemes átnézni a változó kamatú hiteleket és az energiaszerződéseket. Kivitelezőknek és energetikai tanácsadóknak pedig tavasszal a kétszázhetvenhárommilliárdos Wekerle Plusz felújítási program hozhat munkát, ha nem csúszik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért bele a mai adásba. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Holnap is jövünk!"
+  }
+ ]
+}
