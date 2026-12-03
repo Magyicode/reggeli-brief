@@ -50,7 +50,7 @@ echo $((TRIES + 1)) > "$STATE/tries-$DATE"
 
 notify "A mai adás készül (~20 perc)…"
 # print mode must keep waiting for the background research agents (default ceiling is 10 min)
-export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=2400000
+export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=5400000
 caffeinate -i -s "$CLAUDE" -p "$(cat pipeline/DAILY_PROMPT.md)
 
 DATE=$DATE" \
