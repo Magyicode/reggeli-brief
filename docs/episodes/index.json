@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-03",
+   "title": "Duplájára ugrott az áramár, pénteken Fitch, AI a saját szerveren",
+   "headline": "Két nap alatt több mint duplájára drágult a magyar nagykereskedelmi áram, a kormány 339 milliárd forint rezsitámogatást fizet ki, pénteken pedig a Fitch dönt Magyarországról. A tech oldalon az AWS az ügyfelek saját adatközpontjába viszi az Anthropic Claude modelljét, az Nvidia-ügy újabb vallomásokkal mélyül, a Wall Streeten pedig a Dow emelkedik, miközben a tech esik.",
+   "duration": 910.2
+  },
+  {
    "date": "2026-12-02",
    "title": "Huang a Kongresszus előtt, Amazon nyílt modellje, vége az árrésstopnak",
    "headline": "Jensen Huang a Kongresszus előtt védte az Nvidiát a kínai chipelterelési ügyben, az Amazon kiadta első nyílt súlyú modelljét, az OpenAI idei pénzégetése pedig 45 milliárd dollárra nőhet. Az euróövezeti infláció 3,7%-ra lassult, itthon december 8-án megszűnik az árrésstop, a Hormuzi-szoros miatt pedig újra 95 dollár körül jár a Brent.",
