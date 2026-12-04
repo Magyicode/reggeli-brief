@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-04",
+   "title": "OpenAI-csalódás és titkosítási riadó rázza meg a piacokat",
+   "headline": "Egy WSJ-értesülés szerint az OpenAI bevétele két hónapja nem nő, erre éjjel összeomlott az AI-kereskedés: a Kospi öt, a Nikkei közel három százalékot esett, a Nasdaq határidős két százalék fölött van mínuszban. Közben az NSA és nyolc techóriás azonnali átállást sürget a kvantumbiztos titkosításra, mert MI-modellek elméleti rést találtak a mai szabványokban – a bitcoin két éves mélypontra zuhant. Itthon az Alkotmánybíróság több ponton megsemmisítette a vagyonvédelmi törvényt, és leváltják a versenyhivatal vezetőit.",
+   "duration": 936.9
+  },
+  {
    "date": "2026-12-03",
    "title": "Duplájára ugrott az áramár, pénteken Fitch, AI a saját szerveren",
    "headline": "Két nap alatt több mint duplájára drágult a magyar nagykereskedelmi áram, a kormány 339 milliárd forint rezsitámogatást fizet ki, pénteken pedig a Fitch dönt Magyarországról. A tech oldalon az AWS az ügyfelek saját adatközpontjába viszi az Anthropic Claude modelljét, az Nvidia-ügy újabb vallomásokkal mélyül, a Wall Streeten pedig a Dow emelkedik, miközben a tech esik.",
