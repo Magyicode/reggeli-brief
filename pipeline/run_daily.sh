@@ -21,6 +21,10 @@ if ! mkdir "$STATE/lock" 2>/dev/null; then
 fi
 trap 'rm -rf "$STATE/lock"' EXIT
 
+# keep the Mac awake for the whole run, from the first second (on battery the idle sleep is 1 minute,
+# and `caffeinate -s` only works on AC power; -i also works on battery). Ends when this script exits.
+caffeinate -i -w $$ &
+
 exec >>"$LOG" 2>&1
 notify() { osascript -e "display notification \"$1\" with title \"Reggeli Brief\"" >/dev/null 2>&1; }
 echo "=== $(date '+%F %T') start $DATE"
