@@ -1,0 +1,214 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, itt a Reggeli Brief, december hetedike, hétfő. Noémi vagyok, és itt van velem Tamás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Sziasztok! A hétvégén az Anthropic és az OpenAI közösen szólalt meg a titkosítás veszélyeiről, pénteken pedig meglepően gyenge amerikai munkaerőpiaci adat jött, ezért a Fed-hét nagy feszültséggel indul. Itthon a Fitch stabilra javította a kilátást, és holnap lejár az árrésstop."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a pénteki számmal. Tamás, mennyire volt rossz?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Nagyon meglepő. Novemberben hatezerrel csökkent a munkahelyek száma Amerikában, miközben nagyjából kilencvenezres növekedést vártak. A munkanélküliség ugyan négy egész egy tizedről négy százalékra esett, de csak azért, mert sokan kiléptek a munkaerőpiacról. A bérek három százalékkal nőnek, ez kétezer-huszonegy óta a leglassabb ütem. A piac erre a technológiai részvényeket adta el: a Nasdaq két egész négy tized, az S&P ötszáz közel másfél százalékot esett pénteken."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "És mégis emelni fog a Fed szerdán?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A határidős piac szerint szinte biztosan, negyed ponttal, négy és négy és negyed százalék közé. Ez a furcsa helyzet: gyengül a munkaerőpiac, de a maginfláció még három egész három tized százalék. Csütörtökön jön a novemberi infláció, három egész hét tizedet várnak. Hétfő hajnalban a Nasdaq határidős fél százalékkal lejjebb jár, az olaj pénteken másfél százalékot esett, a Brent kilencvenegy dollár körül van."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A devizapiacon pedig erős a dollár: az euró pénteken rövid időre egy egész nulla nyolc dollár alá, nagyjából húsz hónapos mélypontra esett. Az amerikai tízéves hozam öt egész két század százalék. A bitcoin közben ötvenezer dollár körül jár, öt nap alatt nagyjából tizennégy százalékot vesztett. Ez a titkosításról szóló hírekre és az általános kockázatkerülésre is érzékeny."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Jöjjön a tech, és rögtön egy átláthatósági megjegyzés: a Reggeli Brief Claude-modellel készül, ami az Anthropic terméke. Szombaton az Anthropic és az OpenAI ritka közös közleményt adott ki. Azt írják, hogy kiadatlan modelljeik tesztelésekor gyengeségeket találtak az interneten használt titkosításban. Szerintük ez most nem jelent közvetlen veszélyt, de a saját átállásukat a kvantumbiztos titkosításra több évről kétezer-huszonhét első felére hozzák előre. A módszereket nem teszik közzé."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Ez a pénteki hírünk folytatása, és még egy réteg rákerült. A Reuters szerint az NSA azt mérlegeli, hogy korlátozza az ilyen kutatást, és a Google-t, az OpenAI-t és az Anthropicot is megkérte, hogy szüneteltessék. Dario Amodei a Bloombergnek azt mondta: Amerika ne álljon meg, hacsak Kína nem csatlakozik. Ezek a cikkek fizetősek, mi csak az összefoglalójukat láttuk. A tanulság egy webshopos vállalkozónak is egyszerű: kérdezze meg a fizetési szolgáltatóját, mi a terve a kvantumbiztos átállásra."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Az Axios szerint a laborok azt is jelezték, hogy elég számítási kapacitással elvileg a mai titkosítás is feltörhető, és hogy az NSA olykor lassítja a modellkiadásokat. Ez új helyzet: a szabályozás nem törvényen, hanem szakhatósági nyomáson keresztül érkezik. Közben a pénzügyi oldalon is gyűlnek a felhők."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Igen, három adat ugyanabba az irányba mutat. A Bloomberg Intelligence negyven százalékkal vágta a neocloudok adatközpont-beruházási előrejelzését, egy egész huszonhét billió dollárról hétszázötvenöt milliárd körülire, mert szűk a pénz, az engedély és az áram. A SoftBank hitelkockázati felára kétezer-kilenc óta a legmagasabb, az OpenAI lassuló bevétele miatt. És egy harvardi tanulmány szerint az amerikai fogyasztók mindössze két egész kilenc tized százaléka fizet AI-szolgáltatásért, és egy év alatt nagy részük lemorzsolódik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Ugyanebben a tanulmányban van egy szám, ami minden kezdő vállalkozónak fontos: egy tíz százalékos áremelés a becslés szerint negyvenhat százalékkal csökkenti a keresletet. Vagyis az AI-funkcióért nem fizetnek szívesen. Érdekes adat még, hogy a cikk szerint állítólag az Anthropic egy dollár számítási költségre egy dollár hetvenhét centet keres, az OpenAI nagyjából hetven centet. Ide illik, hogy bezár az Anything nevű appépítő, amely egy éve még százmillió dolláros értékelésen gyűjtött pénzt. Az Apple kétszer kidobta az appot az App Store-ból. Aki ilyen eszközre épít, tartson exportálható mentést. Röviden még: a koreai LG Energy Solution kibertámadás miatt világszerte leállította gyárait, a brit kormány pedig nem akar új AI-törvényt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Még egy fontos elemzés a Bloomberg Intelligence-től: a legjobb amerikai és kínai modellek közti különbség szeptemberben mindössze három százalék volt, de jövőre újra nőhet a novemberi amerikai chipkorlátozások miatt. A Tencent már lassabb tanítást jelzett, a ByteDance brazíliai adatközpontjának hitele késik. A kínai válasz a hazai chipekre tervezett modell: a MiniMax M4 megjelenése után a cég részvénye egy hét alatt harminckét egész kilencvenhárom század százalékot emelkedett. A BI szerint viszont a kínai AI-ipar legalább kétezer-harmincig veszteséges marad."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotok. A hét intő története a Foundation nevű amerikai startupé. A vezérigazgató kirúgta a társalapítót, miután az elszámolást kért egy négy egész hat tized millió dolláros cégkölcsönről. A társalapító pert indított, a munkatársak nagy része nem kapott fizetést, a külső finanszírozás pedig mindössze tizenegymillió dollár. A vádak nem bizonyítottak, de jól mutatják: termék nélkül ez a szektor nagyon tőkeigényes."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A másik póluson a kereskedelmi valóság van. A japán Mitsubishi Estate a kínai AgiBot humanoidjait teszteli tokiói irodájában, lízingben: szállítanak, járőröznek, iratot adnak át, nagyjából négy órás üzemidővel. Közben kiderültek a kínai exportszabály részletei is: december huszonkilencedikétől például a legalább húsz kilométer per órás vagy hatvan centit ugró lábas robotok engedélykötelesek, és a nagy nyomatékú ízületi modulok is. Hogy miért ilyen szigorú Peking, arra jó példa, hogy a NORINCO bemutatott egy életnagyságú humanoid robotkatonát robbanóanyagot szállító robotfarkasokkal. A kínai ipari minisztérium közben etikai szabványt készít, amely tiltaná, hogy a robotok érzelmi függést alakítsanak ki. Az otthoni robotoknál pedig a Sunday robotja húsz otthonban ezernyolcszázhatvan ruhadarabot hajtogatott össze."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. A Crunchbase szerint novemberben ötvenmilliárd dollár ment startupokba világszerte, ennek háromnegyede AI-cégekbe, és tizenegy cég vitte el a felét. Az Anthropic tőzsdei bevezetése egymaga majdnem kétszer ennyit hozott."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Európában a Tech.eu szerint tizenegy egész kilenc tized milliárd euró jött novemberben, majdnem kétszer annyi, mint októberben, de az ügyletek száma kétszáznyolcvannyolcról kétszázhatvanhétre esett, és a hónap közel negyven százaléka egyetlen kör volt. Vagyis egy átlagos startupnak nem lett könnyebb. Védelmi techben az észt–amerikai Sky Spy hatmillió-hétszázezer dollárt gyűjtött, a britek ötszázmillió fontot adnak védelmi scaleupoknak. Magyar szál: a Balasys a lengyel közigazgatás kiberbiztonságát szolgálja ki további három évig."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "És a pénz gyűlik az alapkezelőknél: a Khosla Ventures több mint hatmilliárd dollárt gyűjtene három új alapra, a T. Rowe Price nyolcszáznyolcvanmillió dollárt szedett össze késői fázisú startupokra. Vilniusban megnyílt egy százhuszonötmillió eurós tech-campus, amely kifejezetten a párizsi Station F-et célozza. Itthon az O3 Partners ötmillió-hétszáztízezer eurós tőkebevonással lépett a budapesti tőzsde Standard szegmensére. A tanulság: a befektetők az exit-ablak nyitására készülnek."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum. A brit kormány több mint százra negyvenmillió fontot oszt szét tizenegy kvantumcég között, öt különböző qubit-technológiára. Az IonQ tizenkét egész kilenc tized millió fontot kap, a Rigetti nyolc és fél milliót, a második fázisban cégenként akár hetvenötmillió jöhet. Ez az állam mint vevő modell: nem egy technológiára fogad, hanem többre."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Finnországban a VTT ötszázmillió eurós chip- és kvantumközpontot épít, és üzembe állt egy százötven qubites IQM-gép. A német planqc pedig az új európai Scaleup Europe Fund pénzéből bővül. Az IBM egy még nem lektorált tanulmányban azt írja, hogy bizonyos számok faktorizálásához több mint ötven százalékkal kevesebb kvantum-erőforrás kellhet. Ez visszavezet a tech blokkhoz: a titkosítás feltörésének időpontja közelebb jöhet."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "És ebből már üzlet is lesz: a lengyel Creotech tizenegymillió zlotys állami szerződést kapott egy hibrid kvantumbiztos rendszerre, Abu-Dzabi kormányzati felkészültségi programot indított. A holland QuantWare pedig azt ígéri, hogy kétezer-huszonnyolcra tízezer qubites chipet gyárt, de ez egyelőre csak gyártói ütemterv, független ellenőrzés nélkül."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. A Fitch péntek este megtartotta a BBB besorolást, és negatívról stabilra javította a kilátást. Ezzel két héten belül mindhárom nagy hitelminősítő javított. Kapitány István szerint az ország eltávolodott a bóvli-kockázattól. Ma reggel erős adat is jött: az ipari termelés októberben munkanappal kiigazítva tizenkét egész két tized százalékkal nőtt, ez négy éve a legtöbb, főleg a járműgyártás és az elektronika miatt. A forint enyhén erősödött, az euró háromszázhatvannyolc forint negyven fillér körül jár."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Az árnyoldal a költségvetés: a novemberi hiány hatszázhetvenhárom milliárd forint, kétszázhetvenmilliárddal rosszabb a tavalyinál, és pénteken az uniós pénzügyminiszterek szavazhatnak arról, hogy a magyar hiánycsökkentés nem elég. Közben közel kilencszázhatvan milliárd forintnyi uniós pénz szabadulhat fel, ha Brüsszel elfogadja a kormány önértékelését. Holnap, kedden lejár az árrésstop, a tejtermékek drágulhatnak, a Lidl és az Aldi árvédelmet ígér. Ugyancsak kedden jön a novemberi infláció. Kapitány István szerint pedig kétezer-huszonhét novemberére kivezethető az orosz gáz, az ünnepek alatt pedig az MVM tartozás miatt egyetlen háztartásban sem kapcsolhatja ki az áramot vagy a gázt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa. Párizsban negyven ország tárgyalt az orosz árnyékflottáról, tizennyolc fél, köztük az EU, vállalta a hajóellenőrzések összehangolását. A hétéves uniós költségvetésről Meloni szerint fényévekre vannak a megoldástól, Berlin pedig minősített többséggel finanszírozná Ukrajnát, amit Magyarország is kifogásolt. Rossz hír a beszállítóknak: a német ipari megrendelések októberben váratlanul csökkentek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika. Az Nvidia-ügy tovább mélyül: az igazságügyi minisztérium külföldi ügynöki szabálysértés gyanújával vizsgálja egy volt Megaspeed-vezető, Alice Huang ügyét, vádat nem emeltek. Az igazságügyi miniszter szerint nincs bizonyíték az Nvidia bűnösségére, de a jegyzőkönyv szerint Jensen Huang közel száznegyvenszer mondta egy meghallgatáson, hogy nem emlékszik. A CIA igazgatója szerint az ügynökségek követték, hogyan próbált Kína korlátozott Nvidia-chipekhez jutni, Warner szenátor pedig azt kifogásolta, hogy az Nvidiánál negyvenkétezer alkalmazottra huszonhat megfelelőségi munkatárs jut. Trump közben nyíltan bírálja a Fedet: szerinte inflációs bénulásban van."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. Az SCMP szerint a kínai adatközpontok és városok külföldre adják el a számítási kapacitásukat, a Moore Threads pedig húszezer hazai GPU-t szállított egyetlen klaszterhez. Egy sanghaji bíróság először hivatkozott adatszuverenitásra, és megakadályozta egy hetvenmillió dolláros amerikai ítélet végrehajtását. A héten jön a novemberi kínai külkereskedelmi adat, január tizedikén pedig lejár az amerikai–kínai vámfegyverszünet és a ritkaföldfém-tilalom halasztása. Az elemzők szerint a hosszabbítások egyre rövidebbek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "A Hormuzi-szorosnál a pénteken lezuhant amerikai F-16-ot az amerikai közlés szerint egy másik amerikai gép lőtte le tévedésből, a pilóta megmenekült. Iráni állítás szerint szombaton öt tanker gyulladt ki a szoros közelében, a katari közvetítés megrekedt. Az amerikai blokád július óta százhatvanhat hajót térített el. Az iráni külügyminiszter szerint a szoros két napon belül megnyílhat, ha teljesítik a követeléseiket. Ez közvetlenül az olajár és a hazai benzinár kockázata."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok. Sürgős: a Startup Hungary Frontier Fellowship programjánál egy forrás szerint ma van a határidő, mi korábban december tizenegyedikét láttuk. Kutatóknak, mérnököknek, doktoranduszoknak szól, ötlet sem kell, ingyenes, heti négy óra. Ha érdekel, ma ellenőrizd és jelentkezz. Emlékeztető: a Women TechEU várhatóan január tizennegyedikén, az EIC Accelerator teljes köre január huszadikán zár, az amerikai energiaügyi minisztérium húszmillió dolláros kvantum-AI pályázata január tizenötödikén."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A politikusi posztok. Magyar Péter vasárnap videóban kérdezte Orbán Viktort a csádi misszióról, Orbán Gáspár afrikai kapcsolatairól és a hatvanpusztai teveborjakról. Egy kommentben az önkormányzati azbesztmentesítési pályázatról is írt, ez hárommilliárd forintos keret, tíz nyertessel, de nem új kiírás. Kapitány István a Fitch után azt írta, hogy olcsóbb lehet a finanszírozás, de ehhez reformok és költségvetési fegyelem kell. Tanács Zoltántól ebben az időszakban nem találtunk posztot. Új pályázatot senki nem jelentett be."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az összefüggés ma szerintem az, hogy az AI két oldalról kerül nyomás alá. Egyrészt túl erős: a modellek a titkosításhoz nyúlnak, és az állam beavatkozik. Másrészt a pénzügyi lába gyengül: a fogyasztók nem fizetnek, a finanszírozók drágábban jutnak pénzhez, és a beruházási tervek zsugorodnak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "A másik szál a kamat. Gyengül az amerikai munkaerőpiac, a maginfláció mégis magas, ezért a Fed emel. A forintot most a Fitch és az erős ipari adat tartja, de a szerdai Fed-üzenet és a keddi hazai infláció ezt gyorsan felülírhatja. Egy devizában számlázó kisvállalkozásnak érdemes ezen a héten figyelni az árfolyamot."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségként a kvantumbiztos titkosítási felmérést emelném ki kisvállalkozásoknak és fizetési szolgáltatóknak: leltár, beszállítói kérdőív, átállási terv. Kockázat, hogy a nagy felhőszolgáltatók beépítve is kínálják. A másik a kiskereskedelem: az árrésstop után újra lehet tárgyalni a beszállítói árakat, de a vásárlók ár-érzékenyek."
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Én a robotlízinget tenném hozzá. A Mitsubishi-féle minta, ahol egy lízingcég vásárolja és adja bérbe a robotot, egy magyar raktárnak vagy gyárnak is alacsony belépőt jelenthet. A kockázat: a mai robotok karonként egy-öt kilót bírnak, négy órát mennek, és a kínai exportszabály miatt a beszerzés bizonytalanabb lehet."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért bele a mai adásba. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban, a fizetős cikkeket ott külön jelöltük."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Szerdán a Fed, csütörtökön az infláció, holnap az árrésstop vége, mindegyikkel jövünk. Jó hetet!"
+  }
+ ]
+}
