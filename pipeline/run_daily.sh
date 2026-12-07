@@ -52,15 +52,20 @@ TRIES=$(cat "$STATE/tries-$DATE" 2>/dev/null || echo 0)
 [ "$TRIES" -ge 2 ] && { echo "attempt limit reached"; exit 0; }
 echo $((TRIES + 1)) > "$STATE/tries-$DATE"
 
+# model: Opus writes the episode (research agents run on Sonnet, see ROUTINE.md);
+# if the first attempt of the day failed (e.g. Opus limit), the second one runs entirely on Sonnet
+MODEL=claude-opus-5-5
+[ "$TRIES" -ge 1 ] && MODEL=claude-sonnet-5-5
+echo "model: $MODEL"
 notify "A mai adás készül (~20 perc)…"
 # print mode must keep waiting for the background research agents (default ceiling is 10 min)
 export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=5400000
 caffeinate -i -s "$CLAUDE" -p "$(cat pipeline/DAILY_PROMPT.md)
 
 DATE=$DATE" \
-  --model claude-opus-5-5 \
+  --model "$MODEL" \
   --permission-mode acceptEdits \
-  --allowedTools "Agent WebSearch WebFetch Read Write Edit Glob Grep Bash" \
+  --allowedTools "Agent SendMessage ToolSearch WebSearch WebFetch Read Write Edit Glob Grep Bash" \
   --max-turns 300 < /dev/null
 
 git fetch -q origin

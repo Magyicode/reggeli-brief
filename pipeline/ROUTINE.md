@@ -17,7 +17,7 @@ Cél: 07:00-ra kész legyen a napi adás a PWA-ban.
 - **Politikusi posztok a pályázati rovatban (felhasználói kérés, 2026-11-25, bővítve 2026-11-30)**: a pályázati kutató nézze át Tanács Zoltán (tudomány- és technológiapolitikáért felelős miniszter), Kapitány István (gazdasági és energiaügyi miniszter) és Magyar Péter miniszterelnök nyilvános közösségimédia-posztjait az időablakban (Facebook, LinkedIn, X, Instagram, YouTube, TikTok és bármely más felület). MINDEN adásban foglalja össze a posztok tartalmát, témától függetlenül (nem csak a pályázatokat): politikusonként 1–4 érdemi poszt, platform, nap, 1–2 mondatos összefoglaló a gazdasági relevanciával. Ezek a pályázati rovat végén egy „Politikusi posztok” tételben (vagy politikusonként egy-egy tételben) jelennek meg, és a podcast pályázati blokkjában is röviden elhangzanak. Pályázati információ ezekből CSAK akkor kerüljön be, ha ténylegesen új kiírást vagy támogatási programot jelentenek be (konkrét felhívás, keret, célcsoport vagy határidő); általános ígéret vagy tervezett program pályázatként nem szerepelhet. Forrásként a poszt pontos URL-je kell; ha a felület bejelentkezés nélkül nem olvasható, a posztról beszámoló hírcikk (pl. Portfolio, Telex, HVG) URL-je. Ha egy politikusnál nincs poszt az ablakban, egy félmondatban jelezni kell.
 
 ## 1. Kutatás – 8 párhuzamos kutató ügynök
-Indíts EGYSZERRE 8 `general-purpose` ügynököt (Agent tool, egy üzenetben). Mindegyik kapja meg az időablakot, a célközönséget
+Indíts EGYSZERRE 8 `general-purpose` ügynököt (Agent tool, egy üzenetben). **Modell (felhasználói döntés, 2026-12-07): minden kutató ügynököt `model: "sonnet"` paraméterrel indíts** – 8 párhuzamos Opus-ügynök kimeríti az 5 órás limitet; a szerkesztést és az írást (2. fejezet) te magad végzed a saját (Opus) modelleddel, hogy a minőség a legjobb maradjon. Mindegyik kapja meg az időablakot, a célközönséget
 („egy kezdő vállalkozó és egy gazdasági szakember, aki látni akarja a világ összefüggéseit”) és ezeket a szabályokat:
 - csak olyan hír, amit ténylegesen megtalált, pontos URL-lel és megjelenési dátummal; semmit nem talál ki;
 - fizetős cikknél csak a címre/leadre támaszkodik, és ezt jelzi;
@@ -36,6 +36,11 @@ Indíts EGYSZERRE 8 `general-purpose` ügynököt (Agent tool, egy üzenetben). 
 | 6 | Kína, USA, EU, világpolitika (`kina`, `usa`, `eu`, `vilag`) | reuters.com, bbc.com, ft.com, economist.com, nytimes.com, politico.eu, spiegel.de, scmp.com, caixinglobal.com |
 
 Mentsd a 6 jelentést: `pipeline/research/DATE/<rovat>.md` (a későbbi ellenőrizhetőségért).
+
+### 1b. Minőségi kör (a jelentések után, a szerkesztés előtt)
+- Olvasd át a 8 jelentést. Ha egy rovat gyenge (a kértnél jóval kevesebb tétel, sok „csak cím/lead”, hiányzó záróárak/forint, vagy az időablakon kívüli hírek), az adott ügynököt folytasd a SendMessage toollal (ha nincs betöltve: ToolSearch „select:SendMessage”) célzott kéréssel és konkrét oldalakkal (pl. portfolio.hu/deviza, investrade.com market review, telex.hu/cimke/…), legfeljebb ~6 perc munkára. Ne indíts helyette új ügynököt.
+- Nézd meg az előző adás episode.json-ját (docs/episodes/ legutóbbi dátuma), és ne ismételd a már elhangzott híreket; ha egy témában új fejlemény van, csak az újat mondd el.
+- Szám csak a jelentésekből kerülhet a szövegbe; a napnevet a dátumokhoz ellenőrizd (python3 -c "import datetime; ...").
 
 ## 2. Szerkesztés – főszerkesztő (te magad)
 Profi gazdasági és üzleti elemzőként dolgozz. Szűrd ki az ismétlődést, ellenőrizd, hogy minden tételnek van URL-je és dátuma,
