@@ -1,0 +1,364 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, itt a Reggeli Brief, december nyolcadika, kedd. Noémi vagyok, és itt van velem Tamás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Sziasztok! Hétfőn a chipgyártók vitték lefelé a Wall Streetet: az Nvidia elhalasztotta a negyedéves beszámolóját, a Tesla pedig több mint tíz százalékot zuhant, mert megszakadtak a SpaceX-szel folytatott egyesülési tárgyalások. Közben a két legnagyobb mesterségesintelligencia-labor vezetői nyíltan arról beszélnek, hol kellene megállni. Itthon ma megszűnik az árrésstop."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a számokkal. Mekkora volt a hétfői esés?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Az S&P 500 egy egész két század százalékot, a technológiai Nasdaq majdnem másfél százalékot esett, a Dow Jones kétharmad százalékot. A Yahoo Finance szerint az S&P-ből egyetlen nap alatt közel kilencszáz milliárd dollárnyi piaci érték tűnt el, ebből hatszázat a chipcégek adták. A Micron nyolc-kilenc, az AMD és az Intel öt százalékot veszített, a Meta viszont négy százalékot emelkedett."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "És a Tesla?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Mínusz tíz egész hét tized százalék, ami a becslések szerint nagyjából százhetvenöt milliárd dolláros értékvesztés, a cég történetének legnagyobb egynapos esése. A két cég különbizottságai nem tudtak megegyezni a feltételekről, főleg az értékelésről. A szerdai Fed-döntés előtt ez rossz hangulat: a piac kilencvennyolc százalékos eséllyel áraz negyedpontos kamatemelést, és ugyanazon a napon a kanadai és az új-zélandi jegybank is emelhet. A tízéves amerikai hozam öt százalék körül van, az arany háromezer-nyolcszáz dollár felett, a Brent kilencven dollár körül. A bitcoin szombaton negyvenegyezer dollár alá esett, azóta negyvenhat-negyvennyolcezer körül stabilizálódott."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Jöjjön a tech. Tamás, a hét legérdekesebb mondata talán az, hogy meg kell határozni egy megállási pontot."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Ezt Jakub Pachocki, az OpenAI vezető tudósa mondta a MIT Technology Review-nak. Dario Amodei, az Anthropic vezetője pedig azt, hogy csak egy valóban globális, ellenőrizhető, Kínát is magában foglaló szünetet támogatna, de ennek esélyét nagyon alacsonynak tartja. Helyette kötelező szövetségi biztonsági auditot, külső értékelőket és hatvan-kilencven napos várakozást javasol, mielőtt egy modell önállóan erősebb utódot építhet. A Fox Business szerint az Anthropic legalább hat héttel elhalasztotta következő nagy modelljének tanítását, és több mint száz mérnököt csoportosított át biztonsági munkára. Az átláthatóság kedvéért: ez a műsor az Anthropic Claude modelljével készül."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Miért fontos ez egy vállalkozónak?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Mert ha a vezető laborok maguk lassítanak, kevesebb chip és adatközpont kellhet, és ez is benne lehetett a hétfői esésben. Az Nvidiánál ráadásul számviteli kérdés is van: elhalasztotta a negyedéves jelentését, az Investing.com szerint a pénzügyi kontrollok gyengeségeit jelezte, a határidő szerdán jár le. A részvény hétfőn hat, egy hónap alatt nagyjából harminc százalékot esett, a Citi kétszáznegyvenről százkilencven dollárra vágta a célárat. Jensen Huang csütörtökön a képviselőház hírszerzési bizottsága előtt tanúskodik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Közben a pénz azért nem tűnt el."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Nem, csak koncentrálódik. A CNBC szerint a Blue Origin első külső tőkebevonásán több mint tízmilliárd dollárt gyűjtött, nagyjából száznegyven milliárd dolláros értékelésen, és a befektetők között ott van az OpenAI és az Nvidia is. A pénz egy része egy űrbeli adatközpont-tervre megy, mert a földön kevés az áram és a hely. A CoreWeave pedig a Reuters címe szerint hárommilliárd dollárnyi új részvényt bocsátott ki, hogy finanszírozni tudja a rendelésállományát, a Bloomberg szerint pedig a Jane Street újabb hárommilliárdot tett a cégbe."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Két rövid hír még. A Nature címe szerint az OpenAI azt állítja, megcáfolta a négydimenziós Poincaré-sejtés egyik változatát; ezt a matematikusoknak még ellenőrizniük kell. A Meta Muse nevű mesterségesintelligencia-ügynöke pedig hétfőn megjelent az uniós App Store-ban, tehát Magyarországon is elérhető. Brüsszel szerint egyelőre nem esik a digitális piacokról szóló rendelet kapuőr-szabályai alá."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És egy üzleti adat: a Wall Street Journal szerint a WPP reklámcsoport tizenegy százalékos globális reklámpiaci növekedést vár idén, 2027-re pedig a mesterséges intelligenciára épülő keresési hirdetések ugrását. Ez az egyik ritka terület, ahol az AI már kézzelfogható bevételt hoz, nem csak költséget."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. Kik gyártják ma valójában a robotokat?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A Counterpoint számai szerint a harmadik negyedévben több mint tizenhatezer humanoidot szállítottak a világon, az év első kilenc hónapjában harmincnyolcezernél többet. Az élen a kínai AgiBot áll közel huszonkilenc százalékkal, mögötte a Unitree és az UBTech. Vagyis a darabszám ma szinte teljesen kínai."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Musk viszont nagyot álmodik."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A részvényesi közgyűlésen azt mondta, hosszú távon az Optimus adhatja a Tesla bevételének nyolcvan százalékát, nagy léptékű gyártást pedig 2027 végére vár. Ma az Optimus bevétele nulla. Érdekesebb, hogy a Tesla megvenné a német EMAG-csoport eszközeit, amely a robotízületekhez szükséges precíziós hajtóművek gyártógépeit készíti. A szűk keresztmetszet tehát a fogaskerék, nem a szoftver."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "És Európa?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Szerdától alkalmazandó az új uniós termékfelelősségi szabály: a robot szoftvere is terméknek számít, és hiba esetén a gyártó vétlenül is felel. Egy svájci cég már robotüzemeltetői biztosítást jelentett be. Közben a párizsi Enchanted Tools felszámolás alá került. Amerikában az Agility Digit robotja a légierőnél repülőgépeket ellenőriz majd; az első valódi pénz a védelmi szerződésekből jön."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Kína közben szigorít."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Igen, a december huszonkilencedikén hatályba lépő lábasrobot-exportszabály után a Unitree részvénye nyolc százalékot esett Sanghajban, a japán hajtóműgyártó Harmonic Drive öt egész két tizedet. A Citi szerint a Unitree bevételének negyven százaléka külföldről jön. Új részlet, hogy a szoftverre és a technológiára vonatkozó kontroll minden lábas robotra kiterjed, és mindez két héttel egy tervezett Trump–Hszi-csúcs előtt történik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Van friss régiós sikertörténet?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Van, és nagy: a varsói Viktor százmillió dolláros B-kört zárt kétmilliárdos értékelésen, a DST Global vezetésével. Mesterségesintelligencia-munkatársat fejlesztenek, amely Slackben és Teamsben dolgozik, és mindez tíz hónappal egy irányváltás után. Szlovéniából a Sunrise Robotics harmincnégy és fél millió eurót kapott az Atomicótól ipari robotikára."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Mi mozgatja most az európai pénzt?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A Tech.eu szerint a múlt héten hetvennél több ügylet hozott összesen több mint egymilliárd-hétszázmillió eurót. A londoni Arondite, amelyet volt Palantir-vezetők alapítottak, harmincmillió dollárt gyűjtött drónokat és szenzorokat összefogó védelmi szoftverre, a brit kormány pedig százhetvenöt és fél millió euró értékben ad szerződést AI-hardveres startupoknak. Az állam tehát vevőként is megjelenik. Az exitek viszont lassulnak: novemberben harmincegy százalékkal kevesebb volt, mint októberben."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "És itthon?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Az első budapesti MeOut Summiton ezerhatszáz résztvevő és közel ötven befektető volt, Magyarország pedig csatlakozott a startup-nemzetek európai szövetségéhez. A panelek szerint nálunk nem a tehetség, hanem a tőke és a nagyvállalati értékesítés a szűk keresztmetszet. Amerikában közben Bill Ackman húszmillió dollárt tett a svéd jogi AI-cég, a Legora körébe, és nyilvánosan nekiment a riválisnak, a Harveynak. A Bloomberg címe szerint az AI-videós Higgsfield tizenötmilliárd dolláros értékelés közelében jár, a tanítóadatokra szakosodott DatologyAI pedig százmillió dollárt gyűjtött. A pénz tehát az alkalmazási rétegbe, illetve az adat- és biztonsági eszközökbe megy."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum. Itt mintha az állam lenne a főszereplő."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Pontosan. Kilenc európai kvantumkulcs-szétosztással foglalkozó cég hétfőn közösen kérte, hogy a kritikus rendszerek 2030-ig álljanak át a kvantumbiztos titkosításra, és hogy kutatási támogatás helyett az állam vásároljon. Ez az amerikai nemzetbiztonsági ügynökség, az NSA múlt heti sürgetésére is reagál. A briteknél kiderültek a kvantumgép-beszerzés nyertesei: az IonQ tizenhárom, az Infleqtion tizennégy millió font körüli szerződést kapott. A kanadai Nord Quantique hatvannégymillió dollárt gyűjtött egymilliárd-négyszázmilliós értékelésen, a Rigetti pedig már szabványos, háromszáz milliméteres szilíciumszeleteken gyártatja a chipjeit."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Mit jelent ez egy hazai cégnek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Azt, hogy a titkosításcsere kvantumgép nélkül is gyorsul. Akinek webshopja vagy fizetési rendszere van, kérdezze meg a szolgáltatóját, mikor áll át kvantumbiztos titkosításra. Közben az orosz Rosatom 2027-re saját nemzeti kvantumfelhőt ígér, vagyis a kvantum is a technológiai blokkosodás terepe lett."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Ma megszűnik az árrésstop."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Igen, a boltok újra szabadon árazhatják az élelmiszert és a drogériai termékeket. A kormány a mérséklődő inflációra és az erősebb forintra hivatkozik. Az első napokban kiderül, mennyit áraznak át a láncok, és ez a januári inflációs adatban is látszik majd. A forint hétfőn háromszázhatvankilenc körül állt az euróval szemben, a BUX nagyjából egy százalékot emelkedett. Az ipar októberben havi alapon két egész nyolc tized százalékkal nőtt, a negyedik hónapja egymás után."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "És a költségvetés?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Hétfőn lezárult a 2027-es költségvetés vitája, a hiánycél a GDP négy egész kilenc tized százaléka, ami uniós összevetésben magas. Magyar Péter szerint a végszavazás december tizenharmadika és tizennegyedike körül lehet. A Portfolio másodlagos forrásokra hivatkozva azt írja, hogy Paks Kettő sorsáról legkorábban márciusban születik döntés. A kormány közben nagyjából hatezer milliárd forint uniós pénz érkezésére számít decembertől februárig, a Magyar Nemzeti Bank pedig december tizenötödikén dönt a kamatról."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "December tizenhetedikén és tizennyolcadikán újabb csúcs próbálja tető alá hozni a hétéves uniós költségvetést; Costa kompromisszuma egyezer-hétszáznyolcvan milliárd euró. Ukrajnának 2027-re negyvenötmilliárd euró jut az uniós hitelkeretből, amelyben Magyarország nem vesz részt. Az Európai Központi Bank következő elnöke költségvetési fegyelemre intett, és a piac decemberben európai kamatemelést is vár."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "A Kongresszusnak péntekig költségvetést kell elfogadnia, különben leáll a kormány. Trump azzal fenyeget, hogy finanszírozás nélkül Ukrajnának sem ad további segélyt, ami Európára hárítaná a terhet. Chuck Schumer, a szenátusi demokraták vezetője bejelentette, hogy 2028-ban visszavonul; januártól mindkét házban demokrata többség lesz."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "A South China Morning Post címe szerint a Politikai Bizottság a munkahelyek védelmét és a gazdaság stabilizálását ígérte. A Comac kétszáztíz C919-es utasszállítóra kapott megrendelést. A Kínában működő német cégek egyre derűlátóbbak, miközben Brüsszel európai preferenciával szorítaná ki a kínai cégeket a közbeszerzésekből."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "És a világ."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Irán külügyminisztere valódi békét sürget, de szerinte országa kész a visszavágásra, az amerikai pénzügyminiszter pedig azt mondja, Irán a hónap végére elveszíti összes olajbevételét. A Hormuzi-szorosnál újabb tankert ért találat. Egy jordániai konferencián százharminchárom állam vállalta a háborús jogi normák betartását."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok, a kezdő vállalkozóknak talán a legfontosabb rész. Mi most a legjobb hazai lehetőség?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A START Program hatodik évada. Tizennyolc és huszonhét év közötti, ötletfázisú fiataloknak szól, összesen tizenhatmillió forint vissza nem térítendő ösztöndíjjal: ötmillió, ötmillió, hárommillió és hárommillió forintos díjakkal, plusz ingyenes képzéssel és mentorálással. A beadás egyszerű: egyoldalas üzleti terv és legfeljebb kétperces videó, a határidő január tizenhetedike éjfél. A részleteket a hivatalos oldalon érdemes ellenőrizni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Működő cégeknek és uniós szinten?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A GINOP Plusz kkv-innovációs felhívása harminc és száz millió forint közötti vissza nem térítendő támogatást kínál, egy keresési találat szerint december tizennyolcadikai határidővel, ezt mindenképp ellenőrizni kell. Uniós szinten a VALLEYS felhívás tíz-negyvenezer eurót ad december tizennegyedikéig, az Európai Innovációs és Technológiai Intézet Jumpstarter programja pedig 2027 elején nyit, kétezer-ötszáz és tízezer euró közötti díjakkal, ötletfázisú csapatoknak. Az Európai Innovációs Tanács Accelerator programjának következő hivatalos határideje január huszadika. A Startup Hungary Frontier Fellowship határideje viszont tegnap lejárt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "És a hazai kockázati tőke?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Átalakulóban van. A Hiventures februárban tizenhétmilliárd forintos korai fázisú alapot jelentett be, de egy szeptemberi cikk szerint a minisztérium magántőkés megoldásokra cserélné. Új decemberi kiírást nem találtunk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Mit posztoltak a politikusok?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Az időablakban egyiküknél sem találtunk közösségimédia-posztról szóló beszámolót. Magyar Péter hétfőn a parlamentben titkosszolgálati jelentések nyilvánosságra hozatalát kérte és kiszámítható béremelést ígért, a múlt heti kormányinfón pedig bejelentette, hogy huszonkét hazai fejlesztés harmincegymilliárd forint támogatást kap. Kapitány István legutóbbi posztja a december negyedikei videó volt az MVM ünnepi kikapcsolási tilalmáról, Tanács Zoltán pedig december elsején Brüsszelben nemzetközi megállapodást sürgetett a mesterséges intelligencia biztonságáról. Új pályázatot egyikük sem jelentett be."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Mit köt össze ma a sok hír?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Kettőt látok. Az egyik: az AI-láz nem ér véget, de koncentrálódik. A chipek esnek, az Nvidia könyvei kérdésesek, a laborok a lassításról beszélnek, miközben a Blue Origin vagy a Viktor milliárdokat gyűjt. A másik: globális kamatemelési hullám jön, a Fed, Kanada, Új-Zéland, és várhatóan az Európai Központi Bank is. A forintot most az ipari adat és a várt uniós pénz tartja, a magas hiánycél és a jövő heti jegybanki döntés lesz a következő próba."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "És a robotoknál?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Ott a verseny a hajtóművekben dől el: a Tesla gépgyártót vesz, Kína exportkorlátot vezet be, Európa pedig felelősségi szabályt. Közben az állam mindenhol vevő: a kvantumban, a védelemben és a titkosításban is."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Egy: szerdától az EU-ban a robotszoftver is termék, így a robotot bevezető kis- és középvállalatoknak kockázatelemzésre, naplózásra és biztosítási tanácsadásra lesz szükségük; a kockázat, hogy a nagy gyártók maguk kínálják ezt. Kettő: az árrésstop vége után a kistermelők és a kisboltok újratárgyalhatják az áraikat, ehhez árazási és közvetlen értékesítési eszközök kellenek; a kockázat a vásárlók árérzékenysége. Három: ha huszonhét év alatti vagy, és van egy ötleted, add be a START Programra."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi volt mára. A pontos forráslinkeket az appban találjátok, és ne feledjétek: ez nem befektetési tanácsadás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Szerda este jön a Fed-döntés, csütörtökön már a hatásairól is beszélünk. Szép napot!"
+  }
+ ]
+}

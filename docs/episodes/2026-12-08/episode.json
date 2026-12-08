@@ -1,0 +1,1075 @@
+{
+ "date": "2026-12-08",
+ "title": "Chipesés és Tesla-zuhanás a Fed előtt; a laborok a megállásról vitáznak",
+ "coverage": "Lefedett időszak: 2026. dec. 7. (hétfő reggel) – dec. 8. (kedd reggel); humanoid, kvantum és startup: dec. 1–7., a régebbi tételek háttérként; pályázatok: nyitott felhívások. Európai és ázsiai záróárakat a kutatás nem talált megbízhatóan, ezért ezek kimaradtak.",
+ "headline": "Hétfőn a chipszektor vitte lejjebb a Wall Streetet: az Nvidia 6%-ot esett, mert elhalasztotta negyedéves beszámolóját, a Tesla pedig 10,7%-ot, miután megszakadtak a SpaceX-szel folytatott egyesülési tárgyalások – mindez egy nappal a szinte biztos Fed-kamatemelés előtt. Közben az Anthropic és az OpenAI vezetői nyíltan a fejlesztés „megállási pontjáról” beszélnek. Itthon ma megszűnik az árrésstop, a forint 369 körül áll.",
+ "markets": [
+  {
+   "label": "EUR/HUF (hétfő délután–este)",
+   "value": "~369",
+   "change": "reggel 368,4, délután 369,5; este enyhén erősödő forint"
+  },
+  {
+   "label": "USD/HUF (hétfő)",
+   "value": "~340",
+   "change": "napközben 339,5–340,5"
+  },
+  {
+   "label": "BUX (hétfő)",
+   "value": "–",
+   "change": "kb. +1% (pontos zárószint nem megerősített)"
+  },
+  {
+   "label": "S&P 500 (hétfő)",
+   "value": "7222,5",
+   "change": "−1,02%"
+  },
+  {
+   "label": "Nasdaq Composite (hétfő)",
+   "value": "23 826",
+   "change": "−1,49%"
+  },
+  {
+   "label": "Dow Jones (hétfő)",
+   "value": "50 421",
+   "change": "−0,67%"
+  },
+  {
+   "label": "VIX (hétfő)",
+   "value": "23,26",
+   "change": "+7,3%"
+  },
+  {
+   "label": "Nvidia (hétfő)",
+   "value": "130,87 $",
+   "change": "kb. −6% (4 nap alatt −16%)"
+  },
+  {
+   "label": "Tesla (hétfő)",
+   "value": "368,12 $",
+   "change": "−10,4–10,7%"
+  },
+  {
+   "label": "Brent (hétfő)",
+   "value": "89,5–92 $",
+   "change": "~0% (forrásonként eltér)"
+  },
+  {
+   "label": "WTI (hétfő)",
+   "value": "81–83 $",
+   "change": "−0,6%"
+  },
+  {
+   "label": "Arany",
+   "value": "~3804 $",
+   "change": "+0,5%"
+  },
+  {
+   "label": "USA 10 éves hozam",
+   "value": "4,98–5,00%",
+   "change": "enyhén lejjebb"
+  },
+  {
+   "label": "Bitcoin (hétfő)",
+   "value": "~46 870 $",
+   "change": "+0,67% (szombaton 41 000 alatt)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "piacok",
+   "title": "Piacok",
+   "items": [
+    {
+     "title": "Chipszektor-lejtmenet: az S&P 500 1%-ot, a Nasdaq 1,5%-ot esett",
+     "body": "Hétfőn az S&P 500 1,02%-kal 7222,5 ponton, a Nasdaq 1,49%-kal 23 826 ponton, a Dow 0,67%-kal 50 421 ponton zárt. A Yahoo Finance szerint az S&P 500 közel 900 milliárd dollárnyi piaci értéket veszített, ebből a chipszektor több mint 600 milliárdot. Az AMD és az Intel kb. 5%-ot, a Broadcom 3%-ot, a Micron a Bernstein leminősítése után 8–9%-ot esett; a Meta viszont kb. 4%-kal emelkedett. A félelemindex (VIX) 7,3%-kal 23,26-ra ugrott.",
+     "why": "A pénteki 2,4%-os Nasdaq-esés után ez a második erős nap: a Fed-döntés előtt a piac a legdrágább AI-részvényekből menekül.",
+     "sources": [
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "TipRanks",
+       "url": "https://www.tipranks.com/news/market-turns-to-fed-interest-rate-decision-after-shaky-day-on-wall-street",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Tesla −10,7%: megszakadtak a SpaceX-egyesülési tárgyalások",
+     "body": "A Tesla és a SpaceX különbizottságai nem tudtak megállapodni a feltételekben, köztük az értékelésben, ezért a tárgyalások véget értek. A Tesla-részvény 368,12 dollárra esett; a Yahoo becslése szerint ez kb. 175 milliárd dolláros értékvesztés, a cég eddigi legnagyobb egynapos vesztesége. A papír a november 20-i szinthez képest kb. 23%-ot emelkedett a fúziós reményekre, ennek kb. háromnegyedét hétfőn visszaadta. A SpaceX 2,3%-kal 128,20 dolláron zárt.",
+     "why": "Látványos lecke arról, mennyi „fúziós prémium” volt az árban; Musk AI-, űr- és autóbirodalmának összevonása egyelőre lekerült az asztalról.",
+     "sources": [
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Reuters (csak cím)",
+       "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Jegybanki hét: szerdán szinte biztos a Fed-emelés, a kanadai és az új-zélandi is emelhet",
+     "body": "A CME FedWatch szerint 98% a negyedpontos amerikai kamatemelés esélye szerdán; Trump a hétvégén „óriási” kamatcsökkentést követelt. A források a kamatsáv szintjét eltérően közlik, ezért csak az emelés tényét idézzük. Szerdán a Bank of Canada (86% az emelés esélye) és az új-zélandi jegybank is várhatóan emel, kedden az ausztrál tart, csütörtökön a svájci tart; az MUFG szerint az EKB és a japán jegybank decemberi emelése is erősen várható. Szerdán zárás után Broadcom és Adobe, csütörtökön novemberi amerikai infláció és Costco jön.",
+     "why": "Egyszerre több jegybank szigorít gyengülő munkaerőpiac mellett: a szerdai Fed-előrejelzés (lesz-e januári emelés) mozgathatja a dollárt és a forintot.",
+     "sources": [
+      {
+       "name": "TipRanks",
+       "url": "https://www.tipranks.com/news/market-turns-to-fed-interest-rate-decision-after-shaky-day-on-wall-street",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "MUFG Research",
+       "url": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "JournalArta",
+       "url": "https://journalarta.com/en/2026/12/06/stocks-to-watch-this-week-broadcom-and-costco-as-fed-meets/",
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    {
+     "title": "Olaj 90 dollár körül, arany 3800 felett, hozam 5%, a bitcoin stabilizálódik",
+     "body": "A Brent 89,5 és 92 dollár között, a WTI 81–83 dollár körül állt; novemberben a Brent közel 20%-ot esett. Az amerikai stratégiai olajtartalék 267,1 millió hordóra csökkent, ami új mélypont. Az arany kb. 0,5%-kal 3804 dollárra emelkedett, a 10 éves amerikai hozam 4,98–5,00%, a 30 éves 5,34%. A bitcoin szombaton 41 000 dollár alá esett, hétfőn 46–48 ezer dollár körül stabilizálódott.",
+     "why": "Az 5%-os hozam a hitelek árán keresztül a kisvállalkozásokat is eléri; az arany erősödése a bizonytalanságot tükrözi.",
+     "sources": [
+      {
+       "name": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech és AI",
+   "items": [
+    {
+     "title": "Megállási pont: az Anthropic és az OpenAI vezetői a fejlesztés plafonjáról beszélnek",
+     "body": "Dario Amodei, az Anthropic vezetője szerint csak egy valóban globális, ellenőrizhető, Kínát is magában foglaló szünetet támogatna, ennek esélyét azonban „nagyon alacsonynak” tartja. Hazai védőkorlátokat javasol: kötelező szövetségi biztonsági auditot, külső értékelőket és 60–90 napos várakozást, mielőtt egy modell önállóan erősebb utódot építhet. A Fox Business szerint az Anthropic önként legalább hat héttel elhalasztotta következő nagy modelljének előtanítását, és több mint 100 műszaki munkatársát biztonsági feladatokra csoportosította át. Az OpenAI vezető tudósa, Jakub Pachocki a MIT Technology Review-nak azt mondta: „meg kell határozni egy megállási pontot”, de az egyoldalú lassítást ő is elutasítja. (Átláthatóság: a Reggeli Brief Claude-modellel, az Anthropic termékével készül.)",
+     "why": "Ha a vezető laborok maguk lassítanak, az közvetlenül érinti a számítási kapacitás iránti keresletet – ez is magyarázhatja a chipek hétfői esését. Szabályozási oldalon a kötelező audit felé tolja a vitát.",
+     "sources": [
+      {
+       "name": "Fox Business",
+       "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Bloomberg (fizetős, csak cím)",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia: elhalasztott beszámoló, kongresszusi nyomás, 30%-os havi esés",
+     "body": "Az Nvidia elhalasztotta 10-Q negyedéves jelentésének benyújtását; az Investing.com szerint a pénzügyi beszámolási kontrollok gyengeségeit jelezte, a határidő szerdán jár le. A részvény hétfőn kb. 6%-ot esett 130,87 dollárra, négy nap alatt 16%-ot, egy hónap alatt kb. 30%-ot. A Citi 240-ről 190 dollárra vágta a célárát. A Semafor szerint ma a Kongresszus a cég legnagyobb fenyegetése; Jensen Huang csütörtökön a képviselőház hírszerzési bizottsága előtt tanúskodik. A ZeroHedge a WSJ-re hivatkozva azt írja, korábbi kimutatások átdolgozása is szóba jöhet – ez másodkézből származik.",
+     "why": "Az egész AI-beruházási lánc az Nvidia számaira épül: ha a bevételek kérdésessé válnak, az az adatközpont-építéstől az áramigényig mindent átáraz.",
+     "sources": [
+      {
+       "name": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Semafor",
+       "url": "https://www.semafor.com/article/12/07/2026/congress-is-now-nvidias-biggest-threat",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "ZeroHedge (WSJ-re hivatkozva)",
+       "url": "https://www.zerohedge.com/markets/nvidia-may-have-revise-historical-financial-statements-over-megaspeed-dealings-wsj-writes",
+       "date": "dátum nem ellenőrzött"
+      }
+     ]
+    },
+    {
+     "title": "Az OpenAI egy híres matematikai sejtés megcáfolását állítja",
+     "body": "A Nature hétfői címe szerint az OpenAI azt állítja, hogy megcáfolta a sima négydimenziós Poincaré-sejtést; a cikk fizetős, csak a címet ismerjük. Egy Defenses in Depth-elemzés szerint május óta a 100 legtöbbet vizsgált nyitott matematikai probléma közül 32 megoldódott. Az LA Times a matematikusok körüli AI-forradalomról és vitákról ír.",
+     "why": "Ha az állítás megáll, az AI már új tudományos eredményt állít elő – ez a nagy laborok értékelését és a compute-vásárlás érveit erősíti. Az ellenőrzés még hátravan.",
+     "sources": [
+      {
+       "name": "Nature (fizetős, csak cím)",
+       "url": "https://www.nature.com/articles/d41586-026-03994-0",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Defenses in Depth",
+       "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "LA Times",
+       "url": "https://www.latimes.com/california/story/2026-12-07/ai-math-controversy-riemann-hypothesis-caltech-ucla-uc-berkeley",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Megérkezett az EU-ba a Meta Muse AI-ügynöke",
+     "body": "A Meta Muse iOS-alkalmazása hétfőn megjelent az uniós App Store-ban; az USA-ban szeptemberben, Nagy-Britanniában november 24-én indult. Az Európai Bizottság november 30-án közölte, hogy a Muse jelenleg nem kijelölt alapvető platformszolgáltatás a digitális piacokról szóló rendelet (DMA) szerint. A 299 dolláros Muse Charm viselhető eszköz egyelőre csak amerikai.",
+     "why": "Az első nagy próba, hogy egy fogyasztói AI-ügynök átmegy-e az uniós adatvédelmi és versenyjogi szűrőn – a magyar felhasználók is elérik.",
+     "sources": [
+      {
+       "name": "MacRumors",
+       "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Reuters (csak cím)",
+       "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "CoreWeave: 3 milliárd dolláros részvénykibocsátás, a Jane Street újabb 3 milliárdja",
+     "body": "A Reuters címe szerint a CoreWeave 3 milliárd dolláros részvénykibocsátást árazott be a 2027-ig tartó rendelésállomány finanszírozására. A Bloomberg szerint a Jane Street további 3 milliárd dollárt fektetett a cégbe. A két ügylet kapcsolatát nem tudtuk ellenőrizni, mindkét forrásnál csak a cím érhető el.",
+     "why": "A neocloud-szektor rendelésállománya már csak friss részvénytőkével finanszírozható – miközben a Bloomberg Intelligence szerint a szektor kevesebbet költ adatközpontokra.",
+     "sources": [
+      {
+       "name": "Reuters (csak cím)",
+       "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Bloomberg (fizetős, csak cím)",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Blue Origin: több mint 10 milliárd dollár, részben orbitális adatközpontra",
+     "body": "A CNBC szerint a Blue Origin első külső tőkebevonásán több mint 10 milliárd dollárt gyűjtött kb. 140 milliárd dolláros értékelésen, a Coatue és Jeff Bezos vezetésével. A befektetők között van az OpenAI, az Nvidia, az Amazon, a JPMorgan, a Goldman Sachs és a Fidelity. A pénz a New Glenn rakétára, a TeraWave műholdas internetre és a „Project Sunrise” nevű orbitális adatközpont-tervre megy; hogy ebből mennyi jut az adatközpontra, nem derült ki.",
+     "why": "Az adatközpontok áram- és helyhiányára a tőke már az űrben keres választ, és az AI-cégek maguk is beszállnak az ellátási láncba.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "WPP: 11%-kal nő idén a reklámpiac, 2027-ben az AI-keresési hirdetések ugorhatnak",
+     "body": "A Wall Street Journal szerint a WPP 11%-ra emelte 2026-os globális reklámpiaci növekedési előrejelzését, és 2027-re az AI-alapú keresési hirdetések éles növekedését várja. A cikk fizetős, csak a címre és a leadre támaszkodunk.",
+     "why": "Ez az egyik kézzelfogható AI-bevételi modell, szemben a gyenge fogyasztói előfizetéssel – egy kisvállalkozás marketingköltésének is új csatornája lehet.",
+     "sources": [
+      {
+       "name": "WSJ (fizetős, csak cím/lead)",
+       "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humanoid",
+   "title": "Humanoid robotika",
+   "items": [
+    {
+     "title": "Counterpoint: a harmadik negyedévben 16 ezer humanoid, a kínai AgiBot az első",
+     "body": "A Counterpoint adatai szerint 2026 harmadik negyedévében több mint 16 000 humanoid robotot szállítottak világszerte, január–szeptemberben összesen 38 000 felett. A negyedéves piacrész: AgiBot 28,8%, Unitree 26,1%, UBTech 19,8%, Booster 5,3%, Galbot 5%; az UBTech kb. 1000-ről 3200 darabra növelte a volument. Az UBTech december 1-jén bemutatta a 59,3 kilós, 30 másodperces akkumulátorcserét tudó Walker S3-at, szállítási dátum nélkül. Az IDC más módszerrel hasonló sorrendet mér.",
+     "why": "A humanoid-darabszámot ma szinte teljesen kínai gyártók adják; a nyugati cégek még százas-ezres nagyságrendben mozognak.",
+     "sources": [
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/counterpoint-q3-2026-humanoid-shipments-agibot-ubtech",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "title": "Tesla: Musk szerint az Optimus adhatja a bevétel 80%-át, közben fogaskerékgépeket vásárolnak",
+     "body": "A december 3-i részvényesi közgyűlésen Musk „durva becslése” szerint hosszú távon az Optimus a bevétel kb. 80%-át adhatja; nagy léptékű gyártást 2027 negyedik negyedévére vár, a fremonti sor célja évi 1 millió robot. Ma az Optimus bevétele nulla. A Tesla november végén bejelentést tett a német kartellhivatalnál az EMAG-csoport eszközeinek megvásárlásáról; az EMAG hullámhajtóművek és bolygógörgős csavarok gyártásához készít gépeket. A Humanoids Daily számítása szerint heti 20 000 robothoz a 2025-ös világtermelés hatszorosának megfelelő reduktor kellene.",
+     "why": "A szűk keresztmetszet nem a szoftver, hanem a precíziós hajtómű; a Tesla gépgyártási kapacitást vesz, hogy ne a beszállítókra várjon.",
+     "sources": [
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/tesla-files-to-acquire-emag-assets-optimus-gear-machines",
+       "date": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "title": "EU: holnaptól a szoftver is „termék” – megjelent a humanoid-felelősségbiztosítás",
+     "body": "A módosított uniós termékfelelősségi irányelv december 9-től alkalmazandó: a humanoid vezérlőszoftvere is terméknek számít, a gyártó vétlen felelősséggel tartozik, a károsultnak elég a hibát és a kárt igazolnia. A svájci 1B insurtech hétfőn bejelentette a HUMANO-SURE biztosítást robotüzemeltetőknek, 2027 eleji indulással; árat és partnert nem közölt. Közben a párizsi Enchanted Tools felszámolás alá került, vevőt keres, ajánlatok december 11-ig érkezhetnek.",
+     "why": "A robot vásárlójának gyakorlati kérdése, ki viseli a kárt – ez új piacot nyit a biztosításnak és a megfelelőségi szolgáltatásoknak, miközben a tőkeszegény európai startupok buknak.",
+     "sources": [
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/1b-humano-sure-humanoid-robot-liability-insurance-eu",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/enchanted-tools-judicial-liquidation-mirokai-buyer",
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "title": "Agility Digit humanoid az amerikai légierőnél",
+     "body": "Az Asylon Robotics több millió dolláros, 18 hónapos szerződést nyert az amerikai légierőtől, amelyben az Agility Digit humanoidja a georgiai Robins légibázison repülőgép-ellenőrzést végez. A cél akár 50%-kal rövidebb feladatidő, és hogy egy kezelő öt vagy több robotot felügyeljen. Az Agility SPAC-egyesülése 2,5 milliárd dolláros előzetes értékeléssel zajlik; a lezárást nem tudtuk megerősíteni.",
+     "why": "A humanoidok első valódi bevétele a védelmi és logisztikai szerződésekből jön; az Agility lehet az első tőzsdei amerikai humanoid-cég, a szektor mércéje.",
+     "sources": [
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/asylon-agility-digit-air-force-robins-aircraft-inspections",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "The Robot Report",
+       "url": "https://www.therobotreport.com/agility-robotics-shareholders-approve-25b-humanoid-spac/",
+       "date": "nov. eleje, nem ellenőrzött"
+      }
+     ]
+    },
+    {
+     "title": "Kínai lábasrobot-exportkorlát: esett a Unitree és a Harmonic Drive",
+     "body": "A december 29-én hatályba lépő kínai exportszabály után a Unitree részvénye kb. 8%-ot esett Sanghajban, a japán Harmonic Drive Systems 5,2%-ot, az UBTech 3,8%-ot Hongkongban. A Citi szerint a Unitree bevételének kb. 40%-a külföldről jön, az UBTechre kisebb a hatás. Új részlet, hogy a szoftver- és technológiai kontroll minden lábas robotra kiterjed. Az időzítés két héttel egy tervezett Trump–Hszi-csúcs előtt van.",
+     "why": "Az exportkorlát tárgyalási eszköz is lehet; az európai vásárlók számára a kínai humanoidok beszerzése bizonytalanabbá válik.",
+     "sources": [
+      {
+       "name": "Humanoids Daily",
+       "url": "https://humanoidsdaily.com/news/china-export-controls-legged-robots-unitree",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "startup",
+   "title": "Startup-ökoszisztéma",
+   "items": [
+    {
+     "title": "Lengyel Viktor: 100 millió dolláros B-kör, 2 milliárdos értékelés tíz hónap alatt",
+     "body": "A varsói Viktor 100 millió dolláros B-kört zárt 2 milliárd dolláros értékelésen, a DST Global vezetésével, az Accel, a Balderton és a QuantumLight részvételével; májusban 75 millió dolláros A-kört gyűjtött. Az „AI-munkatárs” Slackben és Teamsben dolgozik, a cég szerint 80 ezernél több felhasználóval, tíz hónappal egy irányváltás után.",
+     "why": "Közép-kelet-európai cégnél ritka, hogy ilyen gyorsan nagy globális alapok vezessenek kört – a példa a régiós alapítóknak is mutatja a globális pozicionálás értékét.",
+     "sources": [
+      {
+       "name": "Tech.eu",
+       "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "The Recursive",
+       "url": "https://www.therecursive.com/warsaw-based-viktor-raises-100m-series-b-at-a-2b-valuation-ten-months-after-launch/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Védelmi tech: 30 millió dollár a londoni Arondite-nak, 175,5 millió eurós brit állami szerződések",
+     "body": "A volt Palantir-vezetők alapította Arondite 30 millió dolláros A-kört zárt a HV Capital vezetésével, a Schroders Capital, a Paladin és az Index Ventures részvételével. A Cobalt platform különböző gyártók drónjait, robotjait és szenzorait kezeli egy felületen; a cégnek brit hadseregi szerződései vannak. Ugyanaznap az EU-Startups címe szerint a brit kormány 175,5 millió euró értékű szerződést ad AI-hardveres startupoknak.",
+     "why": "Európában a védelmi szoftver a VC egyik legforróbb területe, és az állam vevőként is megjelenik – ez rövidítheti az első bevételig vezető utat.",
+     "sources": [
+      {
+       "name": "Tech.eu",
+       "url": "https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "EU-Startups (csak cím)",
+       "url": "https://www.eu-startups.com/2026/12/britain-backs-next-generation-ai-hardware-startups-with-e175-5-million-in-government-contracts/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "AI-alkalmazások: Ackman beszállt a Legorába, Higgsfield, DatologyAI és Kora körök",
+     "body": "Bill Ackman Pershing Square-e 20 millió dollárt tett a svéd jogi AI-cég, a Legora 550 millió dolláros E-körébe, és nyilvánosan bírálta a riválist, a Harveyt. A Bloomberg címe szerint az AI-videós Higgsfield kb. 15 milliárd dolláros értékelés közelében jár, a Reuters címe szerint a tanítóadatokra szakosodott DatologyAI 100 millió dollárt gyűjtött 1 milliárdos értékelésen, a Kora Security 20 millió dolláros seed-kört zárt AI-biztonsági ügynökökre.",
+     "why": "A tőke az alkalmazási rétegbe és az adat-, illetve biztonsági eszközökbe megy – de az értékelések törékenyek, ahogy a hétvégén bezárt Anything is mutatta.",
+     "sources": [
+      {
+       "name": "Tech.eu",
+       "url": "https://tech.eu/2026/12/07/bill-ackman-s-hedge-fund-invests-20m-in-legora-as-multi-billionaire-hits-out-at-harvey/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Bloomberg (csak cím)",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Reuters (csak cím)",
+       "url": "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Forbes",
+       "url": "https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Európai hét: 1,7 milliárd euró 70 ügyletben, szlovén robotika 34,5 millió euróval",
+     "body": "A Tech.eu heti összesítője szerint az elmúlt héten több mint 70 európai ügylet több mint 1,7 milliárd eurót hozott; a legnagyobbak az Aries Global 500 millió, a belga Aikido 370 millió dolláros köre 4 milliárdos értékelésen, a brit Riverlane 140 millió dollár és a francia Quandela 130 millió euró. A ljubljanai Sunrise Robotics 34,5 millió eurós A-kört zárt az Atomico vezetésével ipari robotikára, a litván Ace Waves 10 millió dollárt kapott. Novemberben 27 európai exit volt, kb. 31%-kal kevesebb, mint októberben.",
+     "why": "A régióból is lehet nagy nemzetközi tőkét bevonni, de az exitek lassulása miatt a befektetők óvatosabban szállnak ki – ez a következő körök árazásában is megjelenik.",
+     "sources": [
+      {
+       "name": "Tech.eu",
+       "url": "https://tech.eu/2026/12/07/european-tech-weekly-recap-eur17b-in-deals-and-novembers-highlights/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "The Recursive",
+       "url": "https://therecursive.com/cee-startup-tech-weekly-atomico-leads-series-a-round-for-slovenias-sunrise-robotics",
+       "date": "dátum nem látható"
+      }
+     ]
+    },
+    {
+     "title": "Magyar szál: MeOut Summit és csatlakozás a startup-nemzetek szövetségéhez",
+     "body": "Az első budapesti MeOut Summiton több mint 1600 résztvevő és közel 50 kockázatitőke-alap, illetve angyalhálózat volt jelen, közel 300 jelentkezőből 22 startup pitchelt. Magyarország 29. országként csatlakozott az Europe Startup Nations Alliance-hoz. A panelek szerint a szűk keresztmetszet a tőke, a nagyvállalati értékesítés és a mentorálás; 2029-re legalább egy 500 millió feletti értékű cég és 50 millió helyi angyaltőke a cél. Új magyar kört vagy exitet az időablakban nem találtunk.",
+     "why": "A hazai ökoszisztéma tehetségben erős, tőkében gyenge – a következő lépés a magántőke és az angyalbefektetők bevonása.",
+     "sources": [
+      {
+       "name": "The Recursive",
+       "url": "https://www.therecursive.com/hungary-is-back-what-is-the-next-step-for-the-ecosystem/",
+       "date": "2026-12-02"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kvantum",
+   "title": "Kvantum és deep tech",
+   "items": [
+    {
+     "title": "Kilenc európai kvantumkulcs-cég hibrid titkosítást sürget, az NSA „azonnali” átállást kér",
+     "body": "Kilenc európai kvantumkulcs-szétosztással (QKD) foglalkozó cég hétfőn közös nyilatkozatban kérte a hibrid, kvantumkulcs és kvantumbiztos algoritmus (PQC) kombinációjának bevezetését: a nagy kockázatú rendszerek 2030-ig, a többiek 2035-ig álljanak át, és kutatási támogatás helyett állami beszerzés legyen. A nyilatkozat a Bizottság november 25-i EU Quantum Act-javaslatára és az amerikai NSA december 2-i figyelmeztetésére reagál, amely AI-laborok kriptográfiai felfedezéseire hivatkozva sürgette a gyors átállást. December 5-én a lengyel Creotech Quantum 11 millió zlotys hibrid QKD–PQC szerződést kapott.",
+     "why": "A titkosításcsere kvantumgép nélkül is gyorsul; az állam lesz a fő vevő, ami beszállítói lehetőséget teremt.",
+     "sources": [
+      {
+       "name": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/nine-european-qkd-developers-issue-joint-statement-urging-hybrid-qkd-and-pqc-deployment-for-digital-sovereignty/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "CSO Online",
+       "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+       "date": "2026-12-03"
+      },
+      {
+       "name": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "title": "Brit ProQure: kiderültek a nyertesek, akár 75 millió fontos második fázis",
+     "body": "A brit kvantumgép-beszerzési program első fázisában az IonQ 12,9 millió fontot kapott egy 256 qubites gépre, az Infleqtion 14 millió fontot egy 1000 qubitesre, a Quantum Motion és a Diraq 14 millió fontot, az ORCA 11,8 millió fontot, a Rigetti brit egysége 8,5 millió fontot. A második fázis szerződései akár 75 millió fontosak lehetnek.",
+     "why": "Az állami beszerzés a kvantumcégek fő bevételi forrása lett; az előző adásban említett 140 millió fontos keret most konkrét szerződésekké vált.",
+     "sources": [
+      {
+       "name": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/",
+       "date": "2026-12-06"
+      },
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Nord Quantique: 64 millió dolláros A-kör, 1,4 milliárdos értékelés",
+     "body": "A kanadai Nord Quantique több mint duplájára, 64 millió dollárra bővítette A-körét 1,4 milliárd dolláros értékelésen; a befektetők több mint 90%-a kanadai. A cég 2030-ra ígér hibatűrő kvantumszámítógépet. Európában a brit Riverlane 140 millió dollárt, a francia Quandela 130 millió eurót gyűjtött az elmúlt héten.",
+     "why": "A kvantum-hardverbe áramló magántőke folyamatos, és a nemzeti tőke – kanadai, brit, francia – kulcsszerepet játszik.",
+     "sources": [
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Tech.eu",
+       "url": "https://tech.eu/2026/12/07/european-tech-weekly-recap-eur17b-in-deals-and-novembers-highlights/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Rigetti: 300 milliméteres szeleteken gyártat az Anderon öntödében",
+     "body": "A Rigetti az Anderon új-yorki öntödéjében gyártatja szupravezető kvantumchipjeit 300 milliméteres szilíciumszeleteken, az első processzor már elkészült; pénzügyi feltételeket nem közöltek. A Quantum Computing Report szerint az üzemet 1 milliárd dolláros CHIPS Act-támogatás segíti.",
+     "why": "A kvantumhardver a félvezetőipar szabványos gyártósoraira költözik – ez a méretezés és a költségcsökkentés feltétele.",
+     "sources": [
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/anderon-and-rigetti-computing-sign-300mm-wafer-manufacturing-agreement-following-first-processor-tapeout/",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Rosatom: orosz nemzeti kvantumfelhő 2027-ben",
+     "body": "Az orosz Rosatom 2027-ben indítaná nemzeti kvantumszámítási felhőjét; a moszkvai egyetemen egy semleges atomos prototípust az év végéig 100 qubitesre akarnak bővíteni.",
+     "why": "A kvantum is a technológiai blokkosodás terepe: Oroszország saját, nyugattól független infrastruktúrát épít.",
+     "sources": [
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/rosatom-plans-2027-launch-for-national-quantum-computing-cloud/",
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magyarorszag",
+   "title": "Magyarország",
+   "items": [
+    {
+     "title": "Forint 369 körül, emelkedő BUX, negyedszer nőtt az ipar",
+     "body": "A Portfolio élő tudósítása szerint az euró hétfő reggel 368,4, délután 369,5 forinton állt, este a forint kb. 0,1–0,2%-kal erősebb volt az euróval és 0,4–0,5%-kal a dollárral szemben; a dollár 339,5–340,5 forint között mozgott. A BUX kb. 1%-kal emelkedett, a MOL kivételével minden blue chip nőtt, a legnagyobb forgalom az OTP-ben volt. Az ipari termelés októberben havi alapon 2,8%-kal nőtt, a negyedik hónapja egymás után; a harmadik negyedéves GDP éves alapon 1,4%-kal bővült, ezzel az EU-ban a 17. helyen állunk.",
+     "why": "A forint a Fed-emelés előtt is stabil, a gyári lendület azonban egyelőre nem húzza fel a teljes gazdaságot.",
+     "sources": [
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/uzlet/20261207/felulteljesitessel-indul-a-het-a-magyar-tozsden-881938",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Portfolio",
+       "url": "https://portfolio.hu/deviza/20261207/eros-adatok-erkeztek-a-magyar-iparbol-araszol-elore-a-forint-881768",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Portfolio (élő)",
+       "url": "https://www.portfolio.hu/gazdasag/20261207/tisza-kormany-fontos-igeretet-tett-magyar-peter-2027-re-csuszhat-a-kormanydontes-paks-ii-rol-881784",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Ma megszűnik az árrésstop",
+     "body": "A november 30-i Magyar Közlöny szerint az élelmiszerekre és drogériai termékekre vonatkozó árrésstop december 8-án megszűnik, a boltok újra szabadon árazhatnak. A kormány indoka a mérséklődő infláció és az erősebb forint; Magyar Péter korábban azt mondta, az intézkedés a mezőgazdaságnak és a kisboltoknak árt.",
+     "why": "Az első napokban kiderül, mennyit áraznak át a láncok – ez a decemberi bevásárlásra és a januári inflációs adatra is hat.",
+     "sources": [
+      {
+       "name": "444",
+       "url": "https://444.hu/2026/12/01/december-8-an-szunik-meg-az-arresstop",
+       "date": "2026-12-01"
+      },
+      {
+       "name": "Pénzcentrum",
+       "url": "https://www.penzcentrum.hu/utazas/20261207/hetfo-reggeli-tulelocsomag-idojaras-hirek-arfolyamok-nevnap-2026-december-7-1210293",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "2027-es költségvetés: 4,9%-os hiánycél, Paks II-döntés 2027-re csúszhat",
+     "body": "Hétfőn lezárult a 2027-es költségvetés záróvitája: a hiánycél a GDP 4,9%-a, a kormányzati tartalék közel 400 milliárd forintra nő, az önkormányzatok kb. 176 milliárddal több támogatást kapnak. Magyar Péter szerint a végszavazás december 13–14. körül lehet, és kiszámítható, képletalapú béremelést ígért. A Portfolio hírfolyama a Forbesra és a TASS-ra hivatkozva azt írja, hogy a Paks II sorsáról a kormány legkorábban márciusban dönt; ez másodlagos forrás.",
+     "why": "A 4,9%-os hiány uniós összevetésben magas, ezt a hitelminősítők és a forint is figyelik; Paks II sorsa az energiastratégia legnagyobb kérdőjele.",
+     "sources": [
+      {
+       "name": "Portfolio (élő)",
+       "url": "https://www.portfolio.hu/gazdasag/20261207/tisza-kormany-fontos-igeretet-tett-magyar-peter-2027-re-csuszhat-a-kormanydontes-paks-ii-rol-881784",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Uniós pénzek és SAFE-védelmi hitel: nagy összegek a láthatáron",
+     "body": "Magyar Péter december 4-én kb. 6000 milliárd forint uniós forrás érkezését várta december és február között; a pénzügyminisztérium szerint a helyreállítási alapból előlegezett kb. 2200 milliárd forint decemberben térülhet meg. A kormány az uniós SAFE-védelmi hitelből 5,4 milliárd eurót kért, a Tanács november 19-én jóváhagyta a módosított tervet; kb. 3,45 milliárd euró légvédelemre és drónelhárításra, kb. 602 millió euró az M49-es autóútra menne. Az előbbi csak cikkivonat alapján ismert.",
+     "why": "Ha a pénz megérkezik, nő a költségvetés és a forint mozgástere; csúszás esetén romlanak a hiányszámok. A SAFE-projektek hazai beszállítóknak is lehetőséget jelentenek.",
+     "sources": [
+      {
+       "name": "Portfolio (kivonat)",
+       "url": "https://www.portfolio.hu/gazdasag/20261204/magyar-peter-bejelentette-valtozik-a-valasztasi-rendszer-durva-ugyek-derultek-ki-a-titkosszolgalatrol-881314",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/unios-forrasok/20261202/bejelentkezett-2000-milliard-forintnyi-plusz-eu-forrasert-a-magyar-kormany-880750",
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "title": "14 ezer milliárd forint betét: állami megtakarítási termék és bankprofit",
+     "body": "A háztartási betétek meghaladják a 14 000 milliárd forintot; a Portfolio egy forgatókönyve szerint egy francia típusú állami megtakarítási termék akár negyedével csökkenthetné a bankok profitját – ez becslés, nem döntés. A Pénzcentrum szerint a BlackRock arra figyelmeztet, hogy a tőkét ne politikai nyomással tereljék a hazai piacra. A Magyar Nemzeti Bank évzáró kamatdöntő ülése a kivonatok szerint december 15-én lesz.",
+     "why": "Az OTP és a bankszektor jövedelmezősége, valamint a betéti kamatok alakulása múlhat rajta – a vállalkozások finanszírozási költségére is hat.",
+     "sources": [
+      {
+       "name": "Portfolio (élő)",
+       "url": "https://www.portfolio.hu/gazdasag/20261207/tisza-kormany-fontos-igeretet-tett-magyar-peter-2027-re-csuszhat-a-kormanydontes-paks-ii-rol-881784",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "MNB (kivonat)",
+       "url": "https://mnb.hu/en/monetary-policy/the-monetary-council",
+       "date": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "title": "Európai Unió",
+   "items": [
+    {
+     "title": "Hétéves uniós költségvetés: új kísérlet december 17–18-án",
+     "body": "A november végi rendkívüli csúcs megegyezés nélkül ért véget, Macron azzal fenyegetett, hogy decemberben lezárja a tárgyalást. Costa kompromisszumos javaslata 1,78 ezer milliárd euró a 2028–34-es időszakra, kb. 10%-kal a Bizottság eredeti javaslata alatt. Meloni és Jetten holland miniszterelnök rugalmasabb időzítést szeretne; Magyar Péter szerint a kormány nem enged.",
+     "why": "A keret csúszása a magyar kohéziós forrásokat és a pályázati rendszer jövőjét is érinti.",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit",
+       "date": "2026-11-28"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/21/eu-budget-costa-pitches-more-cuts-big-tech-tax-to-break-deadlock",
+       "date": "2026-11-21"
+      }
+     ]
+    },
+    {
+     "title": "Ukrajna-finanszírozás: 45 milliárd euró 2027-re, Trump fenyegetése nyomán nő a teher",
+     "body": "A Tanács döntése szerint 2027-re legfeljebb 45 milliárd euró hozzáférhető Ukrajnának a 90 milliárdos hitelkeretből; az Euronews szerint Magyarország, Szlovákia és Csehország továbbra sem vesz részt benne. Trump hétfőn azt írta, költségvetés nélkül nem tud további külföldi segélyt adni, Ukrajnát sem. A december 4-i európai–ukrán–amerikai egyeztetés után a béketárgyalások következő fordulójának nincs időpontja.",
+     "why": "Ha Washington visszalép, a finanszírozás terhe Európára hárul – ez a hétéves költségvetési vitát is élezi.",
+     "sources": [
+      {
+       "name": "EUR-Lex",
+       "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2623",
+       "date": "2026-11-23"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "title": "EKB: a következő elnök költségvetési fegyelemre int, emelés várható",
+     "body": "A Portfolio beszámolója szerint a jövő év elején hivatalba lépő EKB-elnök a magas adósságú tagállamoknak a középtávú tervek követését javasolta; a cikket csak kivonatból ismerjük. Az euróövezeti infláció 3,7%-ra csökkent, az MUFG szerint az EKB decemberben erősen jelzett egy negyedpontos emelést. A francia hiány idén kb. 5,4%.",
+     "why": "Ha a francia kockázati felár nő, az az euróövezeti hozamokon keresztül a forintra és a magyar állampapírokra is hat.",
+     "sources": [
+      {
+       "name": "Portfolio (kivonat)",
+       "url": "https://www.portfolio.hu/deviza/20261207/figyelmeztette-a-tagallamokat-az-ekb-kovetkezo-elnoke-egy-mod-van-ra-hogy-konnyen-elkeruljek-az-adossagvalsagot-881902",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most",
+       "date": "2026-12-01"
+      },
+      {
+       "name": "MUFG Research",
+       "url": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/",
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "title": "„Európai preferencia”: kiszorulhat Kína a közbeszerzésekből",
+     "body": "Az ipari gyorsítási rendelet (Industrial Accelerator Act) „európai preferenciája” gyakorlatilag kizárná a kínai cégeket az uniós közbeszerzésekből és támogatásokból; a tagállami álláspont év végére várható. A német 2027-es költségvetés 210,4 milliárd euró nettó hitelfelvétellel számol, a Bundesrat december 18-án dönt.",
+     "why": "A magyar akkumulátor- és autógyárak – CATL, BYD – számára ez egyszerre kockázat és lehetőség; a német fiskális lazítás a magyar exportnak segíthet.",
+     "sources": [
+      {
+       "name": "Euronews (kivonat)",
+       "url": "https://www.euronews.com/2026/12/02/europe-tonight-nato-tensions-flare-over-ukraine-as-eu-seals-power-deal-backs-cyprus",
+       "date": "2026-12-02"
+      },
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/gazdasag/20261127/megvan-az-uj-nemet-koltsegvetes-jelentos-hitelfelvetel-johet-879752",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "title": "USA",
+   "items": [
+    {
+     "title": "Péntekig költségvetés kell, különben leállás – Trump az Ukrajna-segéllyel fenyeget",
+     "body": "A Kongresszusnak péntekig kell költségvetést elfogadnia, különben leáll a szövetségi kormány. Trump hétfőn azt írta, finanszírozás nélkül nem tud további külföldi segélyt adni, beleértve Ukrajnát; a szenátusban közben egy olyan módosításról egyeztetnek, amely az Irán elleni katonai műveletek finanszírozását vonná meg.",
+     "why": "Egy leállás a Fed-emelés hetén tovább növelné a piaci bizonytalanságot, és az európai biztonsági terheket is emelheti.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Schumer 2028-ban visszavonul, januártól demokrata Kongresszus",
+     "body": "Chuck Schumer, a szenátusi demokraták 76 éves vezetője bejelentette, hogy 2028-ban nem indul újra, noha december 1-jén újraválasztották frakcióvezetőnek. A félidős választás után a demokraták mindkét házban többséget kaptak, az új Kongresszus január 3-án alakul meg.",
+     "why": "2027-től megváltoznak az erőviszonyok a vámokról, a költségvetésről és az Irán-politikáról szóló döntésekben.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "300 millió dolláros TikTok-egyezségi pénz washingtoni projektekre",
+     "body": "A kormány a ByteDance-szel augusztusban kötött egyezségből származó 300 millió dollárt a Nemzeti Park Szolgálat számlájára irányítja, washingtoni projektekre. Kritikusok szerint ez megkerüli a Kongresszus költési jogát.",
+     "why": "Az amerikai piacon működő külföldi tech-cégek számára jelzés, hogy a szabályozási viták pénzügyi egyezséggel és politikai felhasználással is végződhetnek.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects",
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kina",
+   "title": "Kína",
+   "items": [
+    {
+     "title": "Politikai Bizottság: munkahelyek védelme és stabilizálás",
+     "body": "Az SCMP hétfői címe szerint a Politikai Bizottság a munkahelyek védelmét és a gazdaság stabilizálását ígérte a hazai és globális bizonytalanság közepette; a cikk fizetős, számokat nem ismerünk. A decemberi ülés a következő évi gazdaságpolitika irányát jelöli ki; a novemberi külkereskedelmi adat még nem jelent meg.",
+     "why": "A foglalkoztatásra helyezett hangsúly további ösztönzőket és exportnyomást jelezhet – ez az EU-val való súrlódást is erősítheti.",
+     "sources": [
+      {
+       "name": "SCMP (fizetős, csak cím)",
+       "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "Comac: 210 C919-es és 40 regionális gép megrendelése",
+     "body": "A kínai Comac a zhuhai légibemutatón 210 C919-es és 40 regionális repülőgépre kapott megrendelést. Az SCMP keddi címe szerint amerikai beszállítók a technológiai tilalom kockázata ellenére nagyobb szerepet kapnak a C929-es szélestörzsű projektben.",
+     "why": "A kínai technológiai önellátás és az amerikai beszállítói függés egyszerre látszik – az Airbus és a Boeing számára hosszú távú verseny.",
+     "sources": [
+      {
+       "name": "SCMP (csak cím)",
+       "url": "https://www.scmp.com/economy/article/3377079/chinas-comac-wins-orders-210-c919-jets-and-40-regional-aircraft-air-show",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "SCMP (csak cím)",
+       "url": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "title": "Német cégek: javul a kínai üzleti kilátás",
+     "body": "Az SCMP hétfői címe szerint a Kínában működő német cégek egyre derűlátóbbak; ugyanaznap két interjú is az EU–Kína kereskedelmi háború elkerüléséről szól.",
+     "why": "A német beszállítói láncban dolgozó magyar kkv-knak a kínai kereslet javulása közvetett lehetőség – az EU-s „európai preferencia” viszont ellenirányba hat.",
+     "sources": [
+      {
+       "name": "SCMP (csak cím)",
+       "url": "https://www.scmp.com/economy/article/3377152/chinas-business-outlook-getting-more-upbeat-german-firms-say",
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vilag",
+   "title": "Világpolitika",
+   "items": [
+    {
+     "title": "Irán: „valódi békét” akar, de kész a visszavágásra; Bessent szerint elfogynak az olajbevételek",
+     "body": "Aragcsi iráni külügyminiszter olyan megállapodást sürget, amely „valódi békét” hoz, de szerinte országuk minden eddiginél jobban felkészült a visszavágásra. Scott Bessent amerikai pénzügyminiszter szerint Irán a hónap végére elveszíti összes olajbevételét. Az Al Jazeera élő tudósításának címe szerint Rijád felett rakétát lőttek le.",
+     "why": "Az olajár novemberi 20%-os esése ellenére a Perzsa-öböl kockázata nem szűnt meg – az energiaár továbbra is a legnagyobb inflációs kérdőjel.",
+     "sources": [
+      {
+       "name": "Al Jazeera (élő)",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "title": "Hormuz: újabb tankertalálat, több mint 500 húszi célpont elleni csapás",
+     "body": "Az Al Jazeera hétfői élő tudósításának címe szerint a Hormuzi-szorosnál egy újabb tankert találat ért, és több mint 500 húszi célpontot támadtak Jemenben; részleteket az oldal nem közöl.",
+     "why": "A szállítási és biztosítási költségek magasak maradnak, ami az európai importárakba is beépül.",
+     "sources": [
+      {
+       "name": "Al Jazeera (élő)",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "133 állam a háborús jog mellett a jordániai konferencián",
+     "body": "Egy jordániai konferencián 133 állam támogatta a háborús jogi normák betartásáról szóló nyilatkozatot, Mianmar és Izrael nem. Az aláírók felülvizsgálják a hadviselő felek támogatását aszerint, betartják-e a szabályokat.",
+     "why": "A fegyverexport és a katonai támogatás feltételei szigorodhatnak, ami a védelmi ipar exportlehetőségeit is érinti.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference",
+       "date": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palyazatok",
+   "title": "Pályázatok",
+   "items": [
+    {
+     "title": "START Program 6. évad: 16 millió forint fiatal, ötletfázisú vállalkozóknak – jan. 17.",
+     "body": "Kinek: 18–27 éves, ötletfázisú fiatal vállalkozóknak. Mennyi és hogyan: összesen 16 millió forint vissza nem térítendő ösztöndíj (5+5+3+3 millió), plusz ingyenes képzés és mentorálás. Határidő: 2027. január 17. éjfél. Beadás: egyszerű – egyoldalas üzleti terv és legfeljebb kétperces videó. A képzés március 5-én indul, a döntő június 11-én lesz. A forrás az Eduline cikke; a hivatalos oldalt (Nemzeti Tehetség Program) beadás előtt érdemes ellenőrizni.",
+     "why": "A legkönnyebben beadható magyar ötletfázisú lehetőség most: kevés papírmunka, valódi pénz és mentorálás.",
+     "sources": [
+      {
+       "name": "Eduline",
+       "url": "https://eduline.hu/palyakezdes/20261129_fiatal-vallalkozok-16-millio-forint",
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "title": "Hazai kockázati tőke: a Hiventures 17 milliárdos korai alapja és a bizonytalan jövő",
+     "body": "A Hiventures februárban 17 milliárd forintos alapot jelentett be korai fázisú AI-, deeptech- és greentech-cégeknek, cégenként akár 300 ezer euró tőkével; új decemberi kiírást nem találtunk. Egy szeptemberi Portfolio-cikk szerint Tanács Zoltán minisztériuma a Hiventures szerepét megszüntetné, és magántőkés megoldásokat vezetne be – ezt csak összefoglalóból ismerjük, ellenőrizendő. A 2027-es költségvetésben az NKFI Alap több mint 30%-kal nőhet.",
+     "why": "Induló cégnek most a kapcsolatépítés a cél: az állami korai tőke átalakul, a pontos új formát érdemes figyelni.",
+     "sources": [
+      {
+       "name": "Economx",
+       "url": "https://www.economx.hu/magyar-gazdasag/2026/02/18/hiventures-tokealap-startup-befektetes-824086/",
+       "date": "2026-02-18"
+      },
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/gazdasag/20260904/tanacs-zoltanek-felraznak-a-magyar-kutatast-tobb-penz-uj-missziok-es-teljes-rendszeratalakitas-jon-860558",
+       "date": "2026-09-04"
+      }
+     ]
+    },
+    {
+     "title": "Működő kkv-knak: GINOP Plusz innovációs pályázat és Erasmus fiatal vállalkozóknak",
+     "body": "A GINOP Plusz 2.1.3-24 kkv-innovációs felhívás 30–100 millió forint vissza nem térítendő támogatást kínál már működő cégeknek, határideje egy keresési találat szerint december 18. – ellenőrizendő, és nem ötletfázisnak szól; a beadás közepesen nehéz. Az Erasmus for Young Entrepreneurs külföldi tapasztalatszerzést támogat induló vállalkozóknak, egy aggregátor szerint december 30-i határidővel, összeg nélkül.",
+     "why": "Rövid határidők: aki indulna, a hivatalos oldalon most ellenőrizze a dátumokat.",
+     "sources": [
+      {
+       "name": "NKFIH",
+       "url": "https://nkfih.gov.hu/palyazoknak",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "PAFI",
+       "url": "https://pafi.hu/palyazatok/vallalkozasfejlesztes",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "title": "Uniós korai fázis: VALLEYS dec. 14., EIT Jumpstarter 2027",
+     "body": "A Horizon Europe-ből finanszírozott VALLEYS Open Call 1 10–40 ezer eurós támogatást ad, határideje december 14., 17 óra; a magyar jogosultságot nem tudtuk ellenőrizni, a forrás másodlagos. Az EIT Jumpstarter 2027 ötletfázisú csapatoknak szól, 2500, 5000 vagy 10 000 eurós díjjal és hét hónapos programmal; a jelentkezés 2027 elején nyílik, magyar csapatok is indulhatnak.",
+     "why": "Kis összegek, de viszonylag egyszerű beadás – jó első lépés egy nemzetközi pályázati előélethez.",
+     "sources": [
+      {
+       "name": "The Grant Index",
+       "url": "https://thegrantindex.com/guides/startup-grants-closing-december-2026/",
+       "date": "2026-12-05"
+      },
+      {
+       "name": "EIT Jumpstarter",
+       "url": "https://eitjumpstarter.eu",
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "title": "Emlékeztető: EIC Accelerator jan. 20., Women TechEU jan. 14., DOE Genesis jan. 15.",
+     "body": "Az Európai Innovációs Tanács Accelerator programjánál a rövid pályázat bármikor beadható, a következő teljes határidő hivatalosan 2027. január 20. (a keresőkben felbukkanó december 17. nem hivatalos); támogatás legfeljebb 2,5 millió euró plusz 1–10 millió euró tőke, nehéz beadni. A Women TechEU 75 ezer eurót ad női alapítású deep-tech startupoknak, január 14-ig. Az amerikai energiaügyi minisztérium 20 millió dolláros Genesis-felhívása kvantum- és AI-csapatoknak január 15-ig nyitott. A Startup Hungary Frontier Fellowship határideje december 7-én lejárt.",
+     "why": "A januári határidőkhöz most kell elkezdeni a felkészülést.",
+     "sources": [
+      {
+       "name": "EIC",
+       "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+       "date": "2026-12-08"
+      },
+      {
+       "name": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/u-s-department-of-energy-launches-20-million-genesis-mission-platform-rd-partnerships-call-open-to-quantum-ai-and-modeling-teams/",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Quasa",
+       "url": "https://quasa.io/hu/media/a-frontier-fellowship-otlet-nelkul-is-fogad-kutatokat-december-7-ig",
+       "date": "2026-10-25"
+      }
+     ]
+    },
+    {
+     "title": "Politikusi posztok: Magyar Péter, Kapitány István, Tanács Zoltán",
+     "body": "Magyar Péter: az időablakban közösségimédia-posztról nem találtunk beszámolót; hétfőn a parlamentben napirend előtt kérte a csádi misszióról és az Alkotmányvédelmi Hivatal vizsgálatáról szóló jelentések titkosításának feloldását, és kiszámítható, képletalapú béremelést ígért (Portfolio). A december 4-i kormányinfón bejelentette, hogy 22 hazai fejlesztés 31 milliárd forint támogatást kap 242 milliárdos összberuházás mellett. Kapitány István: az ablakban nem találtunk posztot; utolsó ismert posztja december 4-i Facebook-videó az MVM ünnepi kikapcsolási moratóriumáról. Tanács Zoltán: az ablakban nem találtunk posztot; december 1-jén Brüsszelben nemzetközi megállapodást sürgetett az AI biztonságos fejlesztéséről. Új pályázati kiírást egyik politikus sem jelentett be. A közösségi oldalak bejelentkezés nélkül nem olvashatók, a tartalom hírcikkekből származik.",
+     "why": "A 31 milliárdos beruházástámogatás és a béremelési képlet a vállalati tervezést érinti; a 2027-től nyílt pályázati rendszer a kulturális kereteknél is jelzés.",
+     "sources": [
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/gazdasag/20261207/tisza-kormany-fontos-igeretet-tett-magyar-peter-2027-re-csuszhat-a-kormanydontes-paks-ii-rol-881784",
+       "date": "2026-12-07"
+      },
+      {
+       "name": "Index",
+       "url": "https://index.hu/belfold/2026/12/04/kormanyzati-sajtotajekoztato-magyar-peter-kormany-bejelentes/magyar-peter-22-magyarorszagi-fejlesztest-tamogatunk-31-milliard-forinttal",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "Index",
+       "url": "https://index.hu/gazdasag/2026/12/04/mvm-kikapcsolasi-moratorium-karacsony-unnep-kapitany-istvan/",
+       "date": "2026-12-04"
+      },
+      {
+       "name": "444",
+       "url": "https://444.hu/2026/12/01/tanacs-zoltan-nemzetkozi-megallapodasra-van-szukseg-a-mesterseges-intelligencia-biztonsagos-fejleszteserol",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "title": "Lassuló AI-láz, koncentrálódó pénz",
+   "body": "A chipszektor 600 milliárd dolláros hétfői vesztesége, az Nvidia elhalasztott beszámolója, a laborok „megállási pont” vitája és a CoreWeave részvénykibocsátása egy irányba mutat: a számítási kapacitás iránti kereslet kiszámíthatatlanabb lett. Közben a Blue Origin 10 milliárdja, a Viktor 2 milliárdos értékelése és a Legora köre mutatja, hogy a pénz nem tűnik el, csak szűkebb körbe koncentrálódik."
+  },
+  {
+   "title": "Globális kamatemelési hullám és a forint",
+   "body": "A Fed, a kanadai, az új-zélandi, várhatóan az EKB és a japán jegybank is emel, a 10 éves amerikai hozam 5% körül. A forintot most az ipari adat és az uniós pénzek várható érkezése tartja; a 4,9%-os hiánycél és a december 15-i MNB-döntés lesz a következő próba."
+  },
+  {
+   "title": "Hajtómű, exportkorlát, felelősség: a humanoid-verseny új frontjai",
+   "body": "A Tesla EMAG-vásárlása, a kínai lábasrobot-exportkorlát és a Harmonic Drive esése szerint a verseny a reduktorokban dől el, nem a szoftverben. Az EU szerdától hatályos termékfelelősségi szabálya pedig azt jelenti, hogy Európában a robotért valakinek felelnie kell – ez lassíthatja a bevezetést, de új szolgáltatási piacot nyit."
+  },
+  {
+   "title": "Állam mint vevő: kvantum, védelem, titkosítás",
+   "body": "A brit ProQure-szerződések, a brit 175,5 millió eurós AI-hardver-megrendelések, a lengyel QKD-szerződés és a magyar SAFE-hitel mind azt mutatják, hogy a mélytechnológiai és védelmi startupok első nagy vevője az állam."
+  }
+ ],
+ "opportunities": [
+  {
+   "title": "Robotüzemeltetési megfelelőség és dokumentáció",
+   "body": "Szerdától az EU-ban a robotszoftver is termék: kockázatelemzés, eseménynaplózás és biztosítási tanácsadás kis- és középvállalatoknak, amelyek robotot vagy cobotot vezetnek be.",
+   "risk": "A díjak és a kárgyakoriság ismeretlenek; a nagy biztosítók és gyártók maguk is kínálhatják a szolgáltatást."
+  },
+  {
+   "title": "Árrésstop után: termelői és kisbolti árazási tanácsadás, közvetlen értékesítés",
+   "body": "A szabad árazás visszatérésével a kistermelők és kisboltok újratárgyalhatják árrésüket; árazási eszközök, közvetlen termelői értékesítési platformok iránt nőhet a kereslet.",
+   "risk": "A vásárlók árérzékenysége és a nagy láncok alkuereje szűkítheti a mozgásteret; politikai visszarendeződés is lehetséges."
+  },
+  {
+   "title": "START Program: 16 milliós ösztöndíj egy egyoldalas tervvel",
+   "body": "18–27 éves ötletgazdáknak a január 17-i határidőig érdemes beadni; a mentorálás és a kapcsolatok önmagukban is értéket adnak.",
+   "risk": "Erős a verseny, és a díjak csak a legjobbaknak jutnak; a határidőt a hivatalos oldalon ellenőrizni kell."
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Kedd, dec. 8.",
+   "what": "Megszűnik az árrésstop; ausztrál jegybank (várhatóan tart); a Fed kétnapos ülésének első napja"
+  },
+  {
+   "when": "Szerda, dec. 9.",
+   "what": "Fed-kamatdöntés és előrejelzés; kanadai és új-zélandi jegybank (emelés várható); Nvidia 10-Q határidő; Broadcom, Adobe gyorsjelentés; az EU termékfelelősségi irányelvének alkalmazása"
+  },
+  {
+   "when": "Csütörtök, dec. 10.",
+   "what": "Novemberi amerikai infláció; svájci jegybank; Jensen Huang tanúvallomása; Costco gyorsjelentés"
+  },
+  {
+   "when": "Péntek, dec. 11.",
+   "what": "Amerikai költségvetési határidő (kormányzati leállás veszélye); Enchanted Tools vevőajánlati határidő"
+  },
+  {
+   "when": "Hétfő, dec. 14.",
+   "what": "VALLEYS Open Call határidő; a 2027-es magyar költségvetés végszavazása e napok körül"
+  },
+  {
+   "when": "Kedd, dec. 15.",
+   "what": "MNB kamatdöntés (kivonat szerint)"
+  },
+  {
+   "when": "Dec. 17–18.",
+   "what": "EU-csúcs a hétéves költségvetésről; EKB-döntés (dátum nem megerősített); dec. 18. német Bundesrat-döntés"
+  },
+  {
+   "when": "Dec. 29.",
+   "what": "Hatályba lép a kínai lábasrobot-exportszabály"
+  }
+ ]
+}
