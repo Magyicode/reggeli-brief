@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-09",
+   "title": "Fed-nap: MI-riadó a titkosításban, uniós fék Kínának, itthon 2,2%",
+   "headline": "Ma este nyolckor jön a Fed szinte biztos kamatemelése; kedden a szoftvercégek húzták fel a Wall Streetet, szerdán Ázsiában a chipek esnek. A nap tech-története az MI és a biztonság: a Microsoft törvényi féket kér a legerősebb modellekre, egy MI-vel talált titkosítási gyengeség miatt az NSA gyors frissítést sürget, Brüsszel pedig ma mutatja be Kína-csomagját. Itthon 2,2%-ra gyorsult az infláció, a forint 368–369 között áll.",
+   "duration": 927.8
+  },
+  {
    "date": "2026-12-08",
    "title": "Chipesés és Tesla-zuhanás a Fed előtt; a laborok a megállásról vitáznak",
    "headline": "Hétfőn a chipszektor vitte lejjebb a Wall Streetet: az Nvidia 6%-ot esett, mert elhalasztotta negyedéves beszámolóját, a Tesla pedig 10,7%-ot, miután megszakadtak a SpaceX-szel folytatott egyesülési tárgyalások – mindez egy nappal a szinte biztos Fed-kamatemelés előtt. Közben az Anthropic és az OpenAI vezetői nyíltan a fejlesztés „megállási pontjáról” beszélnek. Itthon ma megszűnik az árrésstop, a forint 369 körül áll.",
