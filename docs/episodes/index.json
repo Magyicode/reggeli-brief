@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-14",
+   "title": "Kínai chipnyomok, visszatérő KATA, ünnepi tűzszünet",
+   "headline": "Független elemzés szerint kínai AI-laborok a legújabb Nvidia-chipeket használhatták, miközben Peking a buboréktól tart. Itthon visszatér a KATA, a héten pedig MNB-, EKB- és japán kamatdöntés jön.",
+   "duration": 944.8
+  },
+  {
    "date": "2026-12-11",
    "title": "Fekete csütörtök: zuhanó Wall Street, 369-es forint, drága áram",
    "headline": "A Fed-emelés után a gyorsuló amerikai maginfláció és az AI-finanszírozási félelmek közel 3%-os esést hoztak a Wall Streeten, a dollár 21 hónapos csúcsra ment, a forint 369 fölé gyengült. Itthon 520 milliárd forintos év végi átcsoportosítás és 514 eurós áramár, Brüsszelben von der Leyen bejelentette, hogy 2029-ben távozik.",
@@ -100,7 +106,7 @@
    "date": "2026-10-26",
    "title": "Drága pénz, drága energia, drága AI – szuperhét előtt a piacok",
    "headline": "Az olaj 6%-ot esett az iráni diplomáciára, de a gáz 2022 óta nem volt ilyen drága; a Meta akár 95 milliárd dollár részvénnyel finanszírozná az AI-t, itthon pedig napokon belül jön a 2027-es költségvetés és az új kata.",
-   "duration": 887.3
+   "duration": 887.2
   }
  ]
 }
