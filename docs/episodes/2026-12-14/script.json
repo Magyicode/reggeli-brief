@@ -1,0 +1,244 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, december tizennegyedike, hétfő. Noémi vagyok, és itt van velem Tamás, az elemzőnk. A hétvégéről hozzuk a kínai mesterséges intelligencia laborok chipnyomait, egy visszatérő adónemet, a KATÁ-t, ünnepi tűzszüneteket Ukrajnában, és egy sűrű jegybanki hetet. A végén pedig pályázatok, köztük egy péntekig nyitva álló határidő."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! A hét kulcsszava az alku. Alkudoznak Miamiban az amerikaiak és a kínaiak, januárra tolódnak az uniós pénzügyi döntések, és a jegybankok is kivárnak vagy szigorítanak. Kezdő vállalkozónak pedig az a fő üzenet, hogy most érdemes előre számolni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. A csütörtöki zuhanás után pénteken vegyes volt a kép Amerikában. Az S&P 500 bő negyed százalékot emelkedett, a technológiai súlyú Nasdaq több mint egy százalékot, a Dow viszont harmad százalékot esett. Heti alapon így is mindhárom két és fél, három és fél százalék közötti mínuszban zárt. Budapesten a BUX közel egy egész hét tized százalékot gyengült, pedig a Richter rekordon zárt. Hétfő reggel Ázsia pattan, a japán Nikkei két százalék fölött jár."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Két dolog fontos még. Az olaj pénteken nagyjából hat százalékot esett, a Brent nyolcvanöt dollár alá került. És bár az amerikai jegybank múlt szerdán negyed százalékponttal kamatot emelt, a tízéves hozam a héten öt százalék fölöttről négy egész kilenc tized alá csúszott. A forint péntek délben háromszázhatvannyolc körül állt az euróval szemben, hétfő reggeli friss jegyzést nem találtunk. Kedden dönt a Magyar Nemzeti Bank, a Portfolio szerint az elemzők nagy többsége tartást vár, öt és fél százalékon. Európában pénteken a német index is bő egy százalékot veszített, a bitcoin pedig a hétvégén negyvennyolcezer dollár alatt oldalazott."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Jöjjön a technológia. Egy független elemzés érdekes nyomozást közölt: a nyilvánosan letölthető kínai modellek súlyainak mintázatából arra következtet, milyen hardveren készülhettek. Az eredmény szerint hat kínai szereplőnél is felbukkannak az Nvidia legújabb, Blackwell chipjeinek nyomai, köztük a DeepSeeknél, az Alibabánál és a Tencentnél."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Ez komoly állítás, de óvatosan kell kezelni. A szerző maga mondja, hogy modellezett becslésről van szó, egyetlen forrásból, és nem bizonyítja, hogy bárki szabályt sértett volna, vagy hogy hogyan jutottak a chipekhez. Ha viszont igaz, az amerikai exportkorlátozások lyukasabbak, mint hittük. Ez pedig éppen a keddi csúcstalálkozó előtt kerül napirendre, ahol a chipek is téma lehetnek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Közben Kína maga is aggódik. A Bloomberg szerint Hszi Csin-ping és más vezetők a mesterséges intelligencia buborék veszélyére figyelmeztetnek. A Wall Street Journal névtelen forrásai pedig azt írják, hogy a sanghaji pártvezető bukásában is szerepet játszott Hszi elégedetlensége a város ilyen irányú politikájával. Mindkét cikk fizetős, csak a bevezetőt láttuk."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A tőzsdén is látszik a túlfűtöttség. A Bloomberg szerint egy kétszeres tőkeáttételű alap, amely a dél-koreai memóriagyártó SK Hynix részvényére fogadott, hatalmas emelkedés után több mint nyolcvan százalékot zuhant. A tanulság egyszerű: a tőkeáttételes termék mindkét irányba felnagyít, és kisbefektetőnek különösen veszélyes. Egyetlen alap még nem trend, de figyelmeztető jel."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Két rövidebb hír. Vasárnap este a Microsoft felhőjében egy tárhelyhiba több mint tucatnyi szolgáltatást érintett világszerte. A cég szerint valószínűleg egy friss módosítás okozta, nem támadás. Az OpenAI pedig tucatnyi kéziratot tett közzé, amelyek régóta nyitott matematikai problémák megoldását állítják, részben gépileg ellenőrzött bizonyítással."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A matematikánál várnék a független szakmai ítéletre. A felhőkiesés viszont gyakorlati lecke: ha a céged bevétele egyetlen szolgáltatótól függ, kérdezd meg, mi a terved egy leállásra, és mit fizet a szerződés szerint a szolgáltató. Sokszor csak jóváírást, az elveszett forgalmat nem."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. December huszonkilencedikétől Kína engedélyhez köti egyes lábas robotok, ízületek, ügyes robotkezek és a hozzájuk tartozó szoftverek kivitelét. Ezt még november végén jelentette be, és nem teljes tiltásról van szó. Párizsból pedig közben az UMA nevű cég saját, ínvezérlésű robotkezet mutatott be, amely harminckét kilós súlyt is megemelt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A két hír összetartozik. A kéz a humanoid egyik legdrágább és legkényesebb alkatrésze, és aki maga gyártja, kevésbé függ a kínai beszállítóktól. Az olasz Generative Bionics szerint a saját humanoidja sorozatgyártásba lépett, de darabszámot, árat és vevőt nem mondott. Amíg nincs ilyen adat, a sorozatgyártás inkább kommunikáció, mint piaci bizonyíték."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Dél-Koreából a WIRobotics kerekes humanoidot visz a januári CES kiállításra. Nagyjából száznyolcvan centi, százhúsz kiló, és négy kormányzott keréken gurul. A koreai értékesítés jövőre indulhat, a tömeggyártott változat huszonnyolcra várható."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A kerék nem olyan látványos, mint a láb, de olcsóbb és megbízhatóbb, ráadásul a kínai szabály a lábas gépekre fókuszál. Szerintem az első valódi ipari bevezetések többsége ilyen lesz. Vállalkozói szemmel a rés a kiegészítő szolgáltatásokban van: betanítás, szimulációs adat, biztonsági megfelelés európai gyáraknak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Itthon a kormány a múlt héten mintegy kétszázötven milliárd forintos, másfél évre szóló innovációs és startupcsomagot jelentett be, benne koncepcióigazoló támogatással, kockázatitőke-programokkal és két új ügynökséggel, amelyek januárban indulnának. A Dealroom szerint a magyar startupok idén az első három negyedévben száztizenkilenc millió eurót vontak be."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Fontos, hogy ezek tervek, még nem nyitott felhívások, és a keret átfedhet korábbi vállalásokkal. A régióban közben megy a pénz a fizikai mesterséges intelligenciára: a szlovén Sunrise Robotics harmincnégy és fél millió eurós kört zárt, az Atomico vezetésével. A litván Vinted pedig a hírek szerint tizenhatmilliárd eurós értékelésen tárgyal tőkeemelésről."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Globálisan az Exa nevű, mesterségesintelligencia-ügynököknek keresőt építő cég ötszázmillió dollárt kapott hétmilliárdos értékelésen. Hét hónapja még csak kétmilliárd kettőszázmilliót ért. Európában a tech.eu szerint egy héten belül több mint egymilliárd hatszázmillió euró gyűlt össze, és a Bullhound növekedési alapja háromszázhúszmilliónál jár."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Az Exa tempója egyszerre lelkesítő és óvatosságra intő. A Bullhoundnál pedig az érdekes, hogy a brit állami fejlesztési bank hatvanmilliót tesz bele. Európában az állam egyre gyakrabban horgonybefektető a késői szakaszban, mert ott hiányzik leginkább a magántőke. A korai szakaszban itthon a kérdés, hogy a januári programok milyen gyorsan indulnak el."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Kvantum. Az amerikai Nemzeti Tudományos Alapítvány harminchárommillió dolláros versenyt indít, ahol bankok, gyógyszergyárak és energiacégek segítenek kijelölni, mire legyen jó a kvantumszámítógép. A JPMorgan pedig jelzáloghitelek csomagolását próbálta ki harminc logikai kubiten."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Ez még játékméretű feladat volt, kilenc hitellel, egy sima gép is megoldaná. Közben két kutató egy hagyományos processzoron reprodukálta a Google tavalyi, látványos kvantumkísérletét. Tanulság: ha valaki kvantumelőnyt ígér, kérj ellenőrizhető bizonyítékot. Európában a francia hadsereg programjában az Alice & Bob jutott tovább a három utolsó induló egyikeként. A kezdő vállalkozónak ez egyelőre nem napi teendő. A pénzügyben vagy a gyógyszeriparban dolgozónak viszont érdemes követni, mert ott jelenhetnek meg először a használható alkalmazások."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. A hétvége leginkább a kisvállalkozókat érinti: jövőre visszatér a KATA, jóval szélesebb körben, mellékállásban is, és cégeknek is lehet számlázni. A főállásúak havi százezer, a mellékállásúak ötvenezer forintot fizetnek, az éves bevételi határ huszonkétmillió forint."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A Portfolio szerint a kormány negyedmillió, a jegybank háromszázezernél is több belépőt vár, és az MNB úgy számol, hogy a költségvetésnek ez nettó kilencvenmilliárd forintnyi rontás. Aki váltana, számolja ki a saját helyzetére, mert a bevétel nagysága és a megbízók száma is számít, a részletszabályok pedig még változhatnak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "További hírek. A szélerőmű-tenderen a nagyjából hétszáz megavoltamperes keretből kevesebb mint a fele, körülbelül kétszázötven talált gazdára. A kormány huszonkét beruházásnak ad vissza nem térítendő támogatást, köztük Opel, BMW, Magna és Unilever fejlesztéseknek. És a Mol tiszaújvárosi olefinüzeme a májusi robbanás után jövő év második negyedévében indulhat újra."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A szélerőműnél a gyenge verseny a gond: volt helyszín ajánlat nélkül, és volt, ahol egyetlen ajánlattevő nyert. Ez lassíthatja az olcsóbb hazai áramot. Magyar Péter miniszterelnök pedig negyvennyolc órán belül jelentést kért a kórházak állapotáról, és budapesti pótlékot jelentett be a mentősöknek huszonhéttől. Ez újabb kiadási tétel a szűk büdzsében. A vagyonoldalon a Telex arról is írt, hogy a volt jegybanki alapítványokhoz köthető negyvenkétmilliárd forintos ír adatközpont-befektetésből nehéz lesz kiszállni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "Az Európai Unióban a miniszterek nem egyeztek meg a kibocsátáskereskedelmi rendszer felülvizsgálatáról, így a döntés huszonhétre csúszik. Közben a Tanács magasabb fokozatba léptette a magyar túlzottdeficit-eljárást, a pénzügyminiszter pedig olyan tervet adott be, amely kétezer-harmincra ígér háromszázalékos hiányt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "Szankció huszonnyolc előtt nem fenyeget, de a piac figyeli, hihető-e a pálya. Ukrajna kétezer-huszonhetes finanszírozásáról is januárban döntenek, a Bizottság negyvenötmilliárd eurós kölcsönt javasolt, és több tagállam a hétéves költségvetéshez köti. Januárban tehát egyszerre dőlhet el a nagy pénzügyi alku. Vállalkozóként ennek azért van súlya, mert az uniós források sorsa és a forint árfolyama is ettől a hitelességtől függ, és ez végül a hitelkamatokban is megjelenik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az Egyesült Államokban Trump szombaton aláírta az átmeneti finanszírozást, így márciusig nem lesz kormányzati leállás. Iránnal kapcsolatban viszont azt mondta vasárnap, hogy az ország akár támadásba is átmehet, bár döntést nem jelentett be."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "A Képviselőház közben szűk többséggel háborús felhatalmazási határozatot fogadott el, a tárgyalások pedig elakadtak. Ez a piac szempontjából azért lényeges, mert bármilyen eszkaláció azonnal az olajárban és a fuvardíjakban jelenne meg, és visszafordíthatná a pénteki olajesést."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. A miami G20-csúcs végén, kedden Trump vacsorán látja vendégül Hszi Csin-pinget, idén negyedszer találkoznak. Napirenden lehet a január tizedikén lejáró kereskedelmi fegyverszünet, a ritkaföldfémek és a csúcschipek. Itthon a kínai alkatrészt importáló cégeknek ez a legfontosabb dátum."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "A pekingi gazdasági munkakonferencia a belső keresletet tette az első helyre. Kedden jönnek a novemberi adatok, a várakozás négy egész kilenc tized százalékos ipari növekedés, de alig hét tized százalékos kiskereskedelmi bővülés. Ha a fogyasztás ennyire gyenge marad, a kínai gyárak továbbra is exportálnak, amit Európa is megérez."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika. Trump szerint Putyin két rövid ünnepi tűzszünetbe egyezett bele, az újév körül és január elején, és ezerhétszázkettő–ezerhétszázkettő fogoly cseréje jöhet. Zelenszkij megerősítette a cserét. Ukrajnát viszont egy hét alatt közel ezerhétszáznegyven drón támadta."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Ez humanitárius lépés, nem béke. A Hormuzi-szoros környékén közben egy tanker találatot kapott, Izraelben pedig az új, Eisenkot vezette kormány bizalmat szerzett, és Trump Floridában fogadja. Szomszédunkban, Szerbiában egy robbanóanyag-gyárban történt robbanásoknak legalább tizennégy halottja és sok sérültje van. Zelenszkij arra is figyelmezteti a partnereit, hogy ne fogadják vissza idő előtt Oroszországot. Putyin a G20-on csak videón vesz részt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok. Először a sürgős: péntekig, december tizennyolcadikáig adható be az IPARJOG, akár hét és fél millió forint vissza nem térítendő támogatás szabadalomra vagy védjegyre, induló cégeknek is. Ötletfázisú fiataloknak pedig a START Program jelentkezése január tizenhetedikéig nyitott."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A START tizennyolc és huszonhét év közöttieknek szól, tizenhatmillió forintos díjalappal. Az első két csapat öt-ötmilliót kap, a következő kettő három-hárommilliót, képzés és mentorálás jár mellé. Elég egy egyoldalas üzleti terv, rövid videó és online űrlap. Deeptech-kutatócsapatoknak az unió Pathfinder felhívása február huszonötödikén zár, ehhez konzorcium kell. A Hiventures alapja pedig korai fázisban folyamatosan fogad pitcheket. Emellett az egészségipari Life Sciences Catalyst január ötödikétől fogad pályázatot, a nemzetközi piac felé tekintőknek pedig ott a bécsi Vienna Startup Package, február közepi határidővel."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A politikusi posztok. Magyar Péter vasárnap a kórházak helyzetéről és a mentősök pótlékáról beszélt. Kapitány István Facebookon huszonkét vállalat kétszáznegyvenkétmilliárdos beruházásához harmincegymilliárd forint támogatást jelentett be, magyarázta a szélerőmű-tender módosítását, és sikernek nevezte az uniós halasztást. Tanács Zoltán a Portfolio szerint arról posztolt, hogy januártól megfeleződik az étel- és italautomaták felügyeleti díja. Új pályázati kiírást egyikük sem jelentett be."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Nézzük az összefüggéseket. Az első: a chipnyomok, a kínai buborékfélelem és a keddi vacsora egy történet, a chipkereslet és az exportkorlátozás alkutárgy lehet, bár ez már értelmezés. A második: ha az olaj olcsó marad, a jegybankoknak könnyebb, ha Hormuznál eszkaláció jön, nehezebb, és ez a forintra is visszahat. A harmadik: a költségvetésnél a KATA, a pótlékok és a beruházástámogatás egyszerre nyomja a kiadásokat, miközben szigorodott a deficiteljárás."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Mit lehet ebből kihozni? Ha mellékállásban indulnál vállalkozni, számold ki a jövő évi KATÁ-t, azzal a kockázattal, hogy a szabály még változhat. Ha van védhető ötleted, még ezen a héten add be az iparjogvédelmi pályázatot, de ne kapkodva, mert a hiányos beadás elbukhat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Aki importál, nézze át a devizakitettségét a keddi MNB-döntés előtt, és keressen második beszállítót a január tizedikei határidőig. A kockázat, hogy a fedezés drágának bizonyul, ha erősödik a forint. A robotikában pedig a beszállítói és integrációs rés érdekes, de kis szériákkal és bizonytalan kereslettel. Az üzemanyagot sokat használó cégeknek a pénteki olajesés jó alkalom a szerződések átnézésére, de az ár hirtelen visszaugorhat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "A héten kedden MNB-döntés, kínai adatok és a Trump–Hszi vacsora, csütörtökön Európai Központi Bank és Bank of England, pénteken japán döntés jön. Ennyi volt a mai Reggeli Brief. A pontos forráslinkeket és a részletes összefoglalót megtaláljátok az appban. Ez nem befektetési tanácsadás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Szép hetet mindenkinek, és ne feledjétek a pénteki határidőt!"
+  }
+ ]
+}
