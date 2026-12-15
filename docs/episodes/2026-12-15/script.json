@@ -1,0 +1,184 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, december tizenötödike, kedd. Noémi vagyok, velem van Tamás. Ma reggel az AI-ügynökök csatájával kezdünk: az OpenAI és a Google egyetlen napon dobta piacra azt a szoftvert, amely helyettünk kezeli a gépet. Közben az Nvidia leállította néhány chipje kínai szállítását, ma délután pedig a Magyar Nemzeti Bank dönt a kamatról."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "És a háttérben jegybanki szuperhét zajlik. A Fed után csütörtökön az Európai Központi Bank is emelhet, a pénzpiac pedig azt figyeli, bírják-e a mesterséges intelligenciába öntött beruházások a drágább pénzt. Ez a kérdés köti össze a mai adás nagy részét."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Hétfőn rossz napja volt a Wall Streetnek: az S&P 500 egy egész tizenöt század százalékot esett, a Nasdaq egy egész tizennyolc századot, a Dow nagyjából egy százalékot. A befektetők kötvényekbe menekültek. Kedd reggelre viszont fordult a hangulat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Az Oracle miatt. A cég bevétele harmincnyolc százalékkal, huszonkét milliárd dollárra nőtt, a felhőbevétele nyolcvan százalékkal ugrott, és az előrejelzése is erős lett. A részvény zárás után hét százalékot is emelkedett, a határidős indexek felfelé mutatnak. Itthon a BUX gyakorlatilag változatlanul zárt, a forint 368 körül áll az euróval szemben. A Portfolio által megkérdezett elemzők többsége szerint az MNB ma marad öt és fél százalékon. Az arany 3700 dollár felé kapaszkodik, a Brent 85 dollár körül van, a bitcoin pedig két nap alatt nagyjából hat százalékot esett, 44 600 dollár körülre."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Akkor a nap fő története. Tamás, mi az a Skydive? Mert ez nem egy újabb csevegőrobot, hanem egy olyan program, amely ténylegesen elvégzi a kattintgatós munkát: űrlapot tölt ki, táblázatot frissít, időpontot foglal. Egy kezdő vállalkozónál ez a heti adminisztráció jelentős része."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Az OpenAI új eszköze, amelynek hanggal vagy szöveggel mondod meg, mit csináljon a gépeden, és ő kattintgat helyetted. A cég szerint tizenhétszer gyorsabban reagál, mint a korábbi megoldásuk, élő videóképből látja a képernyőt, és a GPT-hat egész egy Terra modellre épül. Egyelőre Macen, a drágább előfizetőknek érhető el. Sam Altman ahhoz hasonlította, mint amikor az egérről az érintőképernyőre váltottunk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "És ugyanazon a napon jött a Google is, a Wired szerint ingyenes Gemini agenttel. Ez egy folyamatos beszélgetésben él, a Gemini appban, üzenetben vagy e-mailben, és szól, mielőtt kérnénk. Adatot gyűjt a Google-appokból, Amerikában telefonálni is tud, és Google Pay-jel vásárol. Ez az ügynökök éve, és most már a tömegtermékek szintjén. Az Apple közben épp az ellenkező irányba lépett: adatvédelmi aggályok miatt elhalasztotta két új Siri-funkcióját, a Recapet és a Live Rewindot."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A szabályozók is figyelnek. A brit versenyhatóság ideiglenes végzésben kötelezte a Metát, hogy a WhatsAppon maradhassanak a rivális AI-ügynökök. A másik nagy hír a chipháborúból jön: a Reuters forrásai szerint az Nvidia leállította négy olyan chip kínai szállítását, amelyek egyébként megfelelnek az amerikai exportszabályoknak. Ezzel párhuzamosan a Kongresszus Jensen Huang vezérigazgató állítólagos kapcsolatát vizsgálja egy nővel, akinek a cégét chipcsempészéssel vádolják. Huang tagad, vádat nem emeltek. A biztonsági oldalon pedig a Politico szerint hackerek egy súlyos Microsoft-sérülékenységen keresztül több mint nyolcvan amerikai hivatalt vettek célba, köztük a NASA-t, az Europol pedig több mint háromszáz szervert kapcsolt le egy zsarolóvírus-bandánál."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "És a válasz Kínából: a DeepSeek kiadta új, nyílt modelljét, a V négy egész egy Flash-t, amelyet a cég szerint részben Huawei-gyorsítókon tanítottak. Ingyenesen letölthető, és kódolásban közelít a zárt csúcsmodellekhez. Az európai oldalon is van ára a chipháborúnak. A JPMorgan becslése szerint a tervezett amerikai MATCH Act legrosszabb esetében az ASML akár nyolc és fél milliárd dollár bevételt veszíthet, ez a 2028-ra várt forgalma nagyjából tíz százaléka. A Wall Street Journal szerint Hágában dühösek, amiért Washington szabja meg az európai cégek kínai üzletét."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A pénzről is szólni kell, mert ez mozgatta hétfőn a tőzsdét. A Financial Times forrásai szerint az Nvidia háromszázhatvannégy napot adott az Amazonnak, hogy kifizesse a chipeket, a Metának kilencvenet, vagyis a beszállító hitelez. A Bloomberg szerint az Anthropic először vállalja át egy adatközpont kamatterhének egy részét, egy öt egész negyed milliárd dolláros kötvénynél. A brit Nscale pedig pénzügyi nyomás alatt kiskapus tőzsdére lépést vizsgált, sikertelenül. Ezek fizetős cikkek, a címekre és a bevezetőkre támaszkodunk. Közben a kapacitás továbbra is hiánycikk: az Oracle a Microsoft által visszaadott GPU-kat órákon belül, tizenkét százalékos felárral adta tovább, a Cloudflare pedig hétéves, nyolc egész hat tized milliárd dolláros szerződést kötött egy amerikai AI-laborral."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. A Humanoids Daily szerint a német NEURA Robotics a negyedik generációs 4NE1 robotjából 2027-re több ezer darabos volument vetít előre, pontos számot nem mondtak. Ha ez teljesül, ez lehet az első európai humanoid, amely ipari mennyiségben versenyez a kínaiakkal. A kéz a szűk keresztmetszet: az Electrek októberi cikke szerint a Tesla is a robotkezekre hivatkozva tolta 2027 végére az Optimus külső szállítását."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "És itt a kínaiak előnye nagy. A Counterpoint adatai szerint a harmadik negyedévben több mint tizenhatezer humanoidot szállítottak le, az AgiBot részesedése közel huszonkilenc százalék, az UBTech részesedése pedig négyről közel húsz százalékra ugrott. Az Anthropicos Jared Kaplan közben robotikai robbanást jósol, szerinte 2027-re a robotkezek elérhetik az emberi ügyességet. Ez jóslat, nem mérés, és a South China Morning Post épp most írta meg, hogy a kínai robotok balettet táncolnak, de egy ruhát még nehezen hajtanak össze. Egy vállalkozónak ebből az a tanulság, hogy a demók helyett a mért, ismételhető feladatokat érdemes nézni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. A Perplexity vezérigazgatója szerint az AI-alapú kereső harmincöt milliárd dolláros értékelésen zárt új kört, az Nvidia jelentős részvételével. Augusztusban még húszmilliárdot ért. A TechCrunch szerint a ClickHouse adatbázis-cég ötszázmillió dollárt vont be huszonötmilliárdos értékelésen, ezt még nem erősítették meg hivatalosan. Mindkettő azt mutatja, hogy a befektetők nemcsak a modellfejlesztőkre, hanem az AI-t kiszolgáló rétegekre is fogadnak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Európában a brit Monzo bank nagyjából ötszázmillió dollárt gyűjtött, kilenc egész négy tized milliárdos értékelésen, a Tech.eu szerint pedig egyetlen hét alatt több mint hetvenöt európai ügylet zárult, összesen több mint egy egész hat tized milliárd euróért. A kezdő vállalkozónak a kis körök tanulságosabbak. Az ír PulpoSemi tíz és fél millió dollárt kapott arra, hogy felére csökkentse az adatközpontok áramveszteségét, a Kara pedig nyolcmilliót labortenyésztett gyémántos chiphűtésre. Az AI alatti hardverben tehát van hely a kisebbeknek is. Itthon a Dorsum új vezérigazgatója, Fischer Bálint azt mondta a Portfoliónak, hogy a tizenegy országban jelen lévő, háromszáz fős magyar fintech felvásárlásokkal nőne tovább."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Kvantum, röviden. Egy friss tanulmány szerint hét tőzsdei kvantumcégnek együtt hét egész nyolc tized milliárd dollár készpénze van, de ez nem biztos, hogy kitart, amíg a technológia pénzt is termel. Közben az izraeli QuamCore harmincnégymillió dollárt gyűjtött, a francia Alice and Bob kutatói pedig azt becsülik, hogy a macskakubitekkel akár harminckilencszer kevesebb hardver kell a kvantumkémiához. Ez elméleti becslés, de ha megáll, a gyógyszer- és akkumulátorkutatás közelebb kerül a gyakorlati haszonhoz. A Microsoft eközben egy új-mexikói programban lett a szoftver- és hibajavítás-szolgáltató, ahol ötven-száz logikai kubites gépre írnak ki pályázatot. A mérce tehát már nem a nyers kubitszám, hanem a hibajavított, megbízható kubit. Egyiptom pedig első nemzeti kvantumstratégiáját hirdette meg: a kvantum mára iparpolitika a feltörekvő országokban is."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Az Országgyűlés hétfőn elfogadta a 2027-es költségvetést: a hiánycél négy egész kilenc tized százalék, a növekedési terv két egész négy tized százalék, az infláció három százalék. Az Államadósság Kezelő Központ szerint a nettó állampapír-kibocsátás az idei, a gazdasági teljesítményhez mért kilenc egész két tized százalékról jövőre három egész kilenc tized százalékra eshet. Ez nagy fordulat, és a hozamokon keresztül hosszabb távon a vállalati hitelek árában is megjelenhet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Vitézy Dávid lett a 2028 és 2034 közötti uniós tervezés főtárgyalója, vagyis most kezdenek eldőlni a következő hét év pályázati prioritásai. Az egészségügyi stratégia szerint 1,4 millió embernek nincs állandó háziorvosa. A Telex pedig azt elemezte, mit jelent a szegedi gyárra, hogy a BYD egy francia üzemet is megvenne. A szakértő szerint inkább kiegészítő, mint vetélytárs, de Szeged jövője azon múlik, milyen autókat és fejlesztést kap."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa. Az uniós külügyminiszterek megegyeztek a huszonkettedik orosz szankciós csomagról, és a gazdasági szankciók érvényességét hat hónapról három évre emelnék. Ez véget vethet a féléves vétójátszmának. A Politico szerint a kibocsátáskereskedelmi reformot pénteken Giorgia Meloni személyes közbelépése akasztotta meg, a blokkoló kisebbségben Magyarország is ott volt. Egy apróság, ami sok webshopot érint: a Telex szerint az új uniós szabályok miatt a Posta a vásárlóktól kér olyan termékazonosítókat, amelyeket szinte csak a gyártó ismer. Az autóiparból rossz hír is jött: a Nemak alsó-ausztriai gyára márciusban bezár, háromszázharminc munkahely szűnik meg, ami a magyar beszállítóknak is figyelmeztetés."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika. A G20-on Washington kétoldalú alkukra épít: kereskedelmi megállapodást írt alá Indiával és Vietnammal. Trump bejelentette, hogy Törökország eladja orosz légvédelmi rendszereit, cserébe F-35-ösöket vehet, és azt is, hogy amerikai olajat exportálna Kínába. A Portfolio szerint a következő amerikai vámcsapás egy magyar kulcságazatot is elérhet, a részleteket egyelőre nem ismerjük. Indiánál az Al Jazeera szerint öt év alatt ötszázmilliárd dolláros amerikai vásárlásról és tizennyolc százalékos vámról van szó, de elemzők kétlik a számot, és a megállapodás még nem lépett hatályba."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. Ma reggel jöttek a novemberi adatok, és gyengék. Az ipari termelés négy egész hat tized százalékkal nőtt, a várt öt helyett, a kiskereskedelem mindössze fél százalékkal, az autóeladások pedig húsz százalékkal estek. A beruházások tizenegy hónap alatt csaknem kilenc százalékkal zsugorodtak. Közben a CNBC szerint Peking a ritkaföldfém-kivitelt egyedi alkukkal adagolja, egy német cégnek például engedett. Ma Trump és Hszi találkozik, bejelentést nem várnak, a kereskedelmi fegyverszünet január tizedikén jár le."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika. Putyin videón szólt a G20-hoz, és új feltételt szabott a békéhez, Trump szerint pedig kettőn áll a vásár. Moszkva megerősítette az ünnepi tűzszünetek pontos idejét: december huszonnegyedikétől, szilvesztertől és január hatodikától két-két nap. Az Al Jazeera szerint a Hormuzi-szorosban nyolc tanker futott aknára, Izrael pedig az új kormány alatt először csapott le Libanonban. Ezek az olajár felé mutató kockázatok."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "És most a pályázatok, ami a kezdő vállalkozóknak a legfontosabb. Tamás, mi a legsürgősebb? Ma kevés új kiírás jelent meg, ezért a közeli határidőket és a biztos lehetőségeket hozzuk."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Az IPARJOG, péntek délig. Induló és működő cégeknek szól, akik szabadalmat, védjegyet vagy más iparjogvédelmi bejelentést terveznek. Akár hét és fél millió forint, vissza nem térítendő. Viszonylag egyszerű beadni, de a bejelentés tartalmát előre ki kell dolgozni. Ötletfázisban a START Program a legkönnyebb belépő: tizennyolc és huszonhét év közöttieknek szól, az első két csapat öt-ötmillió, a következő kettő három-hárommillió forintot kap, mentorálással. Egyoldalas üzleti terv és egy kétperces videó kell, a határidő január tizenhetedike."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Új hazai startup-kiírás ma nem jelent meg. A kétszázötven milliárdos startupcsomag felhívásai a január elsején induló Startup Ügynökségen keresztül várhatók, érdemes addig elkészíteni a pitch-anyagot. Januárban sűrűsödnek a határidők: az NKFIH TÉT-felhívása tizenötödikén, az uniós EIC Accelerator, amely deeptech-cégeknek két és fél millió euró támogatást és tőkét ad, huszadikán, az EUREKA harmincegyedikén zár. A dátumokat a hivatalos portálon érdemes még egyszer ellenőrizni."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A politikusi posztok. Magyar Péter Facebookon a Diákhitel Központ szerződéseiről vitázott Hadházy Ákossal, és Tuzson Bence lemondását követelte. Új pályázatot nem jelentett be. Kapitány István a szélerőmű-tenderről szólalt meg, és korábban jelezte: a beruházási támogatás jövőre alacsonyabb arányú és szigorúbb feltételű lesz. Most harmincegymilliárd forint jutott huszonkét cégnek, de ez nem nyitott felhívás. Tanács Zoltánnál az ablakban nem találtunk új posztot. Vasárnap egy érdi csapat robotolimpiai világbajnoki címéről írt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Tamás, mi köti össze a mai napot? Hol találkoznak a mai szálak, a tőzsdétől a chipeken át Kínáig?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Két szál. Az egyik az AI pénzügyi lába: a kereslet óriási, de már a beszállító hitelez, a vevő pedig kamatot támogat, és ezt a drágább pénz világában a tőzsde egyre idegesebben figyeli. A másik a chipháború: ha az Nvidia legális chipjei is eltűnnek Kínából, a kínai laborok hazai chipekre váltanak, a költség egy része pedig Európában, az ASML-nél csapódik le. Kína belső kereslete közben gyenge, ezért tovább exportál, ez nyomja az európai autóipart, és ebben a versenyben dől el a szegedi BYD-gyár súlya is."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek. Egy: próbáljatok ki egy AI-ügynököt egy ismétlődő irodai feladaton, de figyeljetek az adatvédelemre, az Apple épp emiatt halasztott funkciókat. Kettő: ha van védhető ötletetek, péntekig még beadható az IPARJOG. Három: az adatközpontok energia- és hűtési láncában a kis mérnöki cégeknek is van hely, de ha a finanszírozás megakad, a rendelések gyorsan elapadhatnak. Négy: a jegybanki szuperhéten érdemes átnézni a devizakitettséget, ha euróban vagy dollárban számláztok. A fedezésnek ára van, és ez nem befektetési tanács."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi volt a mai Reggeli Brief. A pontos forráslinkeket és a részletes összefoglalót megtaláljátok az appban. Ez az adás tájékoztatás, nem befektetési tanácsadás. Ha tetszett az adás, ajánljátok egy vállalkozó ismerősötöknek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ma délután figyeljétek az MNB döntését, holnap jövünk az eredménnyel. Szép napot!"
+  }
+ ]
+}
