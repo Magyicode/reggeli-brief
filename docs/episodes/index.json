@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-15",
+   "title": "AI-ügynökök csatája, Nvidia-fék Kínában, ma MNB-döntés",
+   "headline": "Az OpenAI és a Google egy napon dobta piacra a gépet helyettünk kezelő AI-ügynökét, az Nvidia pedig leállította négy, szabályosan exportálható chip kínai szállítását. A hétfői tőzsdei esés után az Oracle jó számai megnyugtatták a piacot. Ma az MNB dönt a kamatról, csütörtökön az EKB, és a Fed után itt is emelést várnak.",
+   "duration": 937.8
+  },
+  {
    "date": "2026-12-14",
    "title": "Kínai chipnyomok, visszatérő KATA, ünnepi tűzszünet",
    "headline": "Független elemzés szerint kínai AI-laborok a legújabb Nvidia-chipeket használhatták, miközben Peking a buboréktól tart. Itthon visszatér a KATA, a héten pedig MNB-, EKB- és japán kamatdöntés jön.",
