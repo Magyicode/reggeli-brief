@@ -1,4 +1,3 @@
-import { createOrb } from './orb.js';
 
 const SECTIONS = {
   intro:        { label: 'Bevezető',       color: '#7dd3fc' },
@@ -21,7 +20,20 @@ const sec = id => SECTIONS[id] || SECTIONS.intro;
 
 const $ = id => document.getElementById(id);
 const audio = $('audio');
-const orb = createOrb($('orb'));
+// The 3D orb is decoration only: load it lazily, and if WebGL or the module fails
+// (e.g. a home-screen app under memory pressure), the episode must still load.
+const orbState = { sat: null, colors: null, hl: -1 };
+let orb = {
+  setSatellites(c) { orbState.sat = c; }, setColors(a, b) { orbState.colors = [a, b]; },
+  highlight(i) { orbState.hl = i; }, setLevel() {},
+};
+import('./orb.js').then(m => {
+  const real = m.createOrb($('orb'));
+  if (orbState.sat) real.setSatellites(orbState.sat);
+  if (orbState.colors) real.setColors(...orbState.colors);
+  real.highlight(orbState.hl);
+  orb = real;
+}).catch(err => console.warn('orb disabled:', err));
 
 let ep = null, base = '', envelope = '', chapters = [];
 let satIndex = []; // satellite index per section, for highlighting
