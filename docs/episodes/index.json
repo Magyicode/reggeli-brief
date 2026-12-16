@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-16",
+   "title": "MNB-fék, AI-hatóság ötlete, döntési modellek",
+   "headline": "Az MNB 5,5 százalékon tartotta a kamatot és rontotta 2027-es előrejelzését, a Wall Street tovább esett, az OpenAI pedig szövetségi AI-hatóságot javasol. A közös szál a drágább pénz és az AI-beruházások számlája.",
+   "duration": 896.4
+  },
+  {
    "date": "2026-12-15",
    "title": "AI-ügynökök csatája, Nvidia-fék Kínában, ma MNB-döntés",
    "headline": "Az OpenAI és a Google egy napon dobta piacra a gépet helyettünk kezelő AI-ügynökét, az Nvidia pedig leállította négy, szabályosan exportálható chip kínai szállítását. A hétfői tőzsdei esés után az Oracle jó számai megnyugtatták a piacot. Ma az MNB dönt a kamatról, csütörtökön az EKB, és a Fed után itt is emelést várnak.",
