@@ -1,0 +1,316 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, december tizenhatodika, szerda. Noémi vagyok, itt van velem Tamás. Ma három dolog fut össze: a Magyar Nemzeti Bank nem nyúlt a kamathoz, és rontott a jövő évi előrejelzésén, a Wall Street másodszorra is esett, az OpenAI pedig azt kéri, legyen Amerikában szövetségi mesterségesintelligencia-hatóság."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "És a közös szál a pénz ára. Ha drágább a forrás, akkor drágább a lakossági és a vállalati hitel, de drágább az a hatalmas adatközpont-építés is, amin a mesterséges intelligencia története áll. Ezt fogjuk ma végigkövetni, a végén pedig jönnek a pályázatok, köztük egy péntek délben lejáró."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Kedden a Dow egy egész hat tizedet, az S&P 500 egy egész három tizedet, a Nasdaq majdnem kilenc tized százalékot esett. A budapesti BUX egy egész egy tizeddel zárt lejjebb, a nagy papírok közül csak a Richter tudott emelkedni. A német DAX is csúszott, Hongkong pedig ma reggel tizenkilenc havi mélyponton járt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Az egyik ok az amerikai termelői árak adata: az élelmiszer és energia nélküli mutató a vártnál kétszer gyorsabban nőtt, ami erősíti, hogy a Fed januárban megint emelhet. A Goldman Sachs közben húsz százalékra emelte az amerikai recesszió esélyét. Az euró az este 368 forint körül járt, az olaj négyhónapos mélypont közelében van, a bitcoin pedig 45 000 dollár alatt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Jöjjön a tech. Az OpenAI kedden nyilvános javaslatot tett: legyen amerikai szövetségi hatóság a mesterséges intelligencia felügyeletére, nemzetközi társszervezettel, kötelező biztonsági szabványokkal és ellenőrzési pontokkal a fejlesztés során. Sam Altman a G20-on és a Kongresszusban is erről tárgyalt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Érdekes időzítés, mert Trump ugyanezen a G20-on a Reuters címe szerint elutasította a túlszabályozást, viszont Hszi Csin-pinggel egyeztetne közös védőkorlátokról. Vállalkozói szemmel azt érdemes látni, hogy amikor egy piacvezető kér szabályt, a megfelelés költsége a kisebb szereplőknek fájhat jobban. Ha AI-ra építetek terméket, már most érdemes naplózni, milyen modellt és milyen adatot használtok."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Az Anthropic két jelentést is kiadott. Az egyik szerint októberben nagyjából 43 000 AI-ügynök dolgozott párhuzamosan a cégnél, és a fő kódbázis változtatásainak több mint kilencven százalékát ők írták. A másik szerint az amerikai termelékenység 2023 óta évi két egész nyolc tized százalékkal nő, a korábbi egy egész három tized után."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Fontos, hogy ez érdekelt fél saját adata. De két részlet őszinte: az ügynökök kódja egy hónap múlva kisebb arányban marad bent, mint az embereké, vagyis az ellenőrzés nem spórolható meg. És az informatikai egyetemi beiratkozások nagyjából húsz százalékkal estek. A haszon egyelőre inkább a cégeknél látszik, a bérekben kevésbé."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Az Oracle részvénye majdnem tíz százalékot ugrott, pedig a jelentésben volt kellemetlen rész is: a jövőbeli megrendelés-állománya nyolc negyedév óta először csökkent, 664-ről 638 milliárd dollárra."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A CNBC szerint ebben egy ideiglenes amerikai kormányzati korlátozás is szerepet játszott. A szabad pénzáramlás mínusz 24 milliárd dollár, az adósság közel 135 milliárd. Ez az AI-építkezés számlája. Közben a Washington Post szerint a Pentagon 50 milliárd dollárt kér AI-számítási kapacitásra, a Bloomberg szerint pedig a tajvani TSMC Texasban építene 22 milliárd dolláros chipgyárat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Van egy újdonság, ami kezdő cégeknek is kézzelfogható: a döntési modellek. A Google kiadta a Gemini Decision kettőt, az Nvidia pedig egy nyílt változatot."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Ezek nem szöveget írnak, hanem egy fix kérdésre adnak valószínűséget: ez panasz vagy érdeklődés, komoly vevő vagy sem, átengedhető-e a tartalom. Nagyon gyorsak, a Google-nál egymillió bemeneti token tíz cent, és van ingyenes szint. A kockázat a szokásos: a teljesítményadatok a gyártótól jönnek, és ha rászokunk, ő áraz. A New York Times közben licencszerződést kötött a Google-lal, miközben a kiadók keresésből jövő forgalma egy év alatt harmadával esett. Aki keresőforgalomra épít, gyűjtsön saját e-mail-listát."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Hogyan érdemes egy ilyen döntési modellt kipróbálni, ha valakinek nincs fejlesztőcsapata?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Kicsiben. Vegyetek száz korábbi ügyfélüzenetet, amelyet már kézzel besoroltatok: ajánlatkérés, panasz, számlázási kérdés vagy szemét. Futtassátok végig a modellen, és nézzétek meg, hányszor egyezik veletek, és hol téved magabiztosan. Ha a tévedés olcsó, például rossz mappába kerül egy levél, mehet. Ha drága, például elveszik egy panasz, akkor a bizonytalan eseteket küldje emberhez. Mivel a válasz valószínűség, ezt a küszöböt ti állíthatjátok be. És ne töltsetek fel személyes adatot úgy, hogy nem olvastátok el az adatkezelési feltételeket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. A New York-i Tuesday Labs egy barátságosabb külsejű házi robotot tervez, Voxel néven, 20 000 dollárért, 2028-as szállítással."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A TechCrunch józan mércét is adott mellé: a Figure otthoni kísérleteiben a legjobban sikerült feladat az ágyazás volt, és az is csak az esetek kétharmadában. Ennyire korai még a házi robot."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Két múlt heti hír viszont mutatja, merre megy a pénz. A World Mechanics 30 millió dolláros, rendkívül nagy pre-seed kört kapott arra, hogy belenézzen a robotokat vezérlő neurális hálókba. A Reflection Robotics pedig nem új robotot épít, hanem a meglévő gyári robotkarokat tanítaná rövid bemutatókból."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Ez utóbbi egy magyar beszállítónak talán izgalmasabb, mint a kétlábú robot, mert a meglévő gépeket okosítja. A cég saját állításaira támaszkodunk, úgyhogy kipróbálás előtt óvatosan. Egy szakmai nyilvántartás szerint pedig decemberben eddig háromnegyedével kevesebb tőke ment a területre, mint november azonos szakaszában. Egy hónap még nem trend."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. A nagy körök ma az AI ellenőrzése körül vannak: a Goodfire 200 millió dollárt vont be, két egész egy tized milliárdos értékelésen. A cég belelát a modellek működésébe, és az OpenAI egyik biztonsági auditora."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Európában megalakult a Startups for Europe nevű brüsszeli érdekképviselet, az Atomico és az EQT támogatásával. Az egyik fő céljuk az EU Inc, az egységes európai cégforma. Attól tartanak, hogy a tagállami alkukból huszonhét változat lesz. Magyar alapítóknak ez azért számít, mert egy valódi közös forma mellett kevésbé kellene amerikai céget nyitni a tőkebevonáshoz."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "És hol tart ebben Magyarország?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Friss magyar tőkekört ma nem találtunk. A Dealroom korábban közölt adata szerint a magyar startupok az év első kilenc hónapjában nagyjából 119 millió eurót vontak be. A múlt héten bejelentett kormányzati csomag egyelőre terv, a konkrét felhívások még nincsenek kint. Aki tőkét keres, ne várjon rájuk: a mostani alapokkal és akcelerátorokkal már most lehet beszélni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Két történet még. A Calcore 31 millió eurós magkörből energiatermelésre épülő AI-központokat építene. A Pocket nevű, bolgár és lengyel gyökerű csapat egygombos AI-diktafonja pedig a cég szerint hét hónap alatt egymillióról százmillió dolláros éves bevételi ütemre nőtt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Ez önbevallás, de a tanulság jó: a befektetők megkérdezték tőlük, miért eszköz és nem alkalmazás. Erre legyen válaszotok. A tőzsdei oldalon pedig a Crunchbase szerint idén a SpaceX és az Anthropic együtt 180 milliárd dollárt gyűjtött, az összes többi kockázati tőkés cég 25 milliárd alatt. Az ablak nyitva, de nagyon szűk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Kvantum. A Quantinuum 40 millió dollárt fektet saját beszállítójába, egy lézeralkatrészeket gyártó cégbe, a Terra Quantum pedig három és fél milliárd dolláros tőzsdei bevezetésre készül."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "A gyakorlati hír szerintem a harmadik: a Zapata egy órát indított, amely szerint 2030-ra kell felkészülni arra, hogy a bitcoin aláírásai feltörhetővé válhatnak. Ez céges becslés, érdekelt fél, de egy pénzügyi vállalkozásnak már most érdemes leltárt készíteni, hol használ titkosítást."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. A jegybank egyhangúlag öt és fél százalékon hagyta az alapkamatot, pedig novemberben hárman még vágtak volna. Varga Mihály azt mondta, kiemelten figyelik a forint heves mozgásait. A döntés után az euró 369 forint fölé ment, estére visszajött 368 körülre."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A nagyobb hír az előrejelzés. Jövőre három egész hat tized százalékos inflációt várnak a korábbi három egész egy tized helyett, a növekedés pedig csak két és fél százalék lehet. A költségvetés viszont három százalékos inflációval számol, a nyugdíjemelés is ennyi. Ha az MNB-nek lesz igaza, az a költségvetésnek plusz kiadás. Árazásnál, bértárgyalásnál számoljatok három százalék fölött."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Közben jó adat is jött: az ipar októberben több mint kilenc százalékkal nőtt, négyéves csúcson. A húzóerő a járműgyártás, az élelmiszeripar viszont visszaesett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A Telex pedig azt írta, hogy a Magyar Fejlesztési Bank átvilágítása szerint a magánhitelek több mint hatvan százaléka hat kormányközeli érdekkörhöz került. Feljelentés van, ítélet még nincs. Előretekintve az a fontos, hogy a visszaszerzett uniós pénzek egy része az MFB-n keresztül megy, köztük 226 millió euró kockázati tőkére."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "Uniós hírek. Az Európai Parlament azt javasolja, hogy zárják le a Magyarországgal szemben 2018-ban indult, hetes cikk szerinti eljárást. A végső szó a Tanácsé."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "Ez a bizalomnak jó, de pénzt önmagában nem old fel. A Parlament az Európai Központi Bank következő elnökének jelöltjét, Hernández de Cost is támogatta, Lagarde februárban távozik. Holnap pedig maga a bank dönt, és a piac emelést vár, ami szűkítheti a magyar kamatelőnyt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "Az uniónak új nyitása is van: Kaja Kallas külügyi főképviselő Jeruzsálemben az új izraeli kormánnyal tárgyalt, és azt mondta, új alapokra lehet helyezni a kapcsolatot. Szóba került a palesztin adóbevételek felszabadítása és a gázai segély is."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Egyesült Államok. A miami G20 zárónyilatkozatában nincs szó Ukrajnáról és a vámokról, és Brazília alá sem írta."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "A Stellantis pedig visszafogja a termelést több észak-amerikai gyárában, mert a készlet idei csúcson van. A magyar autóipari beszállítóknak ez figyelmeztető jel a keresletről."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. Trump és Hszi két és fél órát vacsoráztak, de nem jelentették be a január tizedikén lejáró vámfegyverszünet meghosszabbítását."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Trump korábban azt mondta, meghosszabbítják, Peking ezt nem erősítette meg. Aki Kínából szerez be alkatrészt, januárra tervezzen tartalékkal. Peking közben nem indít nagy élénkítést, tehát az exportnyomás Európára megmarad."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika. Irán biztonsági vezetője ma azt mondta, megkezdték az amerikai tengeri blokád megtörését. A Hormuzi-szorosban tegnap is találatot kaptak hajók."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Ha ez eszkalálódik, a most olcsó olaj gyorsan megfordulhat. Jobb hír, hogy Fehéroroszországban elindult a háború eddigi legnagyobb, ötszáz-ötszáz fős orosz–ukrán fogolycseréje. A béketárgyalás viszont továbbra is áll."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok. A legsürgősebb az iparjogvédelmi támogatás: szabadalomra, védjegyre legfeljebb hét és fél millió forint, vissza nem térítendő. Határidő péntek, december tizennyolcadika, dél. Vállalkozásoknak és feltalálóknak szól, a beadás közepesen egyszerű, de ma kezdjétek el."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Ha még csak ötletetek van, és tizennyolc és huszonhét év közöttiek vagytok, a START Program a legbarátságosabb: egyoldalas üzleti terv, kétperces videó, határidő január tizenhetedike. A négy nyertes összesen tizenhatmillió forintot kap adómentesen, mentorálással, és egy éven belül céget kell alapítaniuk. Egyéni indulót és csapatot is várnak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Korai tőkét a Hiventures nagyjából tizenhétmilliárdos alapjából lehet kérni, folyamatosan; ez tulajdonrészért adott befektetés, nem támogatás. Deeptech cégeknek az Európai Innovációs Tanács gyorsítója január huszadikáig várja a teljes pályázatot, ez nehéz műfaj."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Mit tegyen, aki most ül le először pályázni?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Írjon le egy oldalon négy dolgot: milyen problémát old meg, kinek, miből lesz bevétel, és mire kéri a pénzt. Ez a START-hoz szinte egy az egyben kell, és egy befektetői beszélgetésen is ez az első négy kérdés. A kétperces videóban pedig ne a technológiát magyarázzátok, hanem a vevőt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "És egy helyesbítés: tegnap az EUREKA-felhívásra január harmincegyedikét mondtunk, a hivatal listáján viszont 2027 októbere szerepel. Ellenőrizzétek a kiírásban. A politikusi posztokról röviden: Magyar Péter a Facebookon azt írta, az európai szavazással lekerültünk a szégyenpadról, a parlamentben pedig a kaszinókoncessziók felmondását jelentette be. Kapitány István és Tanács Zoltán friss posztját nem találtuk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Mi köti össze a mai napot, Tamás?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Egy lánc. Az amerikai árnyomás miatt jöhet újabb Fed-emelés, ettől erős a dollár és ideges a piac, ezért nem mert vágni a Magyar Nemzeti Bank, és ezért lehet drágább a magyar hitel jövőre is. Ugyanez a drága pénz teszi próbára az Oracle-féle adatközpont-építkezést. A másik szál a bizalom: hatósági javaslat, értelmezhetőségi startupok, robot-átvilágítás. A pénz egyre inkább oda megy, ahol valaki ellenőrzi a gépeket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "És mit lehet ebből tenni?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Három dolog. Próbáljatok ki egy döntési modellt egy unalmas, ismétlődő feladaton, például az ügyfélüzenetek válogatásán; a kockázat, hogy fiatal technológia, ezért ember nézze át. Másodszor: ha devizában van bevételetek vagy költségetek, számoljatok fedezéssel, de tudjátok, hogy az is pénz. Harmadszor, gazdasági szakembereknek: a titkosítási leltár és az AI-használati napló tanácsadási szolgáltatássá nőhet, csak lassan épülhet rá kereslet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ami jön: ma uniós csúcs Brüsszelben, holnap az Európai Központi Bank és az angol jegybank dönt, pénteken Japán, és délben lejár az iparjogvédelmi pályázat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "A pontos forráslinkeket és a részletes összefoglalót az appban találjátok. Amit hallottatok, tájékoztatás, nem befektetési tanácsadás."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Szép szerdát, holnap reggel újra jövünk!"
+  }
+ ]
+}
