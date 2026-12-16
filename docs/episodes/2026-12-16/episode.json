@@ -717,36 +717,19 @@
      ]
     },
     {
-     "title": "Korai tőke: Hiventures-alap",
-     "body": "Kinek: pre-seed és seed startupoknak (AI, deeptech, egészségügy). Kb. 17 milliárd forintos tőkealap, a jelentkezés folyamatos; jegyméret a nyilvános részből nem derül ki. Februári hír, fizetős cikk.",
-     "why": "Tőke, nem támogatás: tulajdonrész-hígulással jár.",
+     "title": "Helyesbítés: EUREKA-határidő",
+     "body": "Tegnap az EUREKA-felhívásra január 31-et mondtunk; az NKFIH aktuális felhívásainak listáján 2027. október 15. szerepel. Ellenőrizzétek a kiírásban.",
+     "why": "A tegnapi adásban elhangzott dátum nem igazolható.",
      "sources": [
       {
-       "name": "Portfolio (fizetős)",
-       "url": "https://www.portfolio.hu/uzlet/20260218/indul-az-uj-innovacios-tokealap-17-milliard-forintra-palyazhatnak-a-magyar-startupok-818622",
-       "date": "febr. 18."
-      }
-     ]
-    },
-    {
-     "title": "Határidők: TÉT jan. 15., EIC Accelerator jan. 20. – EUREKA-helyesbítés",
-     "body": "TÉT: kutatási együttműködésre 3–6 millió forint. EIC Accelerator: deeptech cégeknek 0,5–10 millió euró; a rövid pályázat bármikor beadható, a teljes beadási határidő jan. 20. (nehéz). Helyesbítés: tegnap az EUREKA-ra jan. 31-et mondtunk, az NKFIH listáján 2027. okt. 15. szerepel; ellenőrizzétek a felhívásban.",
-     "why": "A határidőket mindig a hivatalos oldalon ellenőrizzétek.",
-     "sources": [
-      {
-       "name": "NKFIH",
+       "name": "NKFIH – aktuális felhívások",
        "url": "https://nkfih.gov.hu/palyazoknak/palyazatok/aktualis-felhivasok",
-       "date": "lekérdezve dec. 16."
-      },
-      {
-       "name": "EIC",
-       "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
-       "date": "lekérdezve dec. 16."
+       "date": "2026-12-16"
       }
      ]
     },
     {
-     "title": "Politikusi posztok: Magyar Péter",
+     "title": "Politikusok posztjai és róluk szóló hírek: Magyar Péter",
      "body": "Facebook, dec. 15.: az EP-szavazásról azt írta, lekerültünk a szégyenpadról. Parlamentben (dec. 14.) a kaszinókoncessziók felmondását jelentette be; a Mi Hazánk képviselője kb. 100 milliárd forintos adóhatást becsült. Új pályázat nincs.",
      "why": "Jogállamisági megítélés és koncessziós kockázat a befektetőknek.",
      "sources": [
@@ -763,26 +746,36 @@
      ]
     },
     {
-     "title": "Politikusi posztok: Kapitány István",
-     "body": "Az időablakban (dec. 15–16.) nem találtunk új posztot.",
-     "why": "A közösségi oldalak bejelentkezés nélkül csak korlátozottan olvashatók.",
+     "title": "Politikusokról szóló hírek: Kapitány István",
+     "body": "Saját posztot az időablakban nem találtunk, de róla szóló hír igen: a Waberer's és az MFB kedden megállapodott, hogy a fuvarozó dec. 16-án visszafizeti a választások előtt kapott 100 millió eurót (a márciusban kibocsátott 2038/1 kötvények visszaváltása, névérték + időarányos kamat). Kapitány István szeptember elején posztban jelentette be, hogy feljelentést tett az ügyben; szerinte a hatóságok dolga eldönteni, jogszerű volt-e a kötvényfinanszírozás bevonása a kamatkiegyenlítési rendszerbe, és ért-e kár az államot. A Waberer's szerint jogszerűen járt el, és a beruházásait kereskedelmi banki hitelből finanszírozza.",
+     "why": "Állami fejlesztési hitelek átvilágítása: az MFB-forrás a választás előtti hitelek visszafizettetésével szabadulhat fel, ez a vállalati finanszírozási piacot is érinti.",
      "sources": [
       {
-       "name": "Ugytudjuk (legutóbbi ismert, dec. 1.)",
-       "url": "https://ugytudjuk.hu/cikk/2026-12-01_kapitany-istvan-a-szeleromu-palyazatok-ketharmadat-magyar-vallalkozasok-jegyzik",
-       "date": "dec. 1."
+       "name": "Telex",
+       "url": "https://telex.hu/gazdasag/2026/12/15/waberer-s-magyar-fejlesztesi-bank",
+       "date": "2026-12-15"
+      },
+      {
+       "name": "444",
+       "url": "https://444.hu/2026/12/15/visszafizeti-a-waberers-az-mfb-tol-a-valasztasok-elott-kapott-szazmillio-euros-hitelt",
+       "date": "2026-12-15"
       }
      ]
     },
     {
-     "title": "Politikusi posztok: Tanács Zoltán",
-     "body": "Az időablakban nem találtunk új posztot.",
-     "why": "A legutóbbi ismert bejegyzése a magyar robotikacsapat dec. 13-i győzelméről szólt.",
+     "title": "Politikusokról szóló hírek: Tanács Zoltán",
+     "body": "Dec. 15–16-án sem saját posztot, sem róla szóló cikket nem találtunk. Legutóbb dec. 13-án Facebookon a World Robot Olympiad magyar győzelméről írt, dec. 8-án pedig a kormány első startup-kerekasztalán azt mondta, hogy az innovációs stratégiát jövő év elején mutatják be (ezekről korábbi adásokban beszéltünk).",
+     "why": "Új pályázatot nem jelentett be.",
      "sources": [
       {
        "name": "Portfolio",
        "url": "https://www.portfolio.hu/gazdasag/20261213/oriasi-magyar-sikerrol-szamolt-be-tanacs-zoltan-883314",
-       "date": "dec. 13."
+       "date": "2026-12-13"
+      },
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/gazdasag/20261208/tanacs-zoltan-a-kovetkezo-evekben-ezermilliardokat-forditunk-innovaciora-882110",
+       "date": "2026-12-08"
       }
      ]
     }
