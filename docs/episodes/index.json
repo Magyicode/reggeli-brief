@@ -1,10 +1,16 @@
 {
  "episodes": [
   {
+   "date": "2026-12-17",
+   "title": "Chippattanás, Nvidia-stop Kínában, tízmilliárd euró úton",
+   "headline": "A chipcégek húzták vissza a Wall Streetet az Apple–Micron-megállapodás után, közben az Nvidia leállított több Kínába szánt chipet, Magyarország pedig napokon belül tízmilliárd eurót kaphat a helyreállítási alapból. A közös szál: a chipgyártás és a pénz is egyre inkább politikai döntéseken múlik.",
+   "duration": 958.4
+  },
+  {
    "date": "2026-12-16",
    "title": "MNB-fék, AI-hatóság ötlete, döntési modellek",
    "headline": "Az MNB 5,5 százalékon tartotta a kamatot és rontotta 2027-es előrejelzését, a Wall Street tovább esett, az OpenAI pedig szövetségi AI-hatóságot javasol. A közös szál a drágább pénz és az AI-beruházások számlája.",
-   "duration": 896.4
+   "duration": 906.6
   },
   {
    "date": "2026-12-15",
