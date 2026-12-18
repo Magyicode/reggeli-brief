@@ -1,0 +1,226 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, december tizennyolcadika, péntek. Noémi vagyok, itt van velem Tamás. Ma három szál fut össze: a chipcégek négy százalékkal lökték feljebb a Nasdaqot, miközben Washington már a Kínába csempészett chipek távoli letiltásáról beszél; Irán egyetlen nap alatt rekordszámú tankert támadott; itthon pedig megvan a dátum: december huszonharmadikán jöhet a tízmilliárd eurós uniós utalás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "A közös nevező az, hogy a technológia és az energia ára egyre inkább politikai döntéseken múlik. Egy vacsora, egy szenátusi meghallgatás vagy egy tengerszoros ma többet mozgat, mint egy negyedéves jelentés. És a végén jön a pályázati blokk meg a politikusok posztjai is."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Csütörtökön New Yorkban nagy nap volt: az S&P 500 három egész két tized, a Nasdaq négy egész egy tized százalékot emelkedett, a Dow kettő egész kettő tizedet. Az Nvidia több mint tizenegy százalékot ugrott. A Reuters összefoglalója szerint a hajtóerő az volt, hogy az Egyesült Államok fejlettebb chipeket engedhet Kínába. Budapesten a BUX nagyjából egy egész nyolc tized százalékot ment fel, a Mol és az OTP vitte, a Richter gyengült."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Közben jegybanki csütörtök is volt. Az Európai Központi Bank idén harmadszor emelt, két egész hetvenöt százalékra, a Bank of England viszont meglepetésre tartott. Ma a japán jegybank dönt, emelést várnak. Az olaj négy százalékot drágult, a Brent kilencven dollár közelében jár, az amerikai tízéves hozam majdnem öt százalék. A forint estére is erős maradt, az euró háromszázhatvanhat forint körül volt. Egy figyelmeztetés: a Micron zárás után hat-hét százalékot esett, ez fékezheti a mai nyitást."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Tech. A nap legfontosabb híre Washingtonból jött. Howard Lutnick kereskedelmi miniszter a szenátus előtt azt mondta, olyan szabályt írnak, amely kötelezi a chipgyártókat, hogy szoftveresen letilthassák a chipet, ha az csempészúton Kínába kerül. A szabályt egy hónapon belül várja, és nem csak az Nvidiára vonatkozna."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Ez lényeges váltás: az exportellenőrzés eddig papíron, engedélyekben létezett, most a hardverbe költözne egy vészkapcsoló. Ez minden chipgyártó termékterve, és az adatközpontok bizalma szempontjából is új kockázat. Ráadásul a TechCrunch szerint két szenátor, egy republikánus és egy demokrata, januárban nyilvános tanúskodásra hívta az Nvidia igazgatóságát a csempészet ügyében. Január harmadikától pedig demokrata többségű Kongresszus jön."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "És itt jön a Micron, amely a jelentéstétel után esett. Pedig a számok elképesztők: hatvanhárom egész hat tized milliárd dollár bevétel egy negyedév alatt, egy évvel korábban tizenhárom és fél milliárd volt. A bruttó árrés majdnem nyolcvanhét százalék. A cég több mint kétszázötven milliárd dolláros amerikai gyárépítést vázolt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A memória az AI-boom szűk keresztmetszete, a vezérigazgató szerint kétezer-huszonnyolcig az is marad. Hogy mégis esett, az azt mutatja: a piac már a tökéletességet árazza. A CNBC egy másik cikke a finanszírozási oldalt mutatja: drágul az adatközpontok hitele. Az A-minősítésű adatközponti kötvények felára kétszázötvenhét bázispont, év elején százkilencvenöt volt. Egy Anthropic-adatközpont kötvénye tíz egész negyed százalékos költséggel ment el, az Nvidia pedig állítólag háromszázhatvannégy napos fizetési haladékot adott az Amazonnak. Ha a beszállító lesz a bank, az mindig figyelmeztető jel."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Európai hír: a francia Mistral két új nyílt modellt adott ki. A nagyobbik, a Flash öt, a cég szerint a kínai DeepSeek szintjén van, a kisebbik, a Nano, egyetlen grafikus kártyán elfut. A héten kétszázhuszonkilenc millió eurós hitelt is szereztek francia adatközpontokra."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Kezdő vállalkozónak két gyakorlati hír. Az Anthropic Claude-ja mostantól hangutasításra készít prezentációt, táblázatot vagy e-mail-választ; hogy magyarul is megy-e, nem derült ki. A Lovable pedig natív iPhone- és Android-appok építését nyitotta meg, az első mobilapp év végéig ingyenes. Egy mobilos próbaverzió így napok alatt kint lehet a boltban. A kockázat a szállítófüggés. És egy intő jel: a tanítóadatokat szállító Mercornál biztonsági incidens volt, a Forbes szerint a Google és az Anthropic is szüneteltetett projekteket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. Az Amazon bemutatta saját robotagyát, a FAR-1 rendszert. A cég szerint az alapmodell már nagyjából ötszáz termelésben dolgozó robotot hajt. Egy tesztben négy állomás alig négy óra alatt több mint ezer, korábban sosem látott terméket kezelt. A trükk: ha a robot előbb gondolkodik, aztán cselekszik, óránként ötvennégy helyett száztizennégy sikeres beolvasást csinál."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Közben az általános modellek is robotot vezetnek. Négy csapat az OpenAI képernyő-kezelő módjával robotkarokat irányított, külön betanítás nélkül; egy rajzfeladat száz-hat másodperc alatt megvolt, amihez hagyományosan órákig tartó tanítás kellett volna. Egy másik tesztben az OpenAI legújabb modellje egy Unitree humanoidon a feladatok kétharmadát megoldotta. Ezek demók, független ellenőrzés nincs, de az irány világos: az érték a szoftverbe vándorol."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A hardver oldalán pedig Kína. A Huawei-partner Seres autógyártó robotmárkát indított, első terméke egy négylábú robot, és a tervek között humanoid is van. A részvénye napi limitig, tíz százalékot ugrott. A Yicai szerint már több mint tíz kínai autógyártó lépett be a robotikába, és egy kínai iparági vezető szerint az okosautók és a robotok ellátási lánca több mint hatvan százalékban azonos."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Ez magyar szempontból is érdekes: az autóipari beszállítói tudás, a hajtások, a motorok, a szenzorok átvihetők a robotgyártásba. Két apróság még: az UBTech Walker S3 robotjai egy mentési gyakorlaton vettek részt, harminc másodperces akkucserével; a japán Donut Robotics pedig havi kétszázötvenezer jenért bérbe adja a humanoidját. A robot mint szolgáltatás egy kisebb cégnek is kipróbálhatóvá teszi a technológiát."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. A globális nagy kör: a TechCrunch szerint a vállalati költéskezelő Ramp hárommilliárd dollárt gyűjt, értékelése hat hónap alatt majdnem megduplázódik; ezt csak a cím és a bevezető alapján tudjuk. Európában a londoni Vertical tizenöt millió dollárt kapott, a kört a Founders Fund vezette. A csapatban Forma–1-es és DeepMind-veteránok vannak, a termék pedig egy autonóm mérnök, amely tervezést és szimulációt visz végig."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Nekem a belga jelentés volt a legtanulságosabb. Belgiumban idén megduplázódott a techbefektetés, egy egész tizenhárom század milliárd euróra, kétharmada AI-cégekhez ment. A kulcs: az A-sorozatú körök hatvan százalékát külföldi befektető vezette, egy éve még csak harminc százalékát. Egy kis, nyitott országnak, mint Magyarország, ez a minta: a nemzetközi vezető befektető hozza a nagyobb köröket. És egy marketingtanulság: a dán KIME öt egész nyolc tized millió eurót kapott arra, hogy mérje, hogyan ajánlja egy márkát a ChatGPT vagy a Claude. Az AI-láthatóság új ügyfélszerzési csatorna."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Itthon a Telex szerint a Magyar Fejlesztési Bank átvilágítja a Demján Sándor Tőkeprogramot. Júliusban negyvenhárom milliárd forintot különítettek el, a december tízedikei határidőig hetvennyolc cég huszonkét és fél milliárdot kapott. Különösen azokat nézik, akik kedvező döntést kaptak, de pénzt nem. Ha önnek is van ilyen ügye, érdemes most rákérdezni."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Kvantum. A svájci Terra Quantum tőzsdére megy egy különleges célú akvizíciós cégen keresztül, nagyjából három és fél milliárd dolláros értékeléssel; a zárást jövő év elejére várják. A brit ORCA harminckét millió fontot gyűjtött fotonikus kvantumgépekre, amelyek szobahőmérsékleten, normál adatközpontban működnek. Eddig tizenkét gépet telepítettek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "A britek állami megrendelőként is beszállnak: egy konzorcium közel tizennégy millió fontot kap, hogy Cambridge-ben ezer qubites tesztgépet építsen két év alatt. A Quantinuum pedig negyven millió dollárral köti magához a fotonikai beszállítóját. A gyakorlati oldal: a finn Telia és a Nokia kvantumbiztos titkosítást mutatott be egy éles 5G-bázisállomáson."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "A tanulság: az állam mint első vevő építi az iparágat, ez Európában és nálunk is hiányzik. A vállalkozói lehetőség pedig a titkosítási átállás: a cégeknek fel kell mérniük, hol használnak sérülékeny titkosítást. Ez egy kis tanácsadó cégnek már ma eladható szolgáltatás, a kockázat az, hogy a szabályozói határidők még bizonytalanok."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Magyar Péter csütörtökön Facebookon jelentette be, hogy december huszonharmadikán érkezik tízmilliárd euró, nagyjából háromezer-hétszáz milliárd forint a helyreállítási alapból: hat és fél milliárd vissza nem térítendő támogatás és három és fél milliárd kedvezményes hitel. A Telex szerint a Tanács jóváhagyása és a Bizottság végrehajtási határozata még hátravan."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Ez az év legnagyobb likviditási eseménye, részben ez tartja a forintot. Közben folytatódik az elszámoltatás: az Állami Számvevőszék szerint a kecskeméti egyetem alapítványánál hatvanöt egész hat tized milliárd forint veszett el egy rossz kötvénybefektetésen, és feljelentést tett. Matolcsy Györgyöt a vizsgálóbizottság a börtönben hallgatta meg. A Paks kettőről pedig a vezérigazgató azt mondta, még nyolc-kilenc év építés van hátra, és az új vezetés felülvizsgálja a projektet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A hangulat viszont romlik: a GKI üzleti bizalmi indexe decemberben közel két pontot esett, és az Eurostat szerint tavaly nálunk volt a legalacsonyabb az egy főre jutó fogyasztás az Unióban. A kórházak közben száztizenkét milliárd forintot kaptak lejárt tartozásaik rendezésére. Kisvállalkozóként ebben a környezetben az óvatos árazás és a költségkontroll a biztonságos út."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "EU. Az Európai Központi Bank kétezer-huszonhétre három egész egy tized százalékos inflációt vár, és csak kétezer-huszonkilencre tér vissza két százalékra, a döntéshozók többsége szerint jöhet még emelés. Az Euronews címei szerint az Unió egymilliárd-kilencszáztízmillió euróra bírságolta a TikTokot a függőséget okozó funkciók miatt. Magyar Péter pedig azt mondta, Magyarország nem vesz részt a közös uniós hitelfelvételben Ukrajna számára; a negyvenöt milliárd eurós hitel januárra csúszott. Közben elfogadták a huszonkettedik szankciós csomagot, százhatvanhárom személlyel és hat bankkal."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika. A heti új munkanélküli-segélykérelmek száma száznyolcvanegyezerre esett, ilyen alacsony szint utoljára ezerkilencszázhatvankilencben volt. De a tartósan segélyt igénylők száma nő, és az állás nélküliek átlagosan tizenkét hétig keresnek, ez ötéves csúcs. Közben a novemberi foglalkoztatás hatezerrel csökkent, ez idén már a harmadik visszaesés."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Nem rúgnak ki, de nem is vesznek fel. A Lutnick-meghallgatásnak politikai utóélete is van: egy demokrata szenátor lemondást követelt, a Fehér Ház szerint Trump bízik benne. Márciusban jön a következő költségvetési határidő, már demokrata Kongresszussal. A demokratáknak is lesz mondanivalójuk az iráni háború finanszírozásáról és az ukrán segélyről. Ez a fogyasztást is fékezheti, miközben a Fed az infláció miatt emelt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. A Caixin szerint a keddi Trump–Hszi vacsorán félvezető-együttműködésről volt szó, Trump több chip exportját jelezte, a Tajvan-politika szerinte nem változik. Közben Peking egy kivonat szerint figyelmeztette Tokiót egy Japán–Tajvan gazdasági megállapodás miatt, a ritkaföldfém-szállítások pedig még mindig nagyjából háromnegyeddel a korlátozások előtti szint alatt vannak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína áruforgalmi többlete tizenegy hónap alatt ezerszázhatvan milliárd dollár. Ez a szám védővámokat hívhat Európától és Amerikától is, és ezt a magyar gyárak is megérezhetik. Közben a jüan idén közel öt százalékot erősödött, ami drágíthatja a Kínából importáló magyar vállalkozások beszerzését."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika. Az Al Jazeera szerint Irán egyetlen nap alatt legalább nyolc tankert támadott, ez a háború kezdete óta a legtöbb, egy hajó elsüllyedt. Ez a közvetlen oka a négyszázalékos olajár-emelkedésnek. Ukrajnában Zelenszkij felajánlotta a lemondását, ha az a háború végét szolgálja, és három rövid, negyvennyolc órás ünnepi tűzszünet jön."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Japánban a maginfláció egyéves csúcson, két egész hat tized százalékon van, ezért ma valószínű a kamatemelés. Ha a japán pénz drágul, az a világ olcsó finanszírozásának egyik forrását szűkíti. A parlament ráadásul elfogadta, hogy a fogyasztási adót nyolcról egy százalékra csökkentik jövő áprilistól."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok. Ma nincs új vagy sürgős pályázat kezdőknek. Az egyetlen közeli határidő a már ismertetett START Program, január tizenhetedikén. Jöjjenek a politikusok. Magyar Péter saját posztja a tízmilliárd eurós utalásról szólt, róla szóló cikkekben pedig arról beszélt, hogy az ukrán fejezetek megnyitása nem gyorsított csatlakozás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Kapitány István születésnapi posztjában azt írta, a gazdaság beindítása foglalkoztatja, érdemi bejelentés nélkül; a tárcájához tartozó fejlesztési bank viszont átvilágítja a Demján-programot. Tanács Zoltántól ebben az időszakban nem találtunk posztot vagy cikket. Korábbi nyilatkozatai szerint január elsején indul az új innovációs ügynökség startup-ügynökséggel, és az innovációs stratégia jövő év elején jön."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Összefüggések. Az első: chip és politika. Egy vacsorán jelzett nyitás felhúzta a Nasdaqot, ugyanazon a napon Lutnick a chipek távoli letiltását helyezte kilátásba. A második: Hormuz, olaj, kamatok, forint. A tankertámadások drágítják az energiát, ezért emel az Európai Központi Bank, és ez kétezer-huszonhétben itthon is az inflációban jelenik meg."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "A harmadik: az AI-boom pénzügyi oldala. A Micron számai a keresletet, a dráguló adatközponti hitelek a sérülékenységet mutatják. A negyedik: a kínai autóipar kész robotipar, ami a magyar autóipari beszállítóknak verseny és lehetőség is. Az Amazon kéthetente százezer órányi grafikus kártyás tanítást futtat a robotmodelljére, vagyis a robotika is az áramon és a chipeken múlik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek. Egy: az AI-láthatóság. Ha egy kisvállalkozást nem ajánl a ChatGPT, az ma már elvesztett ügyfél, és ennek mérése szolgáltatásként is eladható. Kettő: mobilos próbaverzió napok alatt, a kockázat a szállítófüggés. Három: a háromszázhatvanhat forint körüli euró és a drága olaj mellett az importőrnek érdemes most árfolyamot vagy üzemanyagköltséget rögzíteni, mert a piac napi három-négy százalékot is mozog."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "A jövő hét fontos dátumai: hétfőn indul a szélerőmű-pályázat, szerdán várható az uniós utalás, január elsején indul az új innovációs ügynökség, tizedikén lejár az amerikai–kínai vámfegyverszünet. Tizenhetedikén pedig lejár a START Program beadási határideje, ez a kezdők számára a legfontosabb dátum."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "A pontos forráslinkek az appban vannak, minden hírnél. Ez nem befektetési tanácsadás. Ez volt a Reggeli Brief, köszönjük, hogy velünk tartottak. Pihentető hétvégét kívánunk, és jövő hétfőn ugyanitt találkozunk! Ha tetszett az adás, ajánlják egy vállalkozó ismerősüknek is."
+  }
+ ]
+}
