@@ -1,0 +1,172 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, december huszonegyedike, hétfő, az utolsó teljes munkahét az ünnepek előtt. Noémi vagyok, itt van velem Tamás. A hétvége három szála: a Microsoft két évvel előbbre hozza a kvantumbiztos titkosítást, mert szerinte már a mesterséges intelligencia is veszélyezteti a mai kódolást; Hormuznál és a Fekete-tengeren is kereskedelmi hajókat értek találatok; itthon pedig egy friss elemzés megmutatta, mekkora a beruházási gödör."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! És lesz egy humanoid-történet is, amely nagyon jól mutatja, mennyire elválhat a bejelentés a valóságtól: tízezer megígért robotból egy volt munkatársak szerint mindössze kettő készült el. Ez a hét tanulsága minden befektetőnek és vásárlónak, aki ma a robotikába nézne."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Pénteken az S&P 500 közel másfél százalékot, a Nasdaq majdnem két százalékot, a Dow egy egész kéttized százalékot emelkedett. A CNBC szerint keddtől péntekig ez volt a legjobb háromnapos szakasz kétezer-huszonöt áprilisa óta, a Nasdaq heti pluszja öt és fél százalék. A kiberbiztonsági cégek papírjai szárnyaltak, a Micron viszont hat százaléknál is többet esett, mert a következő negyedévre adott előrejelzése csak alig múlta felül a várakozást. Európában a DAX és a Stoxx 600 is egy százalék fölött zárt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Két dolog, ami fontos. Az egyik: a CNBC szerint az Anthropic pénteken zárás után bekerült a Nasdaq-100 indexbe, vagyis mostantól az indexkövető alapok is vásárolják, és a nyugdíjmegtakarítások még közvetlenebbül kötődnek az AI-ciklushoz. A másik: a Brent kilencven és fél dollár fölött van, ezt a tankerháború tartja fent. A forint napközben egyhavi csúcsot ért el, péntek este háromszázhatvanhat forint alatt, háromszázhatvanöt forint kilencvenöt filléren állt az euró. Ne feledjük, a Nasdaq még mindig nagyjából tíz százalékkal a csúcsa alatt van. A rövidített ünnepi hét naptára: szerdára várjuk az uniós helyreállítási pénz megérkezését, december huszonkilencedikén élesedik a kínai robotexport-szabály, január elsején pedig itthon életbe lépnek az új adószabályok és elindul a két új innovációs ügynökség."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Tech. A CNBC által megismert dokumentumok szerint az Nvidia arra kéri az úgynevezett neocloud-szolgáltatókat, vagyis a GPU-kat bérbe adó felhőcégeket, hogy ne csak az ügyfeleiket, hanem az ügyfeleik ügyfeleit is világítsák át, jelentsék a gyanús exportot, és kérésre adják át a nyilvántartásaikat. A háttér a CBS értesülése: egy júniusi külügyi távirat szerint másfél év alatt legalább egymilliárd-kétszázmillió dollárnyi fejlett Nvidia-chip jutott Kínába tajvani hálózatokon keresztül, és a Kereskedelmi Minisztérium nem lépett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Közben az amerikai versenyhatóságok, az FTC és az igazságügyi minisztérium kimondták: ha egy nagy cég licencet vesz egy startup technológiájára és átveszi a kulcsembereit, az felvásárlásnak számíthat, és előzetes fúziós bejelentést igényel. Ez volt a Big Tech kedvenc kiskapuja az AI-csapatok megszerzésére. Egy startupalapítónak ez azt jelenti, hogy az egyik gyors kiszállási út lassabb és bizonytalanabb lesz, ami a befektetők kockázatszámításába is bekerül."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A termékoldalon három hír. A Meta kereskedelmi célra is szabadon használható, harmincmilliárd paraméteres nyílt modellt adott ki, amely a független Artificial Analysis mérésén a legjobb a hasonló méretű nyílt modellek között. Az OpenAI új hangmodellje egyszerre hallgat és beszél, kamerát és képernyőt is lát, tizenegy nyelven. A Google pedig a Gemini Heliummal árat vágott: millió bemeneti szótöredékenként másfél dollár, és több mint negyven százalékkal kevesebb kimeneti szót használ, mint az elődje. Egy kisvállalkozónak ez olcsóbb ügyfélszolgálati automatizálást jelent."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "És van egy érdekes önkorlátozás is. Az Anthropic bejelentette, hogy a következő Opus modellje nem segít más nyelvi modellek előtanításában, és elismeri, hogy a szűrő tévedhet. Az OpenAI belső tanulmánya szerint a Codex nevű programozó ügynöke novemberben tizenhatszor annyi kutatási döntést hozott, mint áprilisban, és a munkatársak az esetek negyvenhárom százalékában bizonytalanok voltak a döntéseiben. Vagyis az AI már a saját fejlesztésében is részt vesz. A Fortune szerint közben az OpenAI húszmilliárdos tőkebevonása elakadt, tizenegymilliárd jött össze, a célértékelés ezerkétszázötven milliárd dollárra csökkent. Ez fizetős cikk, csak az összefoglalót láttuk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Két figyelmeztetés a hétvégéről. A ServiceNow kritikus hibát javított az AI-platformjában, amelyet a javítás előtt már ki is használtak; aki ilyen rendszert használ, ellenőrizze a frissítést. A Newsweek pedig csoportos szerzői jogi pert indított az OpenAI ellen, művenként akár százötvenezer dolláros kártérítést kérve. Négy amerikai állam a hét elején már szövetségi pert is indított több nagy AI-cég ellen független biztonsági felügyeletért, a DeepMind egyik vezető kutatója pedig vasárnap egy független értékelő szervezethez igazolt, és AI-Csernobilra figyelmeztetett. A jogi kockázat így egyre inkább beépül a modellek árába."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. A Business Insider két volt munkatársra hivatkozva azt írja, hogy a Foundation nevű amerikai cég mindössze két darabot épített a második generációs Phantom robotjából, miközben a vezérigazgató jövőre tízezret, kétezer-huszonhétre negyvenezret ígért. A létszám nyár óta több mint száznegyvenről néhány tucatra esett, a beszállítók és a bérek kifizetése is csúszott, egy befektető áthidaló kölcsönnel tartja életben a céget."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Ugyanezen a héten az Agility tőzsdei fúziós irataiból kiderült, hogy tavaly egymillió-nyolcszázezer dollár volt az árbevételük, a megrendelés-állomány viszont háromszázmillió fölött van. Az új Digit 5 kétméteres karhosszal, védőkerítés nélkül dolgozik emberek mellett, és kilencven perc munka után kilenc percet tölt. A tanulság egy befektetőnek vagy vevőnek: ne a célszámot kérdezzük, hanem a leszállított darabot."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Kínában a pekingi X-Humanoid központ kerekes gyári humanoidot és három saját robotagy-modellt mutatott be, a Berkeley egyetem pedig ötezer dollár alatti, háromdé-nyomtatóval gyártható nyílt robotot tett közzé. A test tehát olcsóbb lesz, a verseny a szoftverbe költözik. És egy dátum: december huszonkilencedikén élesedik a kínai exportengedély a nehéz lábas robotokra, az erős ízületekre és a robotszoftverekre. Idén a szállított humanoidok kilencvenhét százaléka kínai volt, így ez a nyugati gyártók beszállítói láncát is közvetlenül érinti."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. A román társalapítású Databricks négymilliárd dollárt vont be kétszázharminchat milliárdos értékelésen, ami huszonnégy százalékkal több az augusztusinál; az éves bevételi üteme nyolcmilliárd dollár. Európában a Tech.eu szerint egy hét alatt nyolcvanöt ügylet zárult, több mint egymilliárd-nyolcszázmillió euró értékben. Figyelemre méltó, hogy a francia Mistral kétszázhuszonkilencmillió eurós hitelt kapott állami kezességgel, és két nagy alap, az Atomico és az EQT, startupok vezette lobbicsoportot támogat Brüsszelben. A minta világos: a pénz a legnagyobb nyertesekhez és a stratégiai, szuverenitási témákhoz áramlik, a korai szakaszban pedig egyre nagyobb az állami tőke szerepe."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A régióban a belgrádi Prepia több mint hárommillió eurót kapott egy román alap vezetésével; a mesterséges intelligenciával működő oktatója amerikai szakmai vizsgákra készít fel. Ez jó minta: kis csapat, nagy külföldi piac. Egy cseh alap beszállt a Ramp hetvennyolcmilliárd dolláros értékelésű körébe, a brit Sablefell pedig hétmillió dolláros induló tőkét szerzett európai kibervédelmi AI-ra. Itthon a Dealroom szerint a magyar startupok kilenc hónap alatt száztizenkilenc millió eurót vontak be, nagyjából annyit, mint egy éve. Január elsején indul a Startup Ügynökség. Új magyar kört a hétvégén nem találtunk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Kvantum, és ez ma szorosan összefügg az AI-val. A Microsoft a kritikus termékeinek kvantumbiztos, úgynevezett poszt-kvantum titkosítását kétezer-huszonkilenc helyett kétezer-huszonhét végére hozza előre. Az indok új: az élvonalbeli AI-laborok szerint a modellek maguk is találhatnak támadást a mai titkosítás ellen, kvantumgép nélkül is. A Windows és az Azure alapkönyvtára már kész, a frissített ütemterv január végén jön, és a nagy amerikai techcégek közös nyilatkozatot is aláírtak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Közben a Google Quantum AI és a svéd KTH becslése szerint tizenhárom hálózatba kötött kvantumgép, gépenként ezernégyszázötvenhét logikai qubittel, nagyjából huszonegy másodperc alatt visszafejthetne egy bitcoin-kulcsot, még mielőtt a tranzakció bekerül a láncba. Ez elméleti számítás, ilyen gép ma nincs. A francia Alice and Bob szerint pedig az RSA-titkosítás feltöréséhez akár ezerkétszáz logikai qubit is elég lehet. A becslések évről évre lefelé mennek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Európában Svájc harmincmillió frankot, Németország kilencmillió eurót ad kvantumkommunikációra, és pályára állt egy német kvantumkulcs-műhold is. A KPMG szerint viszont az európai pénzügyi cégeknek csak négy százaléka rendelkezik kvantumstratégiával. Hardveroldalon a francia Quobly és az STMicroelectronics szilíciumqubiteket gyártana szabványos chipgyártó sorokon, ami a tömeggyártás felé vezető egyik legrövidebb út."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. A Telex G7 összeállítása szerint a beruházások volumene a harmadik negyedévben a kétezer-huszonegyes átlag hetvenhárom százaléka volt. A külföldi működőtőke a GDP egy egész egytized százaléka, szemben a korábbi két egész kilenc tizeddel, és a jegybank szerint a nagy akkumulátor- és autógyárakat nem váltja fel hasonló projekt. A K&H jövő év második felére vár érdemi fordulatot. Ezért is számít, hogy szerdán megérkezik-e a tízmilliárd eurós uniós utalás. Az ellenzéki Fidesz közben azt állítja, hogy tizenhárom gyár jelentette be a bezárását, ami hétezer-ötszáz embert érint; ezt független forrás nem erősítette meg, de a romló foglalkoztatási várakozás más felmérésekben is látszik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A szélerőmű-tenderből ügy lett. A sajtó szerint egy beadáskor kilencnapos cég a legalacsonyabb pontszámmal nyert, a kiosztott kapacitás közel ötödét, és a céget egy volt energetikai államtitkárhoz kötik. Kapitány István szerint azon a csatlakozási ponton nem volt verseny, és a tendert a független energiahivatal bonyolította. Azóta rendelet szigorítja a tulajdonosi átláthatóságot. A szegedi BYD-gyárnál egy munkajogi szervezet jelentése szerint a kínai munkások heti hét napot dolgoznak, a bérük egy részét visszatartják, és idén ketten meghaltak; a BYD a beszállítókra mutat. A Mol és a szerb NIS ügylete pedig a Világgazdaság szerint kétezer-huszonhétre csúszhat, mert az amerikai engedély még hiányzik."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "EU. Az uniós nagykövetek jóváhagyták az utolsó két ukrán tárgyalási klaszter megnyitását, miután a lengyelek és a franciák erősebb mezőgazdasági védzáradékot kaptak. Kijev kétezer-huszonnyolcig lezárná a tárgyalásokat. Pénteken Románia partjainál, Sulina közelében drónok három kereskedelmi hajót találtak el, a román elnök szerint orosz drónok voltak. Ez a Duna–Fekete-tenger útvonal biztosítási díjait is emeli. Franciaországban szombaton hetvenezer rendőr vigyázott a megélhetési tüntetésekre, és a kereskedők felére eső karácsonyi bevételről beszélnek. Szerbiában pedig a New York Times értesülése szerint az amerikai hírszerzés Oroszországot gyanúsítja a december tizenkettedikei lőszergyári robbanással, amelyben legalább tizenhatan haltak meg. Moszkva tagad, az EU hatvanmillió euró segélyt ígért. Ez a hibrid hadviselés kockázata a közvetlen szomszédságunkban."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "USA. A Szenátus vasárnap megbuktatta a védelmi költségvetési törvényt: ötvenhat igen volt, hatvan kellett volna. A törvényt ezerkilencszázhatvanegy óta minden évben elfogadták, most az iráni háborúra kért korlátok miatt akadt el, január harmadikán pedig a demokraták veszik át a Kongresszust. Kubával kapcsolatban Trump drámai változást jósolt, új szankciók jöttek, Havanna invázióra készül. Közben átment a Kongresszuson a hírszerzési megfigyelési jogkörök megújítása, a Szenátus viszont elvetette Trump kolumbiai nagykövet-jelöltjét. A testület már a januári váltás előtt is kevésbé engedelmes, ami a vámokról és a költségvetésről szóló vitákra is kihat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. Az SCMP szerint Peking kivételt kér egyes befektetésekre az uniós szubvenciós szabályok alól, közben öt évre meghosszabbította a szintetikus gumi dömpingvámjait az USA-val és az EU-val szemben. Ez a magyarországi kínai gyárak szempontjából is fontos alku. Az amerikai Kongresszus pedig gyorsítaná a tajvani fegyvereladásokat. Ezeket csak címek alapján ismerjük."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világ. Iráni közlés szerint vasárnap két újabb tanker futott aknára a Hormuzi-szorosban, Dzsiddában pedig húszi drón talált el egy gázlétesítményt. Ukrajna ismét a Kercsi hidat támadta, Zaporizzsjában négyen haltak meg. Az Al Jazeera szerint a karácsonyi tűzszünet december huszonnegyedikétől huszonhatodikáig tart, bár a források dátumai eltérnek. A lényeg egy vállalkozónak: az energiaszállítási útvonalak egyszerre több ponton sérülnek, ezért a fuvar- és üzemanyagköltségre érdemes tartalékot képezni a jövő év elejére."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok: ma nincs új vagy sürgős pályázat kezdőknek. Emlékeztető: a tizennyolc és huszonhét év közöttieknek szóló START Program határideje január tizenhetedike, egyoldalas üzleti tervvel és kétperces videóval lehet jelentkezni, a fődíj ötmillió forint. A ma induló szélerőmű-pályázat nagyberuházóknak szól. Az állami startup-kiírások a Startup Ügynökség január elsejei indulása után, jövő év elején várhatók, tehát most érdemes elkészíteni az üzleti tervet és a pitch-et."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A politikusok. Magyar Péter szombaton Facebookon jelentette be, vasárnap pedig a cikkek szerint meg is látogatta a koszovói és a szarajevói magyar békefenntartókat; gazdasági bejelentés nem volt. Kapitány István vasárnap egy Ipsos-felmérést osztott meg, amely szerint hatvanöt százalék gondolja, hogy jó irányba megy az ország, pénteken pedig a szélerőmű-tendert védte. Tanács Zoltántól az időablakban sem posztot, sem róla szóló cikket nem találtunk."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Két összefüggés. Az első: a mesterséges intelligencia és a kvantum ugyanabba az irányba tolja a titkosítást, ezért kétezer-huszonhétben a titkosításcsere a vállalati informatika egyik fő tétele lesz. A második: Hormuz, Dzsidda és a Fekete-tenger egyszerre sérülő szállítási útvonal. Ez a kilencven dollár feletti olajon és a fuvardíjakon keresztül az inflációba gyűrűzik, és ezt most csak az erős forint tompítja. Harmadikként: az AI-pénz a tőzsdei óriások és a legnagyobb magáncégek felé áramlik, a középmezőnynek szűkebb a csatorna."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek. Egy kisvállalkozó kínálhat kvantumbiztos felkészültségi auditot a nagy cégek beszállítóinak, mert a Microsoft határideje után ezt kérdezni fogják. A kockázat, hogy a szabványok még változnak. A másik: az olcsó nyílt modellekre és hangmodellekre magyar nyelvű ügyfélszolgálati ügynök építhető kis költséggel. Itt a gyors modellváltás és a biztonsági felelősség a kockázat. A harmadik a robotikához kötődik: a kínai exportszabály keresletet teremthet európai hajtóművek, aktuátorok és érzékelők iránt, ebben a magyar beszállítói ipar is szerepet találhat. A kockázat, hogy a humanoid-piac a Foundation esete szerint lassabban skálázódik, mint ahogy a bejelentések sugallják."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért a mai adásba. A pontos forráslinkek az appban vannak, minden hírnél. Ez nem befektetési tanácsadás. Köszönjük, hogy velünk tartottak, holnap reggel ugyanitt folytatjuk. Jó hetet, és nyugodt készülődést az ünnepekre! Ha tetszett az adás, ajánlják egy vállalkozó ismerősüknek is."
+  }
+ ]
+}
