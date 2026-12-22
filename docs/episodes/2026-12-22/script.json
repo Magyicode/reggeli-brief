@@ -1,0 +1,166 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt, ez a Reggeli Brief, december huszonkettedike, kedd. Noémi vagyok, velem van Tamás. A nap fő története: az amerikai Képviselőház háromszázharmincegy igen és nulla nem szavazattal megszavazta az AI-chipek és a chipgyártó gépek exportjának szigorítását. Brüsszel vörös vonalról beszél, Peking megtorlással fenyeget. Emellett új AI-modellek jöttek, itthon pedig átírják az állami tőkealapokat."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! És lesz egy robotikai szál is: az OpenAI már robotot vezérel a modelljével, a kínai Unitree pedig bármelyik nyelvi modellt ráengedi a robotjaira. Ez a hét egyik legfontosabb tanulsága: a robotikában az érték a hardverből a szoftver felé vándorol."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Hétfőn negyedik napja emelkedett a Wall Street: az S&P 500 hét tized százalékkal, a Dow és a Nasdaq fél-fél százalékkal zárt feljebb. Az AP szerint ez az S&P leghosszabb emelkedő sorozata az októberi csúcs óta, és az index már hat százalékon belül van a történelmi csúcsától. A Google mintegy négy, a Meta két százalékot erősödött, a chippapírok viszont az exporttörvény miatt gyengültek."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Közben a tízéves amerikai hozam december nyolcadika óta először ment öt százalék fölé, és elemzői források szerint a piac nagy eséllyel januári Fed-emelést áraz. A Brent kilencven dollár hatvan cent fölött zárt, az arany és a bitcoin esett: a bitcoin negyvenötezer dollár körül jár, egy hónap alatt mintegy huszonegy százalékot vesztett. A forintról: a Portfolio szerint hétfő este erősödött, kedd reggel viszont a dollár miatt szenved; megerősített árfolyamszintet nem találtunk. Szerdán jön az amerikai inflációs adat, ez dönthet a hét irányáról. Csütörtökön az amerikai tőzsdék korán zárnak, pénteken zárva lesznek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Tech és AI. Az amerikai chiptörvény három részből áll. Az egyik engedélyhez köti a fejlett AI-chipek eladását Kínának, Iránnak, Észak-Koreának és Oroszországnak. A másik a chipek nyomon követését írja elő. A harmadik, a MATCH Act, tiltja a chipgyártó gépek eladását és szervizelését a célországok cégeinek, és a szövetségeseket is hasonló szabályokra szorítaná. A Szenátus már elfogadta, most Trump aláírására vár. A CNBC szerint a hírre az Nvidia és az AMD négy egész három tized, az SK Hynix öt egész két tized százalékot esett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Ez Európának kellemetlen. Az ASML szerint a törvény veszélyeztetheti a kínai szervizkötelezettségeit és felgyorsíthatja a kínai alternatívákat, bár jövőre így is harminc százalékkal bővítené egyik gépcsaládja kapacitását. Ursula von der Leyen közös nevezőt sürget, Bernd Lange, az Európai Parlament kereskedelmi bizottságának elnöke vörös vonalnak nevezte, és szerinte a Zeiss és a Trumpf is érintett. Peking közben a Reuters értesülése szerint bekérette a két nagy memóriagyártóját, hogy felmérje a litográfiai gépkészletüket. Rövid távon tehát gépfelvásárlás, hosszabb távon gyorsuló kínai önellátás jöhet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "A modellek frontján az Anthropic kiadta a Claude Opus és Sonnet öt egész hat tizedes változatát, változatlan áron. A TechCrunch szerint kódolásban és jogi feladatokban jelentősen jobbak, és van egy új funkció: a Claude szerkeszthető, tervezőprogramba exportálható 3D-modellt készít. Ugyanakkor szigorúbb korlátokat kaptak kiberbiztonsági, biológiai és titkosítási kérdésekben, ami kritikát váltott ki. A cég azt is közzétette, hogy egy új belső modellt az első két hétben csak biztonsági munkára engedett használni, és a képességfejlesztésre fordított használat így tizenkét százalékról három tizedre esett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Az OpenAI a Bloomberg szerint Voyager néven korai hozzáférést ad kiválasztott partnereknek, például az AMD-nek és az Epic Gamesnek, a még ki nem adott modelljeihez. Ez fontos minta: a legerősebb eszközök szerződéses szűk körbe kerülnek. Ide illik, hogy a Google új, mobilos AI-kódoló alkalmazása az Európai Gazdasági Térségben nem érhető el. És egy versenyjogi hír: a Portfolio szerint az Európai Bizottság vizsgálja az Nvidia tervét, hogy megvegye a Hugging Face-t, a nyílt AI-modellek legnagyobb tárhelyét."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech & AI",
+   "text": "Két termékhír még. A Meta elindította a Muse Networköt, ahol a felhasználó AI-ügynöke a barátai és kollégái ügynökeivel egyeztet, titkosítva, és a WhatsAppban is elérhető lesz. A kínai Moonshot pedig a Bloomberg szerint gyors és olcsó modellel jelentkezett. Vagyis a fogyasztói ügynököknél a hálózati hatás, a modelleknél az ár lett a fegyver – egy magyar fejlesztőnek ez több választást, de gyorsabban avuló eszközöket jelent."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. A Humanoids Daily szerint az OpenAI Voyager programjának első modellje, a GPT-Ada, robotokat is irányít: a demókban kivett egy tárgyat a 3D-nyomtatóból és zongorázott. Valós idejű robotikai programozói felületet terveznek, de dátum és ár még nincs. Az LG robotjait vezérlő modell pedig elsőként kapott UL 3115-ös biztonsági tanúsítványt ipari robot-AI-ra, az Nvidia modelljére építve; január ötödikén Las Vegasban kétlábú robotot mutatnak be."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "A kínai Unitree nyílt forráskóddal kiadta a robotkészség-könyvtárát: ezzel Claude, GPT vagy DeepSeek vezérelheti a robotjait tanítás nélkül, és a legolcsóbb modell ezerhatszázötven dollártól kapható. Az ipari oldalon a Rhoda AI szerint robotja éles gyártásban csomagol ki csapágyakat egy német autógyárnál, de nem humanoid, és számokat nem közöltek. Az Aktoria pedig hatmillió dollárt kapott arra, hogy mexikói, marokkói és indiai operátorok távolról irányítsák a robotokat, és ebből tanítóadat legyen. A saját számításuk szerint a kilencvenöt százalékos sikerarány még kevés, nagy léptékhez kilencvenkilenc egész kilencvenkilenc kellene."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Közben a bevezetések a gyárakon túl is terjednek: egy olasz cég két genovai kórházban, a SoftBank és a Daiwa House Japánban, padlóburkolásra tesztel humanoidokat. Az Nvidia pedig a Unitree G1-es robotján mutatta be, hogy egyetlen vezérlő képes lépcsőt mászni, ajtót nyitni és tárgyat felvenni. A tanulság: a nyugati chip és modell kínai hardveren fut, a verseny a szoftverrétegben dől el."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. A legnagyobb európai hír: az SAP kizárólagos tárgyalásba kezdett a párizsi Pigment megvételéről. A tervezőszoftver-cég éves bevétele idén átlépte a százmillió dollárt, októberben kétszázötvenmillió dolláros kört zárt, a lezárás jövő év első felében várható. A német drónfejlesztő Quantum Systems tízmilliárd eurós értékeléssel Németország negyedik decacornja lett. A Desert Ant Labs huszonegymillió eurós magvető kört zárt telefonon futó AI-modellekre. A tech.eu szerint a múlt héten több mint egy egész nyolc tized milliárd eurót fektettek be európai techcégekbe."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Exitből is volt: a Wolters Kluwer akár harmincmillió euróért veszi meg a holland Zeno jogi AI-céget, a müncheni védelmi ATS-t ötvenmillióért egy ausztrál cég. Az amerikai oldalon a Sterling nevű AI-befektetéskutató harmincmillió dolláros magvető kört zárt százhuszonötmilliós értékelésen, a szénkivonó Catharos hatvannyolcmillió dollárt gyűjtött. Itthon pedig a Magyar Közlöny szerint az állam a Nemzeti Tőkeholdingot átadja az MFB Investnek, és visszavonja a tőkealapokat központosító kétezer-huszonkettes határozatot. Ez a rendszer egykor hatvanöt alapot jelentett, több mint ezer milliárd forint bevethető forrással. Kezdő vállalkozóknak ez azért fontos, mert a hazai korai tőke jó része állami alapokból jön, és az átszervezés átmenetileg lassíthatja a döntéseket. A szófiai INSAIT vezetője szerint egyébként Közép-Kelet-Európa adja az európai deeptech-spinoutok mindössze egy egész három tized százalékát."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Kvantum. Az amerikai energiaügyi minisztérium mintegy négyszázmillió dolláros nyílt pályázatot hirdetett kvantumkutatásra, Kanada pedig kétszázmillió kanadai dolláros második kört javasol a hazai kvantumbajnokainak, de csak mérföldkövekhez kötve. A témák között a kvantumos hálózatok, az új anyagok és a biológiai képalkotás is szerepel, vagyis a pénz már az alkalmazásokra is jut. A francia Pasqal hétéves szerződéssel száznegyven qubites gépet telepít Vietnamba, szolgáltatásként kínálva Ázsiának: a kvantumgép európai exportcikk lett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum",
+   "text": "Két technológiai hír: az IBM szilíciumqubites csapata hibajavítást mutatott be egy tizennyolc qubites processzoron, ez a hagyományos chipgyártásra építhető irány. Finnországban pedig chipméretű hűtőkkel próbálják kiváltani a drága hélium-3-at. És egy figyelmeztetés: a KPMG szerint az európai pénzügyi cégek mindössze négy százalékának van kvantumstratégiája, holott a titkosításcsere határideje közeleg."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Magyar Péter hétfőn nyitotta meg az Országgyűlés rendkívüli ülésszakát, ahol több mint tíz javaslat vár zárószavazásra: megszűnne a fizetős letelepedési program és a vendégbefektetői vízum, reformálnák a csődeljárást, és korlátoznák az állami koncessziók időtartamát. Kapitány István két Wekerle Plusz pályázati tervezetet tett közzé: kétszázhetvenhárom milliárd forint mintegy kétezer-száz társasház és hatvanezer lakás felújítására, kamatmentes kölcsönnel és harminc-ötven százalék vissza nem térítendő támogatással. Véleményezni január hatodikáig lehet."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Januárban jön a pénz is: a családi pótlék kétezer-nyolc óta először emelkedik, mintegy háromszázmilliárd forint többletjövedelmet adva, a Széchenyi-hiteleknél pedig csökkennek a díjak, százmilliós hitelnél akár ötszázezer forint a megtakarítás. Orbán Anita külügyminiszter a román féllel abban állapodott meg, hogy segítik a fekete-tengeri Neptun Deep gáz magyar piacra jutását, de mennyiség és ár még nincs. Az elszámoltatás is folytatódik: a Szerencsejáték új vezetése több mint egy tucat szerződés miatt tett feljelentést, és a Euronews szerint házkutatást tartottak az Orbán Viktor közösségimédia-megjelenéseivel foglalkozó cégeknél is. A közbeszerzési piacon dolgozó cégeknek ez megfelelési kockázat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "EU",
+   "text": "Európai Unió. Az EU kereskedelmi hiánya Kínával napi nagyjából egymilliárd euró, és január tizedikén lejár a ritkaföldfém-fegyverszünet – ez a magyar autó- és akkumulátoriparnak ellátási kockázat, hiszen a gyárak a mágnesekhez és akkumulátor-alapanyagokhoz kínai forrásra támaszkodnak. A nyugat-európai autópiac novemberben hét egész három tized százalékkal nőtt, de a kínai márkák viszik a növekedést, a Stellantis részesedése tizenkettő százalékra esett. A bankszektorban a UniCredit átvétele után távozik a Commerzbank vezérigazgatója. Ukrajna pedig ma közel egy egész hat tized milliárd dollárt kaphat a Nemzetközi Valutaalaptól."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az Egyesült Államokban a chiptörvény hátterében egy szingapúri cég körüli Nvidia-csempészbotrány áll, és a döntést a Kongresszushoz telepítené, így kevésbé függne a Fehér Ház alkuitól. Összefoglaló oldalak szerint a Szenátus egyetlen szavazással százhárom Trump-jelöltet erősített meg. Latin-Amerikában pedig az SCMP szerint Washington kilenc közösségi vezető vízumát vonta vissza, mert szerinte Peking érdekeit segítették."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. A külügyi szóvivő szerint Peking határozottan ellenzi az exportellenőrzés visszaélésszerű használatát. Az SCMP szerint az EU a Kereskedelmi Világszervezethez fordult a kínai tejtermékvámok miatt, és a miami Trump–Hszi-találkozóról hat nap után sincs amerikai összefoglaló. A gyenge belső keresletet jelzi, hogy összefoglaló oldalak szerint a Nike kínai eladásai harminckét százalékkal estek, Peking pedig emeli a nyugdíjakat. Ugyanezek az összefoglalók szerint Kína másfél év alatt először szállított galliumot az USA-ba, ez apró, de jelzésértékű enyhülés; a rézbehozatal pedig egyre inkább Oroszországból jön."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika. Az Al Jazeera szerint az iráni Forradalmi Gárda rakétát lőtt egy kuvaiti amerikai bázis légvédelmi állására, és azt ígéri, hamarosan megtöri az iráni kikötőket záró amerikai blokádot. Hétfőn újabb tankereket ért találat a szorosnál, ez tartja kilencven dollár fölött az olajat. Ukrajnában Zelenszkij új washingtoni nagykövetet jelölt, Friedrich Merz német kancellár tavaszra lát esélyt a békére, csütörtöktől pedig kétnapos orosz karácsonyi tűzszünet jön, bár a korábbiakat Moszkva többször megsértette."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok. Új kiírás ma nincs, de egy kezdőknek szóló, közeli határidejű lehetőség nyitva van: a Nemzeti Tehetség Központ START Programja tizennyolc és huszonhét év közötti ötletgazdáknak. Tizenhatmillió forint vissza nem térítendő ösztöndíj, a két legjobb csapat ötmilliót, a következő kettő hárommilliót kap, mellé képzés és mentorálás jár. Beadni egy egyoldalas üzleti tervet és egy kétperces videót kell, január tizenhetedikén éjfélig. Ez tehát egyszerű beadás, a kockázat a szűk korhatár, és hogy csak négy csapat kap pénzt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A politikusok: Magyar Péter a parlament megnyitásakor azt mondta, hibáztak, de nem azért jöttek, hogy minden hájjal megkent politikusok legyenek; kedden egy házkutatásról számolt be egy Rétvári Bencéhez köthető alapítványnál. Kapitány István saját Facebook-posztban jelentette be a Széchenyi-hitelek olcsóbbá tételét, és a nevéhez fűződik a Wekerle Plusz tervezet is, ami még nem nyitott pályázat. Tanács Zoltánról az időablakban nem találtunk sem posztot, sem cikket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Összefüggések. Az első: a chiptörvény Európát két tűz közé szorítja, Washington a gépgyártóit fogná, Peking a ritkaföldfémekkel nyomaszt, és január tizedikén lejár a fegyverszünet. A második: Hormuz, olaj, hozam, dollár, forint – ez a lánc dönti el a forint hetét. A harmadik: a robotikában és az AI-ban a modell lett a szűk keresztmetszet, és a legjobb modellekhez egyre inkább csak szűk kör fér hozzá. A negyedik itthoni: az állami tőkealapok átszervezése, a január elsején induló Startup Ügynökség és az olcsóbb Széchenyi-hitel egyszerre alakítja át a kezdő cégek finanszírozását."
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek. Egy: a háromdimenziós modellt készítő AI-val termékfejlesztő kisvállalkozás órák alatt mutathat prototípust, a kockázat, hogy a szigorúbb korlátok egyes feladatokat elutasítanak. Kettő: a Wekerle Plusz több évre szóló keresletet hoz szigetelésre és hőszivattyúra, érdemes most kapcsolatot építeni közös képviselőkkel, de a feltételek még változhatnak. Három: az olcsó Unitree-robotokra szűk ágazati integrátori szolgáltatás építhető, itt a biztonsági felelősség a fő kockázat. Négy: a pénzügyi cégek kvantumfelkészültségének hiánya tanácsadói piacot nyit, egy kis informatikai cég felmérési csomaggal léphet be a kisebb bankokhoz és biztosítókhoz. A kockázat, hogy a nagy tanácsadók és a platformcégek gyorsan elfoglalhatják ezt a teret."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért a mai adásba. A pontos forráslinkek az appban vannak, minden hírnél, és ez nem befektetési tanácsadás. Köszönjük, hogy velünk tartottak, holnap reggel ugyanitt folytatjuk. Ha hasznos volt, ajánlják egy vállalkozó ismerősüknek is! Kellemes készülődést az ünnepekre, és vigyázzanak magukra a karácsonyi forgalomban!"
+  }
+ ]
+}
