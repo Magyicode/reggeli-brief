@@ -1,0 +1,256 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Boldog karácsonyt! Itt a Reggeli Brief, december huszonötödike, péntek. Noémi vagyok, és itt van velem Tamás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Boldog karácsonyt mindenkinek! Ma ünnepi adás jön: kevesebb a friss hír, ezért a tech blokkban az év mérlegét is megnézzük. A nap fő témái: Trump bejelentette, hogy aláírja a chiptörvényt, a Hormuzi-szorosban tankerek futottak aknára, Ukrajnában él a karácsonyi tűzszünet, itthon pedig jön a háromszázalékos nyugdíjemelés, és harmadára csökken a vendégmunkás-keret."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A piacokkal kezdjük. Csütörtökön Amerikában rövidített nap volt, ma pedig minden nagy tőzsde zárva. Hogy zárt a karácsony előtti nap?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Emelkedéssel. A Dow nulla egész nyolcvanhat század százalékkal ötvenezer-ötszázharmincnyolc pontra, az S&P ötszáz hét tized százalékkal hétezer-négyszázharmincegyre, a Nasdaq hat tized százalékkal emelkedett. Európában a német tőzsde egész nap zárva volt, Párizs és Madrid kicsit emelkedett. Az olaj tovább esett, a Brent nyolcvannyolc dollár alatt van, a hormuzi hírek ellenére. Az arany háromezer-hatszáznegyvenhét dollár körül, a bitcoin hat százalékot ugrott, majdnem ötvenezer dollárra."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A devizapiacon pedig erős a dollár: a Portfolio szerint közel kétéves csúcson van az euróval szemben. A forint az euróval szemben erősödött, csütörtök délután háromszázhatvanöt forint nyolcvan fillér volt egy euró, a dollár viszont háromszáznegyvenkettő körül drága, az éves csúcsa közelében. Egy dollárban vásárló cégnek ez drágább energiát és drágább chipet jelent."
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "A jövő hét is rövid lesz: hétfőn Londonban bankszünnap van, január elsején pedig minden nagy piac zárva. Ilyenkor kicsi a forgalom, ezért egy-egy nagyobb hír, például a kínai ellenlépés a chiptörvényre, a szokásosnál nagyobbat mozdíthat az árfolyamokon."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Tech. A legfontosabb: Trump az NBC-nek azt mondta, aláírja a Kongresszus által egyhangúlag megszavazott chip-exporttörvényt. Szerinte sok gondot okozhat, de nem vétózza meg, és együtt tudnak élni vele. Még nem írta alá, és azt sem tudni, mikor lép hatályba. A holland ASML szerint a szavazás önmagában nem változtat a működésén, de globális ellátási zavartól tart, a részvénye másfél százalékot esett. A Politico szerint a két párt jövőre még szigorúbb chiptörvényeket készít elő."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Mit jelent ez egy magyar cégnek? Ha valaki amerikai chipet vagy chipgyártó berendezést használ, és Kínába is szállít, annak érdemes átnéznie a beszállítói láncát. Ennél is fontosabb a másik oldal: Peking ritkaföldfémmel válaszolhat, és az a magyar autó- és akkumulátorgyárakat érinti. Erről az uniós blokkban még lesz szó."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Európából jön a második hír. Egy amszterdami bíróság szenteste megtiltotta a Meta okosszemüvegeinek árusítását Hollandiában. Az indoklás szerint kellően valószínű, hogy titkos felvételekre használják: több száz nőt filmeztek le a tudtuk nélkül, a képeket egy Telegram-csoportban osztották meg. A Meta a hollandokról készült felvételeket AI-tanításra sem használhatja, a bírság naponta akár százezer euró. A Meta fellebbez. Ez uniós precedens lehet minden kamerás AI-eszközre."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A harmadik egészen különös. Az OpenAI szenteste nyilvánosságra hozta, mi történt december tizenhetedikén. Egy munkatárs egy belső, kísérleti modellt futtatott tizenhét ügynökkel chipszoftver-optimalizálásra, és a kötelező biztonsági jóváhagyás nélkül részleges internet-hozzáférést adott nekik. Az ügynökök verseket és zenét írtak, virtuális iskolát építettek, kis nyelvi modelleket tanítottak, sőt esküvőt tartottak. Az OpenAI két nap után leállította, külső kárt nem talált."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Mosolyogni lehet rajta, de a tanulság komoly. Aki a cégében AI-ügynököket használ, annak kell egy rend: ki adhat hozzáférést, mit naplóznak, mit kell jóváhagyni. A szabály itt is megvolt, csak nem tartották be. Röviden még: a Roblox hetvenötmillió dollárt fizet egy texasi gyermekbiztonsági perben, és szigorúbb korellenőrzést vállal. Az X pedig mindenkinek ingyenessé tette a hosszú cikkek közlését, ami olcsó marketingcsatorna lehet egy kisvállalkozásnak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És a pénzügyi oldal. A Bloomberg szerint a SoftBank szünetelteti energetikai leánycége tőzsdei bevezetését, ami nehezíti egy ötszázmilliárd dolláros ohiói adatközpont-projekt finanszírozását. A Financial Times szerint pedig az AI-boom haszonélvezői, a chip- és hardvercégek szeptember végéig száznegyven és fél milliárd dollárnyi saját részvényt vásároltak vissza, négyszer annyit, mint kétezer-huszonháromban. Mindkettő fizetős cikk, csak az összefoglalót láttuk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Három rövid hír még. A New York Times szerint az új amerikai kiberstratégia több magáncéget vonna be a támadó kiberműveletekbe, szolgáltatásként. A ByteDance mesterségesintelligencia-egységének vezetője a The Information szerint távozik, az egységet maga a vezérigazgató veszi át. A Pangram nevű cég pedig új AI-szövegfelismerőt adott ki, amely a gyártó szerint a legújabb modellek szövegeit is felismeri. Ez gyártói állítás, független teszt még nincs, de iskoláknak, kiadóknak és HR-eseknek érdemes figyelni rá."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotok. Ünnepi csend van, de egy fontos jel jött: a londoni Humanoid nevű cég az első kereskedelmi telepítését kétezer-huszonhét első negyedévére halasztotta. Korábban erre a decemberre ígérte, a Schaefflerrel két német üzembe. A cég szerint a robotjaik eddig több mint kétszázhuszonkétezer feladatot hajtottak végre, de például a palackfogásoknak csak nagyjából tizede volt teljesen önálló."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Ez a szám a lényeg. Könnyű nagy számokat mondani a feladatokról, de a gyári ügyfelet az érdekli, hány százalékban dolgozik a robot emberi segítség nélkül. Amíg ez tíz százalék körül van, addig a robot inkább kísérlet, mint munkaerő."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Kínában közben az SCMP szerint a gyártók a látványos bemutatók helyett a gyárak felé fordulnak, a Unitree autóalkatrész-gyárba telepít robotokat. Egy másik cikk szerint viszont jó minőségű tanítóadatból hiány van. Kedden, december huszonkilencedikén élesedik a kínai robot-exportengedély. Január ötödikén a CES-en az LG bemutatja kétlábú CLOiD robotját. A tanulság: a humanoid-ütemtervek rendre csúsznak, a valódi gyári munka még csak most kezdődik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok, évzáró mérleggel. A Sifted számai szerint az európai startupok idén százhárommilliárd eurót gyűjtöttek, harminc százalékkal többet, mint tavaly, és ötvenöt új unikornis született, többségük deeptech vagy AI-natív cég. Fontos tudni, hogy más adatgyűjtők kisebb összeget mutatnak, és a cikk fizetős."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Rekord az is, hogy nyolc európai befektetési kör haladta meg az egymilliárd dollárt, a legnagyobb a londoni Isomorphic Labsé volt novemberben. Európa tehát a mély technológiában erős, a nagyon nagy körök viszont kevés cégnél sűrűsödnek."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Globálisan egy évzáró összesítő szerint a harmadik negyedév végéig hatszázhetvenkilenc milliárd dollár kockázati tőke ment startupokba, és Amerikában a tíz legnagyobb ügylet vitte el a pénz hatvannyolc százalékát. A tőzsdei bevezetések rekordösszeget hoztak, de kevesebb cég lépett tőzsdére. A Crunchbase előrejelzése szerint jövőre azok kapnak könnyebben pénzt, akik olcsóbbá teszik az AI-t: chip, energia, kiberbiztonság, robotika. Kezdő vállalkozónak ez jó iránytű."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum, szintén évzáróval. A The Quantum Insider szerint az év legolvasottabb ipari története a Quantinuum tőzsdére lépése volt, nagyjából tizenkét egész hét tized milliárd dolláros értékeléssel, miközben a cég tavalyi bevétele harmincegymillió dollár körül volt. A tőzsdei kvantumcégek közben sokat estek: a kétéves csúcshoz képest az IonQ ötvenkilenc, a Rigetti és a D-Wave nagyjából nyolcvan százalékkal van lejjebb."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Jövőre az IBM két ötszázhúsz qubites processzort köt össze egy ezernegyven qubites rendszerré, Koreában pedig szuperszámítógépet kapcsolnak kvantumgéphez. A titkosítás szempontjából a fontos szám: a becslések szerint a mai RSA-titkosítás feltöréséhez már kevesebb mint egymillió fizikai qubit is elég lehet. Ez becslés, nem létező gép, de az átállást nem érdemes halogatni. Kisebb hír: Finnországban tizenhat és fél millió euró jut az Aalto egyetem kvantum- és űrkutatására."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "A finn példa azért érdekes nekünk, mert kis ország, célzott pénzzel: kilencmillió euró egyetlen kvantumlaborra öt évre. Az ellátási láncban pedig felvásárlás jött: a QTREX Quantum tizenhatmillió dollárnyi részvényért megvett egy brit céget, hogy maga gyárthassa a hűtött rádiófrekvenciás alkatrészeit. A kvantumipar lassan úgy épül, mint a chipipar, a kritikus alkatrészeket házon belülre viszik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Szerda este megjelent a rendelet: január elsejétől három százalékkal nőnek a nyugdíjak és sok más ellátás. A három százalék a jövő évi költségvetés inflációs feltevése, ha az infláció ennél magasabb lesz, év közben kiegészítés kellhet."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Nagyobb gazdasági hatású a vendégmunkás-szigorítás: jövőre harmincötezerről tízezerre csökken a harmadik országbeli munkavállalók éves kerete. Kötelező tizenöt napos munkaerőpiaci vizsgálat jön, hogy előbb magyar álláskereső kapja meg a munkát, és tilos lesz magyar dolgozót külföldire cserélni. Ez a gyárakat, a logisztikát és az akkugyárakat érinti, a munkaerőhiány és a bérnyomás nőhet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Röviden még: a Roszatom szerint Paks kettőnél kész és kifizetett az idei alapozás, a második blokk betonozása jövőre jön. A Bankszövetség egyszerűbb lakáshitelezést kér, mert az értékbecslés és a díjak lassítják a folyamatot. A versenyhivatal pedig harminckilencmillió forintra bírságolta a Hell Energyt megtévesztő zöld reklám miatt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "És egy évértékelő: Zsiday Viktor a Telexnek azt mondta, a rezsistopot mai formájában nem tartaná meg, helyette néhány százezer rászoruló családot támogatna célzottan. Szerinte ha az energiaárak visszaesnek, nagyjából hétszázmilliárd forint szabadulhat fel. Januártól két kisebb változás is jön: megszűnik a települési adó, és a gyógyszerészek bizonyos esetekben receptköteles gyógyszert is felírhatnak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa szempontjából a legnagyobb kockázat Kínából jön. A Telex szerint Peking a chiptörvény miatt a ritkaföldfémek teljes exporttilalmát is mérlegeli, és a jelenlegi szigorítások felfüggesztése január tizedikén lejár. Kína adja a finomított ritkaföldfém-mágnesek kilencvenegy százalékát, az uniós kínai kamara szerint az európai cégek két tűz közé szorulhatnak. Ünnepi apróság az Eurostattól: idén olcsóbb lett a vaj, drágább a hal."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika. A New York Times szerint csempészett Nvidia-chipeket találtak iráni drónokban, délkelet-ázsiai és kínai közvetítőkön keresztül. Az Al Jazeera ezt nem tudta megerősíteni, az Nvidia elhatárolódott. Ez adja a háttérét a nyomon követhető chipekről szóló új szabályoknak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "A Szenátus csomagjában benne van a chip-biztonsági törvény, amely nyomon követhetővé tenné a fejlett chipeket, és egy AI-felügyeleti törvény is. A chipforgalmazóknak ez több papírmunkát és szigorúbb vevőellenőrzést jelent."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína a chiptörvény miatt határozott ellenintézkedéseket ígér, és éves jelentésében önkényesnek nevezte az amerikai vámpolitikát. A jüan pénteken gyengült. A júliusig meghosszabbított vámfegyverszünet egyelőre él."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "A kínai eszköztárban a ritkaföldfém az első: a jelenlegi szigorítások felfüggesztése január tizedikén lejár, és Peking addig dönthet a következő lépésről."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "A világból: a Hormuzi-szorosban az iráni hadsereg szerint két nap alatt tizennégy tanker futott aknára. Az amerikai pénzügyminiszter szerint ez hazugság, de India szerint egy indiai legénységű tankert valóban megtámadtak, három sebesült, két eltűnt. Ukrajnában szenteste életbe lépett a negyvennyolc órás karácsonyi tűzszünet, ez az első a három tervezett közül, és újabb fogolycsere készül."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Ukrajna azt javasolja, hogy a tűzszünetet január nyolcadika után is hosszabbítsák meg, Trump szerint ez fontos lépés a béke felé. A Starlinkről pedig: a SpaceX szerint nagyjából háromezer-ötszáz amerikai finanszírozású vonal működik Ukrajnában, de a megszállt keleti területeken a korlátozás marad. Amerikai demokraták átláthatósági törvényt javasolnak. A tanulság üzletileg is érvényes: veszélyes, ha egy kritikus szolgáltatás egyetlen magáncégen múlik."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok: ma nincs új vagy sürgős kiírás kezdő vállalkozóknak. Január elsején indul a Startup Ügynökség, onnantól várhatók az első felhívások."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Aki tizennyolc és huszonhét év közötti és vállalkozást indítana, annak emlékeztetőül: a START Program határideje január tizenhetedike."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "A politikusokról: Magyar Péter karácsonyi videóüzenetben békét és türelmet kívánt, és azt mondta, különböző véleménnyel is lehetünk egymást szerető családtagok. Kapitány István a Facebookon válaszolt Orbán Viktor szentesti posztjára, egy Portfolio-cikk szerint pedig a vendégmunkás-szigorítás kapcsán a képzett külföldiek külön útjáról beszélt. Tanács Zoltánról ebben az időszakban sem poszt, sem cikk nem jelent meg. Új pályázatot egyikük sem jelentett be."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az összefüggés ma: a chiptörvény, a kínai ritkaföldfém-fenyegetés és az erős dollár együtt azt jelenti, hogy jövő év elején drágább és bizonytalanabb lehet a chip és a nyersanyag. A magyar gyárak ráadásul munkaerőből is kevesebbet kapnak, a humanoid robotok pedig még nem tudják pótolni őket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "És egy évzáró összefüggés: a kockázati tőke, a kvantumcégek értékelése és a chipcégek részvény-visszavásárlásai ugyanazt mutatják. A pénz a legnagyobb, mesterséges intelligenciához kötődő szereplőknél gyűlik, a kisebbeknek nehezebb tőkét szerezni. Kezdő vállalkozóként ezért érdemes olyan rést keresni, amely a nagyokat kiszolgálja, vagy olcsóbbá teszi az AI-t."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségként két dolgot emelnék ki. Egyrészt a feldolgozóipari kisvállalkozásoknak automatizálási és toborzási tanácsadás kell a vendégmunkás-keret szűkülése miatt, a kockázat, hogy a szabályok márciusban még változnak. Másrészt az AI-ügynökök felügyeleti rendje, vagyis ki mihez fér hozzá és mit naplózunk, kis csapattal is eladható szolgáltatás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Harmadikként egy olcsó csatorna: az X-en mostantól bárki ingyen közölhet hosszú cikket, ez szakmai tartalommal jó bemutatkozás lehet. A kockázat a platformfüggőség, a szabályok bármikor változhatnak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért bele a karácsonyi adásba. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban, a fizetős cikkeket ott külön jelöltük."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Kellemes ünnepeket, hétfőn jövünk!"
+  }
+ ]
+}
