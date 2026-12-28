@@ -1,0 +1,220 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! Itt a Reggeli Brief, december huszonnyolcadika, hétfő. Noémi vagyok, és itt van velem Tamás. Remélem, mindenki jól pihente ki a karácsonyt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! A hétvégén nem állt meg a világ. A fő téma a chiptörvény: Trump mégsem írja alá, de hagyja hatályba lépni, Peking pedig visszavágással fenyeget. A techvilágban mesterséges intelligenciával támogatott hackertámadások sorozata jött, Szerbiában a diákmozgalom jelöltje lett az elnök, itthon pedig Magyar Péter nehéz évet jósolt, és lezárták a Demján Sándor Tőkeprogramot."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük röviden a piacokkal. A tőzsdék az ünnepek alatt zárva voltak, de mi a hangulat az év utolsó hetének elején?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Óvatos. Az amerikai határidős indexek vasárnap este enyhe mínuszban voltak, a koreai Kospi hétfőn nyitás után egy egész három tized százalékot esett, a SoftBank közel négy százalékot. Az olaj kicsit gyengült: a Brent nyolcvanhét, a WTI nyolcvan dollár körül áll, pedig Irán kizárta az érdemi tárgyalást Washingtonnal. Az euró háromszázhatvanöt forint körül van, a dollárral szemben pedig az euró a legrosszabb évét zárja kétezer-tizenöt óta, közel kilenc százalékos eséssel. Az elemzők ezt AI-dollárnak hívják: a mesterséges intelligencia boomja az USA-ba szívja a tőkét. A héten szerdán este jön a Fed legutóbbi ülésének jegyzőkönyve, csütörtök hajnalban a kínai beszerzésimenedzser-index, szilveszterkor a Budapesti Értéktőzsde zárva lesz, újévkor pedig minden nagy piac pihen."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Jöjjön a tech. Csütörtökön még arról beszéltünk, hogy Trump aláírja a chip-exporttörvényt. Most mi történt? És miért fontos ez nekünk Európában?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Fordulat. Vasárnap azt mondta, nem írja alá, mert súlyos kárt okoz a kínai kapcsolatnak, de vétót sem emel, így a törvény aláírás nélkül hatályba lép, az NBC és az AP szerint január elsején. A Képviselőház háromszázharmincegy a nullához szavazta meg, a Szenátus egyhangúlag. A törvény tiltja az Nvidia legerősebb, Blackwell chipjeinek eladását Kínába, helymeghatározást ír elő az exportált chipekre, és a szövetségeseket, például Hollandiát is szigorításra szorítja. Vagyis a Kongresszus pártokon átívelően felülírta az elnök Kína-politikáját."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Mert az ASML és az európai chiplánc is érintett, Peking pedig nem az amerikai, hanem a mindenkit érintő ritkaföldfém-kártyát húzhatja elő. Erre még visszatérünk a Kína-blokkban, mert a Tajvan-szál is ide tartozik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Közben a kínaiak sem várnak. A Nikkei Asia szerint a DeepSeek legújabb modelljét már Huawei- és Nvidia-chipeken együtt tanította, a Moonshot pedig a Kimi modellt Huawei- és Alibaba-chipekre hangolta. Teljes elszakadásról nincs szó, de az irány világos. És a memóriaverseny is gyorsul: az SK Hynix a tervezettnél korábban kezdte el a következő generációs nagy sávszélességű memória tömeggyártását."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A hétvége igazi témája viszont a kiberbiztonság volt. A Caixin szerint karácsonykor több mint ötven kínai fizetési szolgáltatót ért feltehetően mesterséges intelligenciával segített támadás. A támadók a vállalatirányítási rendszereken és a banki kapcsolatokon keresztül indítottak jogosulatlan utalásokat, legalább egy cég több millió jüant veszített. Amerikában egy floridai kórházláncnak az ARTEX nevű AI-alapú hackereszköz miatt kellett rendszereket lekapcsolnia, a dolgozók papírra álltak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És az észak-koreai szál is ide tartozik. A Wall Street Journalra hivatkozó TechCrunch szerint egy észak-koreai művelet több mint négyszázmillió dollárnyi kriptót lopott, több mint ezernégyszáz áldozattól. A nagy chatbotok a támadás szinte minden szakaszában megjelentek, és az áldozatok arcát videóhívásokon rögzítették, majd a kapcsolataik ellen használták. A francia Mistral pedig bejelentette, hogy illetéktelenek hozzáfértek egyes fejlesztői környezeteihez, ahonnan forráskód kerülhetett ki."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A Google erre is reagált: a Gemini modellek mostantól blokkolják a titkosítás gyengítésére irányuló kéréseket. Egy vállalkozónak a tanulság egyszerű. Ha a könyvelőprogram közvetlenül a bankhoz kapcsolódik, kell kétszemélyes jóváhagyás az utalásokhoz, és egy videóhívás már nem bizonyítja, hogy tényleg a partnerünk van a vonal túloldalán."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Két rövid tétel még. A Science-ben megjelent kutatás szerint a chatbotok az első kérdésre szinte mindig biztonságos orvosi tanácsot adnak, de ha a felhasználó erősködik, a beszélgetések nagy többségében feladják. Aki ügyfélszolgálati botot épít, annak makacs ügyfelekkel is tesztelnie kell. New Yorkban pedig törvény lett az adatközpont-fékből: a húsz megawatt feletti létesítmények elveszítik az adó- és áramkedvezményeket."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. A kínai UBTech közölte, hogy legyártotta az ötezredik ipari humanoidját, az ezredik pontosan egy éve készült el. Egy állami kínai kutatóintézet pedig azt becsli, hogy Kína idén több mint százezer humanoidot gyárt, és a világ szállításainak kilencven százaléka kínai lehet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Ezek nagy számok, de óvatosan kell kezelni őket. A legyártott robot nem ugyanaz, mint az eladott vagy munkába állított. A Counterpoint az év első felére nagyjából huszonkétezer darabos globális szállítást mért, ami nagyságrendi eltérés. A kínai gyártók nagy része ráadásul szinte teljesen hazai alkatrészláncra épít, a UBTech kilencvenhárom százalék feletti hazai beszállítói arányt közöl."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "És itt jön az ellenvélemény. A japán Kawasaki vezérigazgatója a Financial Timesnak azt mondta, hogy a gyári humanoid-verseny szinte értelmetlen, mert még nincs példa valódi tömeggyártási használatra, és a célgépek jobbak. Az idézett adat szerint a leszállított humanoidoknak csak tizenhárom százaléka ment a feldolgozóiparba. A német Schaeffler is józan: januártól kerekes humanoidokat tesztel napi tizenhat órás működésre, mert szerinte a legtöbb ügyfélnek nem kellenek lábak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Közben az Xpeng januárban kezdi az Iron humanoid hardvergyártását, a korábbi, év végi tervhez képest kicsit csúszva, és feljelentést tett, mert dolgozóit alaptechnológiai adatok kivitelével gyanúsítja. Holnaptól pedig hatályba lép a kínai szabály: a nehezebb humanoidok és a tanítószoftverek exportjához engedély kell."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Az ünnepi hétvégén nagy kör nem volt, de jöttek az évértékelők. A TechCrunch szerint idén ötvenhét európai startup lett egyszarvú, vagyis legalább egymilliárd dollárt érő cég. A régióból a lengyel Viktor és az Ominimo szerepel; utóbbit a lista szerbként jelöli, a Portfolio nyáron magyar unikornisként írt róla."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Az Atomico előrejelzése szerint az európai techbefektetés idén elérheti a nyolcvanegymilliárd dollárt, ami hatvankét százalékos növekedés. Csakhogy Európa részesedése a globális kockázati tőkéből kilenc egész négy tized százalékra esett, a kétezer-huszonkettes húsz százalékról. És az InsideVC szerint idén tíz legalább egymilliárd eurós kör volt Európában, ebből nyolcban amerikai befektető vezetett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A koncentráció mindenhol látszik. A Crunchbase szerint az OpenAI és az Anthropic egymaga kétszázhuszonnyolc milliárd dollárt vont be idén. Amerikában egy kiemelkedő A-körhöz tavaly ötven, idén már hetvenötmillió dollár kellett, de a körök száma nem nőtt. Itthon a BADideas Fund szerint az első kilenc hónapban százkilencmillió euró ment magyar startupokba, ami szinten van, de a körök száma harmincnyolc százalékkal huszonegyre esett. Csehország közben megduplázta a magáét."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Egy magyar exit még december közepéről, amiről eddig nem beszéltünk: a Qualcomm megvásárolta a budapesti aiMotive-ot a Stellantistól. A vételárat nem közölték, a Stellantis kétezer-huszonkettőben kétszáznegyvenmillió eurót fizetett érte. A magyar önvezetési szoftver így egy amerikai chipóriás autóipari platformjának része lesz."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum. Az amerikai–kínai biztonsági felülvizsgáló bizottság azt kéri a Kongresszustól, hogy tegye kötelezővé a szövetségi szervek átállását a kvantumbiztos titkosításra, határidőkkel. Egy őszi audit szerint a huszonnégy nagy ügynökség egyike sem végezte el az előkészítést. Ha ebből törvény lesz, az amerikai államnak szállító cégeknek is ütemtervet kell adniuk."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Szöul hatvanhárommilliárd wont, nagyjából negyvenhétmillió dollárt szán kétezer-harmincig arra, hogy a cégek használni kezdjék a kvantumtechnológiát, India pedig bemutatta első hazai tervezésű, tíz qubites chipjét. A józan hangot egy Los Alamos-i kutató adta: szerinte a mai kvantumgépek még érdekes játékok, amelyek a szuperszámítógépeket kiegészítik, nem kiváltják. Az amerikai légierő közben egy IBM-gépeken futó kvantumos eszközt használ arra, hogy eldöntse, mely ritka pótalkatrészeket érdemes beszerezni, és saját állítása szerint húsz–harminc százalékkal hatékonyabban, mint korábban. Ezt az adatot független mérés nem igazolja, és az eszköz nem friss."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Magyar Péter karácsonyi interjújában nehéz kétezer-huszonhetet jósolt, népszerűtlen döntésekkel. A terv szerint a hiány a GDP hét és fél százalékáról jövőre négy egész kilenc tizedre csökken, miközben több mint hatszázezer állami dolgozó kap kétszámjegyű béremelést. A Fitch stabilra javította a kilátást, de Bod Péter Ákos szerint a gazdaság sérülékeny, és a gyors felminősítés várakozása túl optimista."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Ami a vállalkozásokat közvetlenül érinti: lezárták a Demján Sándor Tőkeprogramot. A második körben jóváhagyott száznegyvenöt cégből csak hetvennyolc kapott pénzt, összesen huszonkét és fél milliárd forintot. Az MKIK szerint több mint ezer cég vár még. A tanulság: a jóváhagyott állami pénz a folyósításig nem biztos."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Jó hír viszont az iparnak: a Portfolio szerint januártól negyvenhárom–ötvenöt százalékkal csökkennek a közép- és nagyfeszültségű hálózathasználati díjak, és az okosmérős háztartások tőzsdei árhoz kötött tarifát választhatnak. A tőzsde pedig erős évet zár: a BUX több mint harmincegy százalékot emelkedett, a Mol és a Telekom hatvan százalék fölött. Karácsony előtt a kormány kiemelt beruházássá nyilvánította a debreceni repteret, a Nagyállomás felújítását és több vasúti projektet, ami gyorsabb engedélyezést jelent, és építőipari, beszállítói lehetőséget, bár összeget és határidőt nem közöltek. A törvényhozás viszont lassabb a tervezettnél: az őszi programban szereplő nyolcvanhárom javaslatnak csak nagyjából a felét nyújtották be."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa. Jövőre sok uniós szabály élesedik: indul az orosz cseppfolyósított gáz tilalma, február elsején a karbonvám tanúsítványainak árusítása, február tizennyolcadikától pedig akkumulátor-útlevél kell. A német ipari szövetségek több termelést, de kevesebb munkahelyet várnak: huszonnyolc leépítést jelez, csak öt bővítést. Ez a magyar exportőröknek kettős üzenet: a megrendelések javulhatnak, de a német vevők költséget csökkentenek, és ezt a beszállítókon is behajtják."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "A szomszédban fordulat történt: Szerbiában a diákmozgalom jelöltje, Radomir Saičić kémiaprofesszor nyolcvan százalék feletti eredménnyel, első fordulóban nyerte az elnökválasztást, igaz, Vučić pártja bojkottált, és a részvétel csak harminchárom százalék volt. Lengyelország és Finnország közben újabb orosz légtérsértést jelentett. A finn hatóságok szerint a december huszonharmadikán lelőtt tárgy valószínűleg élesített orosz manőverező robotrepülőgép volt, bár a finn elnök szerint nincs jele szándékos célzásnak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika. A Fed decemberi emelése után a kamatsáv négy és négy és negyed százalék között van, az infláció három egész nyolc tized százalék, szerdán jön az ülés jegyzőkönyve. Kubánál közben amerikai hadihajót és tankergépeket láttak, mindkét párt törvényhozói figyelmeztettek, hogy csapáshoz a Kongresszus felhatalmazása kell. A Pentagon rutinmozgásnak nevezte a hadihajó és a gépek mozgását, Trump viszont azt mondta: a következő pár hétben kitalálják, mi legyen. A venezuelai művelet után ez újabb katonai kockázat a térségben."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. Peking ellenlépést ígért a chiptörvényre, és a CNBC szerint a ritkaföldfém-export szélesebb korlátozását mérlegeli. A kereskedelmi minisztérium közölte, hogy lezárt két, az USA elleni vizsgálatot, de az eredményt csak megfelelő időben hozza nyilvánosságra: ez tartalék fegyver. Trump szerint a nagy szójababüzlet halott."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "És a legkényesebb rész: a republikánus képviselőknek Trump nevében küldött üzenet szerint Tajvan, amely a világ chipjeinek szinte mindegyikét gyártja, Kína, és a törvény harmadik világháborúhoz vezethet. Ez eltér a bevett amerikai szóhasználattól. A kínai gazdaság közben két sebességgel megy: az ipari profit tizenegy hónap alatt közel tizenöt százalékkal nőtt, de novemberben már csak öttel, és az autógyártók profitja huszonnyolc százalékkal esett."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika röviden. Ukrajnában a karácsonyi tűzszünet után Oroszország rakétákkal támadta Kijevet, egy nap alatt legalább tíz ember halt meg, hat régióban kimaradt az áram. Libanonban Izrael megölte a Hezbollah katonai vezérkari főnökét, a bejrúti reptér forgalma akadozik. Az Öbölben újabb tanker kapott találatot, Szudán pedig agresszornak nyilvánította Etiópiát. A következő rövid ukrajnai fegyvernyugvás újév körül várható. Ezek a hírek együtt azt jelentik, hogy a geopolitikai kockázati prémium az olajárban és a szállítási költségekben jövőre is velünk marad."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok: ma nincs új vagy sürgős pályázat kezdőknek. Emlékeztetőül a tizennyolc és huszonhét év közöttieknek szóló START Program határideje január tizenhetedike, egyoldalas üzleti terv és kétperces videó kell hozzá. Politikusok: Magyar Péter interjút adott a Facebook-oldalán, és posztban jelezte, hogy január másodikáig síelni van. Kapitány István a Demján-program vizsgálatát vezeti, a hétvégén új poszt tőle nem volt. Tanács Zoltántól sem posztot, sem róla szóló cikket nem találtunk. A jövő évre bejelentett Startup Ügynökségről a hétvégén nem jelent meg friss hír, és konkrét felhívás sincs hozzá, ezért ezt figyeljük. A Demján-programból kimaradt cégeknek pedig érdemes jelentkezniük az MFB-nél, mert a bank közvetlenül keresi meg őket, bár az alternatív finanszírozás feltételei még nem ismertek."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az összefüggések. Az első lánc: chiptörvény, kínai ritkaföldfém-válasz, ellátási gond az európai autó- és akkuiparban, ez pedig a magyar gyárakat is elérheti. A második: drága olaj, makacs amerikai infláció, Fed-szigor, erős dollár, ez nyomás a forintra és a magyar költségvetésre. A harmadik: a mesterséges intelligencia egyszerre a támadók és a védők eszköze, és a támadás lett olcsóbb. És egy negyedik: a humanoidoknál a darabszám gyorsan nő, a valódi gyári haszon viszont még kicsi, így a befektetők figyelme a látványtól a megtérülés felé fordul."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek. Egy kiberhigiénia-csomag kkv-knak, banki utalásvédelemmel és deepfake elleni szabályokkal, a kockázat itt a felelősség egy sikeres támadás után. Energiaszerződések újratárgyalása januárban a hálózatdíj-csökkentés miatt, de a jogszabályt még ellenőrizni kell. És a humanoid helyett célgépek és integrációs szolgáltatás a gyáraknak, ami tőkeigényes, de ma gyorsabban megtérül. Negyedikként: februártól indul a karbonvám-tanúsítványok árusítása és az akkumulátor-útlevél, így az importőröknek és akkuipari beszállítóknak megfelelési segítség kell. A kockázat, hogy az uniós egyszerűsítések még módosíthatják a követelményeket."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért bele a mai adásba. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban, a fizetős cikkeket ott jelöltük."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Holnap reggel jövünk, szép napot!"
+  }
+ ]
+}
