@@ -1,0 +1,202 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! Itt a Reggeli Brief, december huszonkilencedike, kedd. Noémi vagyok, és itt van velem Tamás. Az év utolsó hetében járunk, de a világ most sem lassított, sőt, hétfőn egy egészen váratlan fordulat jött."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Jó reggelt! Az Egyesült Államok hétfőn bombázta Havannát, Kuba pedig megszakította a diplomáciai kapcsolatokat. Trump közben a saját jegybankját nevezte az ország legveszélyesebb ellenségének. A techvilágban Szingapúr vádat emelt egy Nvidia-szerverekkel kapcsolatos ügyben, a kínai humanoidpiacon csődhullám jelei látszanak, itthon pedig megjelent a rendelet a háromszáznegyvenhétezer forintos minimálbérről."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük röviden a piacokkal. Hogyan reagált a pénz egy amerikai katonai csapásra? Kubától a Fedig sok minden mozgatta tegnap az árakat, mi látszott ebből a számokban?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Meglepően nyugodtan. Az S&P 500 két tized százalékot, a Nasdaq négy tizedet esett, főleg a chipcégek és az utazási részvények húzták le. Európa viszont emelkedett, és a BUX közel egy százalékkal, száznegyvenhétezer pont fölött zárt. Az érdekes rész: a menekülő pénz nem az aranyba ment, az egy százalékot esett, a bitcoin pedig több mint hármat. A dollár erősödött, az amerikai tízéves hozam öt százalék fölött van, és a piac nyolcvanöt százalék esélyt ad egy januári Fed-kamatemelésre. A Brent kilencven dollár körül zárt, kicsit lejjebb. Az euró háromszázhatvanöt forint hatvan fillér körül áll. Szerdán este jön a Fed-jegyzőkönyv, csütörtök hajnalban a kínai beszerzésimenedzser-index. Kedd reggel Tokió és Szöul enyhe pluszban nyitott, vagyis egyelőre nincs pánik."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Jöjjön a tech. A chipháborúban most egy harmadik ország lépett, és ez akkor is érdekes, ha mi nem Szingapúrba adunk el."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Igen, Szingapúr. Hétfőn vádat emeltek a Megaspeed nevű cég ellen ötszázhetvenhat Nvidia-szerver miatt, százhatvankét millió dollár értékben. A vád szerint csalásból származó javakról van szó, és egy decemberi amerikai vádirat chipelterelést is állít, amit a cég tagad. A tanulság: a csipexport-korlátozást már a tranzitországok is büntetőjogilag betartatják. Közben az ellenkező irányba is történt valami: a Pentagon egy bírósági ítélet nyomán levette a kínai CXMT memóriagyártót a katonai cégek listájáról, bár fenntartja, hogy később visszateheti. Hétfőn Ázsiában az SMIC öt egész hat tized, a Samsung két egész hét tized százalékot esett a január elsején hatályba lépő amerikai chiptörvény miatt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És a memóriapiacon közben átrendeződés jöhet, ugye? Ez a mesterséges intelligencia egyik legszűkebb keresztmetszete."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A Counterpoint szerint jövőre a Samsung részesedése a mesterséges intelligenciához használt nagy sávszélességű memóriák piacán harmincegyről negyven százalékra nőhet, az SK Hynixé negyvenhatról harminchétre eshet. Az SK Hynix hétfőn négy százalékot esett, pedig korábban kezdte az új generáció gyártását. A másik figyelendő szál az OpenAI: a Financial Times szerint a befektetők úgy látják, a jövőre tervezett, ezermilliárd dollár feletti tőzsdei bevezetéshez sokkal gyorsabb bevételnövekedés kell. Egy korábbi Wall Street Journal-értesülés szerint az évesített bevétel ötvenmilliárd dollár körül volt, közel húsz százalékkal a belső cél alatt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "A kiberfronton sem volt nyugalom. Feltörték az Ansible Galaxyt, egy népszerű automatizálási kódtárat. A behatolás december hetedikén történt, csak huszonhatodikán vették észre, a szolgáltatás azóta áll. Aki azóta onnan töltött le csomagot, ellenőrizze. Egy zsarolócsoport azt állítja, hogy megtámadta az Amkor chiptokozó céget, ezt a cég nem erősítette meg. Közben a Springer Nature tudományos kiadó is leállított rendszereket egy szenteste észlelt támadás után. Az ünnepi időszak a támadók kedvelt ablaka, mert kevesebb ember figyeli a rendszereket. Egy kisvállalkozónak ebből annyi a teendő, hogy ellenőrizze, mit telepítettek a gépeire, és ki hagyhat jóvá utalást."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És egy hír, amit átláthatóság kedvéért jelzünk: ezt az összefoglalót az Anthropic modellje, Claude készíti. A SiliconANGLE szerint az Anthropic kikapcsolta a Claude asztali alkalmazás egy modulját, amely a felhasználók tudta nélkül több mint százharminc adatpontot gyűjtött a gépről. A cég szerint fiókcsalások kiszűrésére szolgáló teszt volt, a beszélgetéseket nem olvasta. A tanulság cégeknek: az AI-alkalmazásokat is adatvédelmi ellenőrzésen kell átengedni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. Ma hatályba lép a kínai exportengedélyezés, amiről tegnap már beszéltünk. Mi az új elem?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Hogy nemcsak a nyolcvan kilónál nehezebb robotokra vonatkozik, hanem egyes ízületekre, robotkéz-technológiára és szoftverekre is. Ez az európai integrátorokat is érintheti. A nagyobb hír viszont a buborék. A The Next Web a Financial Timesra hivatkozva azt írja, hogy két év alatt közel harminc kínai robotcég ment csődbe vagy állt le. Kína idén több mint ötvenezer humanoidot szállíthat ki, de kevesebb mint húsz százalékuk dolgozik ténylegesen gyárban vagy raktárban. A Matrix Robotics vezetője szerint jövőre a kínai gyártók akár fele is bedőlhet. Fontos különbség: ez szállítási adat, a korábban említett százezres szám termelési becslés volt."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Közben Európában éles próbát is láttunk. Két Unitree-robot dolgozott egy francia autóalkatrész-gyártó spanyolországi üzemében: alkatrészeket pakoltak, ládákat mozgattak, egy órán át önállóan. Az első feladatot tizenegy perc bemutatásból tanulták meg, de az előkészítés négy hónap mérnöki munka volt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Ez a lényeg: ma nem a betanítás, hanem a beillesztés a drága. Az értéklánc másik végén az Xpeng már külső vevőknek is árulja a robotjaiban használt AI-chipet, első ügyfele a Volkswagen. A Dexmal nevű kínai cég ingyen kiadta robotvezérlő modelljét, ami valós feladatokon hatvanhárom százalékos sikert ért el, ez nagy ugrás, de ipari használathoz még kevés. És a Hyundai január ötödikén a CES-en mutatja be a stratégiáját: kétezer-huszonnyolcra évi harmincezer robot gyártókapacitást akar az Egyesült Államokban. A kockázati tőke a robotokról tehát az integráció, a chipek és az alkatrészek felé fordulhat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Az ünnepi héten kevés az új kör, de jött egy fontos elemzés a régiónkról."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A The Recursive szerint Közép-Kelet-Európa adta az elmúlt tíz évben Európa új tech alapítóinak tizenkét százalékát, de a kockázati tőkének csak három egész két tizedét kapta. Tavaly Magyarországra kilencvennyolcmillió euró kockázati tőke jött, Csehországba több mint négyszer ennyi. A legárulkodóbb szám: a helyi alapok adják a legaktívabb magvető befektetők kilencven százalékát, de a B körtől felfelé már csak tíz százalékot. Vagyis a korai pénz megvan, a növekedési tőke, és vele gyakran a székhely, külföldre megy. A régió harminchat unikornisából csak huszonháromnak maradt itt a központja."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Európában a heti mérleg háromszáznegyvennyolc millió euró, de a zömét egyetlen spanyol hitelkeret adja, és a régióból csak kis szerb, horvát és román körök szerepelnek. A trendet inkább a védelem mutatja: a müncheni drónygyártó Quantum Systems tizenegymilliárd dolláros értékelést ért el, a Crunchbase szerint pedig idén harmincnyolc egész hat tized milliárd dollár ment védelmi startupokba, több mint háromszor annyi, mint tavaly. A holland Zenót közben a Wolters Kluwer veszi meg legfeljebb harmincmillió euróért, ez egy kisebb, de tiszta európai exit."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Itthon a Magyar Fejlesztési Bank kétszázhuszonhat millió eurós, nagyjából nyolcvanmilliárd forintos kockázatitőke-programot készít, piaci alapon. Még nem pályázható, de ha a növekedési szakaszt is célozza, épp azt a rést tömheti be, amiről a The Recursive ír. Addig is egy kezdő alapítónak érdemes most rendbe tenni az üzleti tervet és magánbefektetőt keresni mellé, mert az állami programok jellemzően társbefektetőt kérnek."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum. Dél-Korea határidős menetrendet adott a pénzügyi szektornak a kvantumbiztos titkosításra való átállásra: januárban testület alakul, a nagy bankoknak átállási terv kell, a kriptotőzsdéknek pedig kétezer-huszonhét második felétől vizsgálniuk kell a kvantumkockázatot. Izrael közben hetvenötmillió dolláros nemzeti kvantumközpontot épít Jeruzsálemben, ahol startupok is bérelhetnek számítási időt."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "A tőzsdén viszont hideg volt: a Rigetti, az IonQ és a D-Wave öt-hat százalékot esett hétfőn. A Rigetti negyedéves bevétele egy egész négy tized millió dollár volt, a vártnak kevesebb mint fele. A kvantumbiztonságba közben ömlik a pénz: a SEALSQ százötvenmillió dollárt különít el, az EigenQ pedig ma kerülhet a Nasdaqra, bár a letéti számláján alig három egész négy tized millió dollár maradt, és bevétele még nincs. Tanulság: a téma valós, a papírok viszont nagyon kockázatosak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Magyarország. Megjelent a rendelet: januártól a minimálbér bruttó háromszáznegyvenhétezer, a garantált bérminimum háromszázkilencvenhatezer forint. Az egészségügyi szakdolgozók is új bértáblát kapnak, négyszázezer és egymillió-kétszázezer forint között. Egy kezdő vállalkozónak ez a bérköltség alsó határa, és a januári bérszámfejtésben már ezzel kell számolni. A bértorlódás miatt feljebb is lesz emelési nyomás."
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A vagyonadó csütörtökön lép hatályba, és a Fidesz–KDNP az Alkotmánybírósághoz fordult. Egymilliárd forint feletti nettó vagyonrészre évi egy százalék az adó, a kormány kétszázmilliárd forint bevételt vár. A beadvány nem függeszti fel, tehát érdemes vele számolni. Közben az állam száztizenhét egész három tized milliárd forintot fizet vissza a kiegészítő bányajáradékból, mert az uniós bíróság szerint hátrányosan érintette a külföldi cégeket. Ez jó lecke arról, mennyibe kerülhet egy uniós joggal ütköző különadó."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Vállalkozóknak még két dolog. Januártól átalakul az áramszámla: nő a fogyasztástól független alapdíj, csökken a fogyasztásarányos rész. És az Ipartestületek Országos Szövetsége szerint egyre több mikrocég gondolkodik bezáráson, ezért mikrohiteleket sürgetnek. A hitelpiacon közben rekordév volt, de az MNB szerint a támogatott lakáshitelek száma akár harmadával is visszaeshet."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Az Európai Unió huszonhat tagállama Kaja Kallas főképviselő nyilatkozatában visszafogottságot kért Kubában, Szlovákia nem csatlakozott. Gazdasági szempontból fontosabb, hogy véget érhet az olcsó kínai áruk kora: az eurózónába érkező kínai import ára októberben kilenc egész hat tized százalékkal drágult egy év alatt, és ez jövőre a boltokban is megjelenhet. Januártól tilos az orosz cseppfolyósított gáz, az európai gáz pedig még mindig több mint kétszer olyan drága, mint egy éve. Kétezer-huszonhét ráadásul választási év: francia elnökválasztás, olasz és lengyel szavazás, miközben Belgiumban költségvetési vita döntötte meg a kormányt. És egy figyelmeztető adat a munkaerőpiacról: a Portfolio elemzése szerint ahol a cégek többet használnak mesterséges intelligenciát, ott gyorsabban nőtt a fiatalok munkanélkülisége. Ez együttjárás, nem bizonyított ok. A magyar cégeknek csak tizenhét egész öt tized százaléka használ ilyen eszközt, az uniós átlag harminckét egész öt tized."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Az Egyesült Államok. Az ABC szerint harminckét bomba hullott havannai katonai célpontokra és egy hajógyárra. Trump Kuba drón- és rakétaprogramjára hivatkozott, és azt mondta, még nem végeztek. Az Al Jazeera szerint ez az első amerikai támadás a sziget ellen az 1961-es Disznó-öböl óta."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "A demokraták szerint nem kaptak előzetes tájékoztatást, és az új Kongresszusban háborús felhatalmazásról szóló határozatot terveznek. Ugyanezen a napon Trump azt írta, hogy nem Kína vagy Oroszország, hanem a Kevin Warsh vezette Fed az ország legveszélyesebb ellensége, és a világ legalacsonyabb kamatát követelte. Csakhogy a Fed decemberben emelt, és a piac januárra újabb emelést áraz."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína. Peking ellenlépést ígér a chiptörvényre, és egy elemzés szerint január tizedikén lejár a szélesebb ritkaföldfém-korlátozások felfüggesztése. Ez lehet az első valódi próba. Közben az Országos Népi Gyűlés első olvasatban tárgyalja Kína első átfogó mesterségesintelligencia-törvényét, a nagy állami bankok pedig tíz-tizenöt százalékkal többet költenek jövőre kiberbiztonságra a mesterséges intelligenciával segített hackertámadások után. Peking egyébként a kubai csapást is határozottan elítélte, de katonai segítséget nem ajánlott."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "A világban Kuba az ENSZ Biztonsági Tanácsához fordult, Guterres főtitkár a nemzetközi jog megsértésének nevezte a csapást, Kína, Oroszország, Brazília és Mexikó elítélte. Ukrajnában Zelenszkij szerint újévi tömeges orosz rakétacsapás készül, hétfőn négyen haltak meg, Kijevben áramkimaradás volt. Kijev szerint először csak hazai rakétatechnológiával talált el egy orosz gyárat. A Hormuzi-szorosnál Irán újabb aknára futott tankerekről beszél, érdemi tárgyalás Washingtonnal nincs."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok. Új kiírás ma nincs, de egy emlékeztető: január tizenhetedikéig lehet jelentkezni a START Programba. Tizennyolc és huszonhét év közötti ötletgazdáknak szól, összesen tizenhat millió forint vissza nem térítendő ösztöndíj a tét, és elég egy egyoldalas üzleti terv meg egy kétperces videó. A politikusoknál: Magyar Péternek gazdasági posztját nem találtuk, a kormányáról a minimálbér és a vagyonadó szólt, Daron Acemoglu Nobel-díjas közgazdász pedig arra figyelmeztetett, hogy a gazdaságnak is eredményt kell mutatnia. Kapitány Istvánt az Economx idézte a román gázról mint az orosz import alternatívájáról, Tanács Zoltánról nem volt friss hír."
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az összefüggések. Egy: a háborús sokk a dollárba terelte a pénzt, az öt százalék feletti hozam pedig a forintot és az MNB mozgásterét is szűkíti. Kettő: Peking egy napon két okból tiltakozott, chip és Kuba miatt, és ha januárban jön a ritkaföldfém-szigorítás, a magyar autóipari beszállítók a két nagyhatalom közé szorulnak. Három: a robotpiacon Amerika és Kína is zár, Európa a nyitott terep, de ott az integráció a szűk keresztmetszet. Négy: januárban egyszerre jön a minimálbér-emelés, az új áramdíj-szerkezet, a drágább kínai import és a kétszeres gázár, ez a kisvállalkozások árazását és a jövő évi inflációt is felfelé nyomhatja."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Lehetőségek. Egy: robotintegráció és bérelt robot kisvállalkozásoknak, egyszerű anyagmozgatásra. A kockázat a hosszú előkészítés és a bedőlő kínai szállító. Kettő: kvantumbiztos átállási tanácsadás pénzügyi cégeknek, hosszú értékesítési ciklussal. Három: januári költségcsomag kisvállalkozásoknak az új minimálbérre, az áramszámlára és a kínai beszerzés kiváltására. A kockázat, hogy a pontos áramdíjtételek még nem ismertek. Negyedik: ellátásilánc-ellenőrzés, vagyis a ritkaföldfémes alkatrészeknél második beszállító felkutatása január tizedike előtt. A kockázat a lekötött készlet, ha Peking végül nem szigorít."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi fért bele a mai adásba. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban, a fizetős és csak címből ismert cikkeket ott jelöltük."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Holnap reggel jövünk, szép napot!"
+  }
+ ]
+}
