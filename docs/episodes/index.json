@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2026-12-31",
+   "title": "Héjás Fed, 33 százalékos BUX-év és Musk–Anthropic-vita",
+   "headline": "A Fed jegyzőkönyve szerint szinte minden döntéshozó további kamatemelést lát valószínűnek, Wall Street harmadik napja esik, a BUX viszont több mint 33%-os pluszban zárta az évet. A techvilágban a NYT szerint a SpaceX az Anthropic modelljeivel tanította a Grokot, Kína engedélyhez köti a fejlett lábas robotok exportját, itthon pedig holnaptól új bér-, adó- és cégautószabályok élnek.",
+   "duration": 904.2
+  },
+  {
    "date": "2026-12-30",
    "title": "Ellopott Gemini-kód, rekordév a kockázati tőkében, építési stop a Balatonon",
    "headline": "Feltörték a Google tesztkörnyezetét, és két Gemini 4 modell kódját lemásolták: ez lehet az első nyilvános AI-kódlopás egy nagy labortól. A Crunchbase szerint 2026 minden idők legerősebb kockázatitőke-éve, 800 milliárd dollár fölött, Kínában pedig az Ant Group robotagy-cége közel 900 millió dollárt vont be. A piacokon 5% fölött ragadt az amerikai hozam, 21 havi mélypontra esett az euró, ma este jön a Fed-jegyzőkönyv; Trump Tajvant „Kínának” nevezte, itthon pedig építési tilalom jött a Balaton partján, és január 1-jén megszűnik a vendégbefektetői program.",
