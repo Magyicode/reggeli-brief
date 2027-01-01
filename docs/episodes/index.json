@@ -1,6 +1,12 @@
 {
  "episodes": [
   {
+   "date": "2027-01-01",
+   "title": "90 dolláros olaj, rézvám és Optimus Gen 3 – így indul 2027",
+   "headline": "Az év utolsó kereskedési napján az iráni csapások lehetősége 7%-kal, 90 dollár fölé lökte a Brentet, az amerikai tízéves hozam 5,21%-ra ugrott, Wall Street pedig 2022 óta leggyengébb évét zárta. Ma életbe lép a 15%-os amerikai rézvám, a teljes uniós orosz LNG-tilalom és egy sor amerikai állami AI-törvény; a Tesla megmutatta az Optimus Gen 3-at, itthon pedig 120 ezer forint lett a nyugdíjminimum, és visszatér a reklámadó.",
+   "duration": 939.3
+  },
+  {
    "date": "2026-12-31",
    "title": "Héjás Fed, 33 százalékos BUX-év és Musk–Anthropic-vita",
    "headline": "A Fed jegyzőkönyve szerint szinte minden döntéshozó további kamatemelést lát valószínűnek, Wall Street harmadik napja esik, a BUX viszont több mint 33%-os pluszban zárta az évet. A techvilágban a NYT szerint a SpaceX az Anthropic modelljeivel tanította a Grokot, Kína engedélyhez köti a fejlett lábas robotok exportját, itthon pedig holnaptól új bér-, adó- és cégautószabályok élnek.",
