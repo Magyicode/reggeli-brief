@@ -1,0 +1,304 @@
+{
+ "segments": [
+  {
+   "speaker": "noemi",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Boldog új évet, és jó reggelt! Itt a Reggeli Brief, kétezer-huszonhét január elseje, péntek. Noémi vagyok, és itt van velem Tamás. Ez az év első adása, és bár a tőzsdék ma zárva vannak, rengeteg szabály éppen ma lép életbe, úgyhogy bőven lesz miről beszélni."
+  },
+  {
+   "speaker": "tamas",
+   "section": "intro",
+   "chapter": "Bevezető",
+   "text": "Boldog új évet mindenkinek! Az év utolsó kereskedési napján az iráni csapás lehetősége hét százalékkal, kilencven dollár fölé lökte a Brent olajat. Ma életbe lép a tizenöt százalékos amerikai rézvám, a teljes uniós tilalom az orosz cseppfolyósított gázra, és egy sor amerikai állami mesterségesintelligencia-törvény. A Tesla megmutatta az Optimus robot harmadik generációját, itthon pedig százhúszezer forint lett a nyugdíjminimum, és visszatér a reklámadó."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Kezdjük a piacokkal. Hogyan búcsúzott Wall Street kétezer-huszonhattól?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Eséssel. Szilveszterkor az S&P ötszázas index kilenc tized százalékot esett, ez a negyedik mínuszos nap zsinórban, és az index négy egymást követő hónapban gyengült, ilyenre kétezer-tizenegy óta nem volt példa. Éves szinten így is plusz hat egész egy tized százalék, de az AP szerint ez a leggyengébb év kétezer-huszonkettő óta. Az Nvidia az októberi csúcsánál majdnem huszonnyolc százalékkal lejjebb zárt. Európa viszont megint jobb volt: a Stoxx hatszázas index közel tizenkét százalékot emelkedett, a BUX pedig több mint harminchárom százalékot."
+  },
+  {
+   "speaker": "noemi",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "És mi hajtotta fel az olajat az utolsó napon?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "piacok",
+   "chapter": "Piacok",
+   "text": "Sajtóhírek szerint a Fehér Házban újabb Irán elleni csapásokat mérlegelnek. A Brent hét egész egy tized százalékkal kilencven egész három tized dollárra ugrott, az év egészében negyvennyolc százalékot drágult. Erre az amerikai tízéves hozam öt egész huszonegy század százalékra emelkedett, a dollár pedig kétezer-tizenöt óta legerősebb évét zárta. A forint erős maradt: a jegybank hivatalos év végi árfolyama háromszázhatvanhárom forint ötvennégy fillér euróként, a dollár háromszáznegyvenhárom forint körül. A piac a januári amerikai kamatemelésre is nagy, nyolcvanöt százalékos esélyt ad."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Térjünk át a techre. Tamás, ma nemcsak új év kezdődik, hanem új szabályok is."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Így van, ma élesednek az első amerikai állami mesterségesintelligencia-törvények. New Yorkban a csúcsmodellek fejlesztőinek hetvenkét órán belül jelenteniük kell a komoly incidenseket, a bírság először egymillió, később hárommillió dollár lehet. Kaliforniában a nagy cégek chatbotjai mellett elérhető embert kell biztosítani, és jelezni kell, ha valakit a mesterséges intelligencia miatt bocsátanak el. Coloradóban a felvételi, hitel- és lakhatási döntéseket segítő rendszerekre jönnek értesítési és magyarázati kötelezettségek. Aki magyar szoftvercégként amerikai ügyfélnek dolgozik, annak ez is megfelelési feladat, mert szövetségi törvény helyett államonként eltérő szabályokhoz kell igazodni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És Kína sem maradt ki."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Nem. Peking nyilvánosságra hozta mesterségesintelligencia-törvénye teljes tervezetét. A cégeknek a kontrollvesztés és az autonóm kibertámadások ellen is védekezniük kell, a bírság legfeljebb tízmillió jüan, és a hatóság akár le is állíttathat egy rendszert. A külföldi szolgáltatókra is vonatkozna, ellenintézkedési záradékkal, véleményezni január huszonkilencedikéig lehet. Közben Amerikában hatályba lép a törvény, amely kizárja a legerősebb Nvidia-chipek kínai exportját, és a Képviselőház háromszázharmincegy nulla arányban szavazta meg. Három nagy szabálykönyv alakul, az Európai Unió pedig a saját magas kockázatú szabályait decemberre halasztotta."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Modellfronton mi újság?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Kijött a Grok ötös béta. A SiliconANGLE szerint egy független összehasonlító indexen hatvan pontot ért el, vagyis a Claude Opus, a Claude Fable és a GPT legújabb változatai mögött van, de olcsó: két dollár millió bemeneti és hat dollár millió kimeneti tokenenként, a béta alatt fél áron. Egy négyfős, volt xAI-kutatókból álló csapat, a River AI pedig kétezer-hatszázhatvan milliárd paraméteres nyílt modellt adott ki, amelyet saját állításuk szerint hatvan nap alatt, nagyjából hétmillió-ötszázezer dollárból tanítottak. A cég egy egész egy tized milliárd dollárt vont be. Az élmezőny szűkül, az ár esik. A tanulság egy vállalkozásnak: ha a modell cserélhető marad, az árversenyt a saját javára fordíthatja."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Volt árnyoldal is?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Adatvédelmi gondok. Az OpenAI Codex alkalmazása kikapcsolt analitika mellett is elküldte a még nem véglegesített kódot, a cég most törli az adatokat. A Tom's Hardware szerint a Claude Desktop csevegéscímeket küldött egy külső szolgáltatónak, ezt csak a cikk címe alapján ismerjük. A tanulság: a kikapcsolt adatgyűjtés sem garancia. Az Anthropic közben bejelentette, hogy kétezer-huszonhétben a kiberbiztonság lesz az első számú prioritása, és támogatja, hogy a tanításra alkalmas hardverhez csak biztonsági megfeleléssel lehessen hozzájutni."
+  },
+  {
+   "speaker": "noemi",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "És az áram, ami mostanában minden AI-történet hátterében ott van."
+  },
+  {
+   "speaker": "tamas",
+   "section": "tech",
+   "chapter": "Tech és AI",
+   "text": "Pontosan. Az Xcel Energy a Reuters szerint nagyjából nyolcmilliárd dolláros, húszéves szerződést kötött egy meg nem nevezett techóriással, négyezer-négyszáz megawatt új kapacitásra. Az NRG saját, egy egész két tized gigawattos gázerőművet épít egy texasi adatközpontnak. Az Nvidia támogatta Starcloud pedig engedélyt kapott akár nyolcvannyolcezer műholdra űrbeli adatközpontokhoz. A hálózat nem bírja a tempót."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Humanoid robotika. A Tesla végre mutatott valamit."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Igen, szilveszterkor megjelent az Optimus harmadik generációjának első hivatalos videója. A robotok fociznak, kanapét visznek, és egyikük a melléfogás után felveszi a leejtett almát. A Tesla szerint mindez autonóm, távirányítás nélkül, de a felvétel vágott, és független fél nem ellenőrizte. Nincs ár, nincs műszaki adat, nincs szállítási dátum. A bemutatót eredetileg kétezer-huszonhat első negyedévére ígérték, Musk pedig kétezer-huszonhét utolsó negyedéve körülre vár hasznos, nagy szériás robotot. A The Information szerint a most épülő példányok nem is pontosan az eladásra szánt változatok."
+  },
+  {
+   "speaker": "noemi",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "Kínában közben számolnak."
+  },
+  {
+   "speaker": "tamas",
+   "section": "humanoid",
+   "chapter": "Humanoid robotika",
+   "text": "És szerveznek. Sanghaj december huszonkilencedikei terve szerint kétezer-huszonnyolcra húszezer robotnak kell éles munkában lennie, városi alappal, kockázati tőkével és robotlízinggel. Vagyis Peking nemcsak a gyártást támogatja, hanem a keresletet is megszervezi. A kínai ipari minisztérium kutatóintézete szerint tavaly első félévben több mint negyvenezer humanoid készült Kínában, egész évre százezer fölöttit várnak. A Counterpoint elemzőcég viszont az első kilenc hónapra csak harmincnyolcezer darabos globális szállítást mért, a kerekes gépekkel együtt. Gyártás, szállítás és ténylegesen dolgozó robot: három különböző szám. Szucsouban a Lexiang közben ötezer fogyasztói humanoidot adott át óvodáknak, idősotthonoknak és háztartásoknak."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Startupok. Milyen évet zárt a kockázati tőke?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Rekordot, de nagyon koncentráltat. A TechCrunch listája szerint kétezer-huszonhatban száznyolcvanhárom új amerikai unikornis született, vagyis egymilliárd dollár fölötti értékelésű cég. A Jeff Bezos társalapította Prometheus már negyvenegy milliárdot ér, a Discovery Loop pedig egy egész két tized milliárd dolláros magvető kört zárt. Ugyanakkor a TechCrunch vezet egy AI-temetőt is: a Mem január tizenötödikén zár, a Character.ai októberben csődöt jelentett. A tanulság kezdő vállalkozónak: a bevont tőke nem garancia, és aki AI-eszközökre épít, tartson tartaléktervet."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Ázsiában pedig válogatnak a befektetők."
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "Igen. Hongkongban két kínai chiptervező a kibocsátási ár felett hatvan, illetve száznyolc százalékkal nyitott, közben két robotikai cég elhalasztotta a tőzsdei bevezetését. Amerikában az állam is beszáll: a légügyi hatóság ingyen kapott opciót legfeljebb tíz százalékra az Air Space Intelligence nevű cégben, amelytől egyben szolgáltatást is vásárol. Az OpenAI tőzsdei bevezetését az elemzők kétezer-huszonhét közepe előtt nem várják."
+  },
+  {
+   "speaker": "noemi",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "És itthon?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "startup",
+   "chapter": "Startup-ökoszisztéma",
+   "text": "A Magyar Fintech Szövetség elnöke, Ács Zoltán szerint a jogi környezettel lehetne leggyorsabban segíteni: angyalbefektetői adókedvezményt kérnek, és hogy külföldi befektetők is beszállhassanak az innovatív cégeket finanszírozó hazai alapokba. A kormány decemberben nagyjából kétszázötvenmilliárd forint pályázati forrást jelentett be másfél évre, a kérdés most a magántőke."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Kvantum. Tamás, ma élesedik egy fontos amerikai határidő."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Igen: mától az amerikai nemzetbiztonsági rendszerek új beszerzéseinek főszabály szerint kvantumbiztos titkosítást kell használniuk. Washington közben újabb közleményben sürgeti a régi algoritmusok gyors kivezetését. Aki amerikai védelmi láncba szállít, annak ez már szerződéses kérdés. Franciaország decemberben százhatvanhárommillió euró magántőkét és száznyolcmillió euró állami pénzt tett kvantumcégekbe, a Quandela egymaga százharmincmilliót vont be. Ez jó európai minta arra, hogy az állami megrendelés és a kockázati tőke együtt épít iparágat."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "És Ázsiában?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "kvantum",
+   "chapter": "Kvantum és deep tech",
+   "text": "Hongkongban százötven kilométernél hosszabb kvantumtitkosított hálózatot mutattak be meglévő üvegszálon, a bankszektornak szánva. A Fujitsu a Digitimes szerint állami segítséget kér a kvantumgépek iránti kereslet felépítéséhez, vagyis a megtérülés lassú. Az MIT-n pedig mesterséges intelligenciával terveztek erősebb szupravezetőket fúziós mágnesekhez, egyelőre csak szimulációban."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Itthon: mi változik ma?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "A legnagyobb ugrás a nyugdíjminimum: huszonnyolcezer-ötszázról százhúszezer forintra nő, a nyugdíjak három százalékkal emelkednek, és jön a nyugdíjas SZÉP-kártya, idén a teljes összeg negyedével. Az egészségügyben átlagosan tizenöt százalékos alapbéremelés indul, az első emelt bér februárban érkezik. Visszatér a ténylegesen fizetendő reklámadó: ötszázmillió forint reklámbevételig nulla, fölötte sávosan két és fél, négy és fél, illetve hét és fél százalék. Kisvállalkozás közvetlenül nem fizeti, de a nagy platformok átháríthatják a hirdetési árakban. Kezdő vállalkozóknak fontos: lejárt a nyugtaadat-szolgáltatás türelmi ideje, januártól bírság jöhet, az online pénztárgépeseknek viszont nincs teendőjük."
+  },
+  {
+   "speaker": "noemi",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "És a politikai üzenetek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "magyarorszag",
+   "chapter": "Magyarország",
+   "text": "Baka András köztársasági elnök újévi üzenetében arra kérte a kivételes felhatalmazással bíró kormányt, hogy tartsa tiszteletben a korlátait. A forintra az elemzők év végére háromszázötven és háromszáznyolcvan közötti euróárfolyamot várnak, az Economx szerint egy energiasokk vagy a hiány romlása négyszáz közelébe is visszavihetné."
+  },
+  {
+   "speaker": "noemi",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Európa. Az orosz gáz ügyében ma fordulópont van."
+  },
+  {
+   "speaker": "tamas",
+   "section": "eu",
+   "chapter": "Európai Unió",
+   "text": "Mától a hosszú távú szerződéses orosz cseppfolyósított gáz sem hozható be az unióba. Kétezer-huszonötben az uniós behozatal tizennégy százaléka volt orosz, ötvennyolc százaléka amerikai. A vezetékes gázra szeptember harmincadika a határidő, ez főleg Magyarországot és Szlovákiát érinti, a tárolók pedig rekordalacsonyak, az Euronews szerint olcsóbb számlára ne számítsunk. Litvánia átvette az unió soros elnökségét, fő feladata a következő hétéves költségvetés. Németországban tizennégy hatvanra nőtt az órás minimálbér, Merz kancellár pedig nyugdíj- és egészségügyi reformot ígért. Franciaország egy kisebb forrás szerint kétezer-huszonnégy óta először kezdi költségvetéssel az évet, öt százalékos hiánycéllal."
+  },
+  {
+   "speaker": "noemi",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Amerika."
+  },
+  {
+   "speaker": "tamas",
+   "section": "usa",
+   "chapter": "USA",
+   "text": "Ma életbe lépett a tizenöt százalékos vám a finomított rézre, kétezer-huszonnyolctól harminc százalék lesz. A réz ára tíz százalék fölött ugrott, a Freeport-McMoRan bányacég részvénye nagyjából tizenhárom százalékot. A réz a hálózatok, az adatközpontok és a villanyszerelés alapanyaga, és az amerikai felhalmozás Európában is szűkítheti a kínálatot. Ma lép életbe a Medicaid egészségbiztosítás munkavégzési feltétele is. A jövő héten demokrata többségű Kongresszus alakul, amely a vámok eltörlését és az iráni háború lezárását tűzte ki, de Trump várhatóan vétózna."
+  },
+  {
+   "speaker": "noemi",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Kína."
+  },
+  {
+   "speaker": "tamas",
+   "section": "kina",
+   "chapter": "Kína",
+   "text": "Hszi Csin-ping újévi beszédében száznegyvennyolc billió jüanos tavalyi gazdasági teljesítményt említett, és kiemelte az új hármast: mesterséges intelligencia, robotika, innovatív gyógyszerek. Idén tartják a huszonegyedik pártkongresszust, így Peking a stabilitást és a technológiai önállóságot teszi előre. A tajvaniakat az újraegyesítésre hívta, Laj Csing-tö tajvani elnök pedig békét sürgetett, és Trumpnak is odaszúrt: szerinte a Made in Taiwan nem ugyanaz, mint a Made in China. A hivatalos gyári index negyvenkilenc és fél, ez a harmadik zsugorodó hónap, az exportrendelések és a gyári árak is esnek, ami olcsóbb kínai exportot jelezhet Európában."
+  },
+  {
+   "speaker": "noemi",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Világpolitika."
+  },
+  {
+   "speaker": "tamas",
+   "section": "vilag",
+   "chapter": "Világpolitika",
+   "text": "Trump szerint az iráni csapás nem küszöbön álló, Teherán pedig vasárnap öt regionális külügyminiszterrel egyeztet, ez dönthet a hétfői olajárról. Irán szerint már kilenc tanker gyulladt ki aknák miatt a térségben, ezt a Reuters nem tudta megerősíteni, Szaúd-Arábia pedig egy Rijádra kilőtt húszi rakéta megsemmisítéséről számolt be. Ukrajnában a tűzszünet alatt a háború eddigi legnagyobb fogolycseréje zajlott, oldalanként háromszázötven katonával, január hatodika és nyolcadika között újabb tűzszünet jöhet. Putyin újévi beszédében győzelmet ígért, Zelenszkij kitartást kért. Gázában újév hajnalán legalább tizenkét ember halt meg izraeli csapásokban."
+  },
+  {
+   "speaker": "noemi",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Pályázatok és politikusi posztok."
+  },
+  {
+   "speaker": "tamas",
+   "section": "palyazatok",
+   "chapter": "Pályázatok",
+   "text": "Ma nincs új vagy sürgős pályázat kezdőknek, emlékeztetőül a START Program határideje január tizenhetedike. Magyar Péter megszakította szabadságát a zalaszentbalázsi gyilkosság miatt, ahol egy kilencéves roma kislányt öltek meg. Este rendkívüli beszédben elítélte a tettet, és teljes körű nyomozást rendelt el. Újévi beszédét délre ígérte. Kapitány István szerint az ipari energiatároló-kapacitás egy év alatt száznegyvenhat megawattról ezer fölé nőtt, amit eredetileg kétezer-harmincra terveztek. Tanács Zoltántól nem találtunk új posztot vagy róla szóló cikket."
+  },
+  {
+   "speaker": "noemi",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Tamás, hogyan áll össze a kép?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "osszefugges",
+   "chapter": "Összefüggések",
+   "text": "Az iráni kockázat drágítja az olajat, ez felviszi az amerikai hozamokat és a dollárt, így a dollárban árazott energia nálunk is drágább, hiába erős a forint az euróval szemben. Az orosz gáz kivezetése mellett ezért kap súlyt a hazai energiatárolás. A rézvám pedig épp azt drágítja, amire az AI-nak most a legnagyobb szüksége van: hálózatot és adatközpontot. Közben három szabálykönyv születik: az amerikai, a kínai és az uniós, Peking pedig a robotok iránti keresletet is megszervezi. A tőke bőséges, de válogatós: rekordszámú unikornis mellett nő az AI-temető, és itthon az állami pénz mellé magántőke kellene."
+  },
+  {
+   "speaker": "noemi",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "És a lehetőségek?"
+  },
+  {
+   "speaker": "tamas",
+   "section": "lehetoseg",
+   "chapter": "Lehetőségek",
+   "text": "Négy gyors ötlet. Könyvelőknek és informatikusoknak nyugtaadat-átállási szolgáltatás kisboltoknak, bár sok a kész szoftver. Az idősek új vásárlóereje a SZÉP-kártyával a helyi szolgáltatóknak. AI-megfelelési átvilágítás amerikai ügyfeleknek dolgozó szoftvercégeknek. És energiatároló-telepítés, ami viszont támogatásfüggő. Villanyszerelőknek pedig érdemes rézár-záradékot tenni az ajánlatokba."
+  },
+  {
+   "speaker": "noemi",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "Ennyi volt az év első adása. A pontos forráslinkeket minden hírhez megtaláljátok az alkalmazásban, a fizetős és csak címből ismert cikkeket ott jelöltük."
+  },
+  {
+   "speaker": "tamas",
+   "section": "zaras",
+   "chapter": "Zárás",
+   "text": "És a szokásos figyelmeztetés: ez nem befektetési tanácsadás. Boldog, sikeres új évet, hétfőn jövünk!"
+  }
+ ]
+}

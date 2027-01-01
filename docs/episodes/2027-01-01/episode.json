@@ -1,0 +1,974 @@
+{
+ "date": "2027-01-01",
+ "title": "90 dolláros olaj, rézvám és Optimus Gen 3 – így indul 2027",
+ "coverage": "Lefedett időszak: 2026. dec. 31. (csütörtök, szilveszter reggel) – 2027. jan. 1. (péntek, újév reggel); a humanoid, kvantum és startup rovatban az ünnepi hét miatt dec. 28–30-i tételek is (jelölve), a háttértételeknél régebbi dátum.",
+ "headline": "Az év utolsó kereskedési napján az iráni csapások lehetősége 7%-kal, 90 dollár fölé lökte a Brentet, az amerikai tízéves hozam 5,21%-ra ugrott, Wall Street pedig 2022 óta leggyengébb évét zárta. Ma életbe lép a 15%-os amerikai rézvám, a teljes uniós orosz LNG-tilalom és egy sor amerikai állami AI-törvény; a Tesla megmutatta az Optimus Gen 3-at, itthon pedig 120 ezer forint lett a nyugdíjminimum, és visszatér a reklámadó.",
+ "markets": [
+  {
+   "label": "S&P 500 (dec. 31. zárás)",
+   "value": "7265,61",
+   "change": "−0,9%; 2026: +6,1%"
+  },
+  {
+   "label": "Nasdaq Composite",
+   "value": "24 493,17",
+   "change": "−1,0%; 2026: +5,4%"
+  },
+  {
+   "label": "Dow Jones",
+   "value": "49 520,78",
+   "change": "−0,9%; 2026: +3%"
+  },
+  {
+   "label": "Stoxx 600 (évzárás)",
+   "value": "662,73",
+   "change": "−0,05%; 2026: +11,9%"
+  },
+  {
+   "label": "DAX (dec. 30., évzárás)",
+   "value": "26 585",
+   "change": "+0,4%; 2026: +8,55%"
+  },
+  {
+   "label": "BUX (dec. 30., évzárás)",
+   "value": "149 109",
+   "change": "+0,6%; 2026: +33,6%"
+  },
+  {
+   "label": "EUR/HUF (MNB, dec. 31.)",
+   "value": "363,54",
+   "change": "2026: forint ≈+5%"
+  },
+  {
+   "label": "USD/HUF (MNB, dec. 31.)",
+   "value": "342,83",
+   "change": "2026: forint ≈−5% a dollárral szemben"
+  },
+  {
+   "label": "EUR/USD",
+   "value": "≈1,055",
+   "change": "1,06 alatt, 2025 márciusa óta a legalacsonyabb"
+  },
+  {
+   "label": "Dollárindex",
+   "value": "107,49",
+   "change": "2026: +9%"
+  },
+  {
+   "label": "Brent",
+   "value": "90,33 $",
+   "change": "+7,1%; 2026: +48%"
+  },
+  {
+   "label": "WTI",
+   "value": "80,87 $",
+   "change": "≈+6%; 2026: +41%"
+  },
+  {
+   "label": "Arany (februári határidős)",
+   "value": "3596,70 $",
+   "change": "2026: −17%"
+  },
+  {
+   "label": "USA 10 éves hozam",
+   "value": "5,21%",
+   "change": "+15 bázispont"
+  },
+  {
+   "label": "Réz (USA)",
+   "value": "—",
+   "change": "≈+10–12% a vámbejelentésre"
+  },
+  {
+   "label": "Bitcoin (jan. 1. reggel)",
+   "value": "≈49 300 $",
+   "change": "2026: ≈−43–45%"
+  }
+ ],
+ "sections": [
+  {
+   "id": "piacok",
+   "title": "Piacok",
+   "items": [
+    {
+     "title": "Wall Street: negyedik esés zsinórban, 2022 óta leggyengébb év",
+     "body": "Szilveszterkor az S&P 500 0,9%-ot esett 7265,61 pontra, a Dow 441,73 pontot 49 520,78-ra, a Nasdaq kb. 1%-ot 24 493,17-re. Éves szinten az S&P 6,1%-kal, a Dow 3%-kal, a Nasdaq 5,4%-kal zárt pluszban. Az AP szerint ez az S&P leggyengébb éve 2022 óta, és négy egymást követő hónapban esett, ilyenre 2011 óta nem volt példa. Az Nvidia az októberi csúcsánál 27,7%-kal lejjebb zárta az évet.",
+     "why": "A magas kamat, a drága olaj és az AI-beruházások megtérülése körüli kétely együtt fogta vissza a piacot; ez a kockázatvállalási kedv hangulata 2027 elején.",
+     "sources": [
+      {
+       "name": "AP (Springfield News-Sun)",
+       "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Iráni csapás lehetősége: 7%-kal 90 dollár fölé ugrott a Brent",
+     "body": "Sajtóhírek szerint a Fehér Házban újabb Irán elleni csapásokat mérlegelnek; a Brent 7,1%-kal 90,33 dollárra, a WTI közel 6%-kal 80,87 dollárra drágult. 2026-ban a Brent 48%-ot, a WTI kb. 41%-ot emelkedett. Trump később azt mondta, még nem döntött, és csapás nem küszöbön álló; az iráni külügyminiszter szerint hadseregük kész a válaszra.",
+     "why": "Az előző napi 3%-os olajesés egy nap alatt bőven megfordult: a drága olaj inflációt, kamatemelési várakozást és magasabb magyar importköltséget jelent.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Forbes (cím/lead alapján)",
+       "url": "https://forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "5,21% az amerikai tízéves hozam, 2015 óta nem volt ilyen éve a dollárnak",
+     "body": "A tízéves hozam egy nap alatt 5,06%-ról 5,21%-ra, a kétéves 4,99%-ra emelkedett (az év elején 3,50% volt). A dollárindex 107,49-en, 9%-os éves pluszban zárt, az EUR/USD 1,06 alá esett, 2025 márciusa óta nem látott szintre. A VG szerint a piac 85% esélyt ad egy januári Fed-emelésre (jan. 26–27.).",
+     "why": "Drágul a dolláros hitel és a dollárban vásárolt energia, alapanyag; a feltörekvő piacok, köztük a forint finanszírozási környezete is szigorodik.",
+     "sources": [
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "FX Leaders",
+       "url": "https://www.fxleaders.com/news/2026/12/31/eur-usd-price-forecast-euro-breaks-1-0600/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Európa megint megverte Amerikát: 11,9%-os Stoxx-év",
+     "body": "A Stoxx 600 szilveszterkor 662,73 ponton, 0,05%-os mínuszban zárt, de éves plusza 11,9%, az energiaszektoré 40,8%. A német, olasz, svájci és skandináv tőzsde dec. 31-én zárva volt; a DAX dec. 30-án 26 585 ponton, 8,55%-os éves emelkedéssel zárt. Ez a második egymást követő év, hogy az európai index jobban teljesített az S&P 500-nál.",
+     "why": "A tőke egy része az amerikai tech helyett részben az európai energiacégek felé fordult – ez a régiós, így a magyar piacnak is kedvezett.",
+     "sources": [
+      {
+       "name": "Devdiscourse (Reuters alapján)",
+       "url": "https://www.devdiscourse.com/article/international/4027592-european-shares-end-2026-with-fourth-straight-annual-gain",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Investing.com",
+       "url": "https://za.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-4647514",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Forint: 363,54 a hivatalos év végi euróárfolyam",
+     "body": "Az MNB dec. 31-i hivatalos árfolyama 363,54 forint/euró, 342,83 forint/dollár és 393,24 forint/svájci frank. A forint november eleje óta nem volt ilyen erős az euróval szemben, a zlotyval szemben három és fél éves csúcson áll. A Portfolio az erősödést a jegybank óvatosságának és Kármán András pénzügyminiszter euró melletti elköteleződésének tulajdonítja. A BUX dec. 30-án 149 109 ponton, 33,6%-os éves pluszban zárta az évet.",
+     "why": "Ezen az árfolyamon kell értékelni a devizás eszközöket és tartozásokat az éves beszámolóban; az euróban exportálónak szűkül a forintbevétel.",
+     "sources": [
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/gazdasag/20261231/ev-vegi-menetelesben-a-forint-megvan-a-hivatalos-ev-vegi-arfolyam-886391",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "VG",
+       "url": "https://www.vg.hu/penz-es-tokepiac/2026/12/otp-beadta-a-kulcsot-az-utolso-pillanatban-a-bux-nott",
+       "date": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech és AI",
+   "items": [
+    {
+     "title": "Ma életbe lépnek az első amerikai állami AI-törvények",
+     "body": "New York RAISE törvénye a csúcsmodellek fejlesztőitől 72 órán belüli incidensbejelentést vár, a bírság először legfeljebb 1, később 3 millió dollár. Kaliforniában az 500 millió dollár feletti árbevételű cégek chatbotjai mellett elérhető embert kell biztosítani, és az AI miatti elbocsátást jelezni kell. Coloradóban a felvételi, hitel- és lakhatási döntéseket segítő AI-ra lépnek be értesítési és magyarázati kötelezettségek. Az EU-ban a magas kockázatú AI-szabályok 2027. dec. 2-ig halasztva vannak.",
+     "why": "Szövetségi törvény helyett államonként eltérő szabályok jönnek: az amerikai ügyfeleknek szoftvert adó európai, magyar cégeknek is megfelelési feladat.",
+     "sources": [
+      {
+       "name": "Moring (másodlagos összefoglaló, dátum nélkül)",
+       "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
+       "date": "2027-01"
+      }
+     ]
+    },
+    {
+     "title": "Kína nyilvánosságra hozta AI-törvénye teljes tervezetét",
+     "body": "A tervezet szerint a cégeknek a „kontrollvesztés” és az autonóm AI-kibertámadások ellen is védekezniük kell; a bírság legfeljebb 10 millió jüan (kb. 1,5 millió dollár), és a hatóság akár egy AI-rendszer leállítását is elrendelheti. A külföldi szolgáltatókra is vonatkozna, ellenintézkedési záradékkal; véleményezni jan. 29-ig lehet. Hatálybalépési dátum még nincs.",
+     "why": "Az EU AI Act és az amerikai állami szabályok mellett kirajzolódik a harmadik nagy szabályozási modell – a globális AI-cégeknek három szabálykönyvhöz kell igazodniuk.",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/china-ai-law-draft-full-text-fines-countermeasures",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "AP / ABC News",
+       "url": "https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Hatályba lép az amerikai AI-chipexport-törvény",
+     "body": "Az Export Controls Modernization Act Trump aláírása nélkül vált törvénnyé: kizárja a legerősebb chipek, például az Nvidia Blackwell kínai exportengedélyét, korlátozza a chipgyártó gépek exportját, és eltérítés-érzékelő védelmet ír elő a külföldre eladott chipekre. A Ház 331:0 arányban szavazta meg. Egyes források jan. 1-jei, mások jan. 2-i hatálybalépést írnak.",
+     "why": "Ami eddig kormányzati döntés volt, most törvény, így nehezebb alkualappá tenni; Peking korábban ellenlépéseket helyezett kilátásba.",
+     "sources": [
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+       "date": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "title": "Grok 5 béta: erős, de nem az élen – és olcsó",
+     "body": "A SpaceXSI 1,8 billió paraméteres modelljét a cég szerint 220 ezer Nvidia GPU-n 11 nap alatt tanították. Az Artificial Analysis indexén 60 pontos, a Claude Opus 5.6 (65), a Claude Fable 5.2 (62) és a GPT-6.3 Astra (61) mögött. Ára 2 dollár millió bemeneti és 6 dollár millió kimeneti tokenenként, a béta alatt fél áron. A SpaceX- és Tesla-mérnöki teszteken elért elsőség a cég saját mérése.",
+     "why": "Szűk az élmezőny, és erősödik az árverseny – a vállalkozásoknak olcsóbb lesz az AI, ha nem kötik magukat egyetlen szolgáltatóhoz.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Négyfős csapat 2,66 billió paraméteres nyílt modellt adott ki",
+     "body": "A volt xAI-kutatók alapította River AI River-1-Base modelljét a cég szerint 60 nap alatt, kb. 7,5 millió dollárból tanították, és 18 teszten megverte a DeepSeek-V4-Pro-Base-t (saját mérés). A cég 1,1 milliárd dollárt vont be, a befektetők között Nvidia- és AMD-érdekeltség is van.",
+     "why": "Amerikai válasz lehet a kínai nyílt modellekre; ha egyre olcsóbb erős modellt építeni, a nagy laborok árazási ereje csökkenhet.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Adatvédelmi gondok két AI-asszisztensnél",
+     "body": "Az OpenAI Codex alkalmazása kikapcsolt analitika mellett is elküldte a még nem commitolt kódot; a cég letiltotta a funkciót és törli az adatokat. A Tom's Hardware szerint a Claude Desktop titkosítatlan csevegéscímeket küldött a Sift nevű külső szolgáltatónak (cím alapján; Anthropic-reakciót nem láttunk).",
+     "why": "A kikapcsolt adatgyűjtés sem garancia: érzékeny kódnál és ügyféladatnál saját ellenőrzés kell.",
+     "sources": [
+      {
+       "name": "RuntimeWire",
+       "url": "https://runtimewire.com/article/openai-says-it-is-deleting-codex-code-collected-while-analytics-was-off",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Tom's Hardware (cím alapján)",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Az Anthropic 2027 első számú prioritásává teszi a kiberbiztonságot",
+     "body": "Dario Amodei szerint a külső szoftverkomponenseket saját fejlesztésűekre cserélik, a kutatási környezeteket szigorúan korlátozott klaszterekbe viszik, és embereket csoportosítanak át. Támogatja, hogy a tanításra alkalmas hardverhez való hozzáférést kiberbiztonsági megfeleléshez kössék.",
+     "why": "A Google- és Mistral-betörések után a biztonság a hardverhez jutás feltételévé válhat – ez belépési korlát az új szereplőknek.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Az AI szűk keresztmetszete az áram: 8 milliárdos Xcel-szerződés, saját gázerőmű és űrbeli adatközpont",
+     "body": "Az Xcel Energy 20 éves szerződést kötött egy meg nem nevezett techóriással: kb. 8 milliárd dolláros beruházás és 4400 megawatt új kapacitás, a többletköltséget az ügyfél fizeti (Reuters, számok keresési kivonatból). Az NRG kb. 3,2 milliárd dollárból 1,2 gigawattos gázerőművet épít egy texasi adatközpontnak, az első blokk 2029 végén indulhat. Az FCC legfeljebb 88 ezer műholdat engedélyezett az Nvidia támogatta Starcloudnak űrbeli adatközpontokhoz (Bloomberg, cím/lead alapján).",
+     "why": "A hálózat nem bírja a tempót: hosszú szerződések, saját erőművek, sőt űrbeli tervek – és a földgáz iránti kereslet is nő.",
+     "sources": [
+      {
+       "name": "Reuters (cím/kivonat alapján)",
+       "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://unite.ai/nrg-energy-signs-deal-to-serve-about-1-gw-of-texas-ai-data-center-load",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "Bloomberg (fizetős, cím/lead alapján)",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+       "date": "2026-12-31"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "humanoid",
+   "title": "Humanoid robotika",
+   "items": [
+    {
+     "title": "Megjött a Tesla Optimus Gen 3 első hivatalos videója",
+     "body": "A Tesla dec. 31-én videót tett közzé, amelyen két robot focizik, kettő kanapét visz, egy pedig melléfogás után felveszi a leejtett almát. A cég szerint minden autonóm, távirányítás nélkül – ezt független fél nem ellenőrizte, és a felvétel vágott. Nincs ár, műszaki adat, szállítási dátum; a bemutatót eredetileg 2026 első negyedévére ígérték, Musk 2027 negyedik negyedéve körülre vár hasznos, nagy szériás robotot. A The Information szerint a most épülő példányok nem pontosan az eladásra szánt változatok.",
+     "why": "A videó képességről szól, nem üzletről: a fremonti évi 1 millió darabos célkapacitás még nem tényleges gyártás.",
+     "sources": [
+      {
+       "name": "Humanoids Daily",
+       "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Drive Tesla Canada",
+       "url": "https://driveteslacanada.ca/news/tesla-optimus-gen-3",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Sanghaj 20 ezer robotot akar éles munkában látni 2028-ra",
+     "body": "A városvezetés dec. 29-én közzétett terve 2028-ra 20 ezer „megtestesült AI” robot valós alkalmazását célozza. Eszközként városi AI-alapot, vállalati kockázati tőkét és robotlízinget említ, a számítási kapacitás és az adat tőkeként is bevihető. Teljes költségvetést nem közöl.",
+     "why": "Kína nemcsak a gyártást támogatja, hanem a keresletet is megszervezi – ez politikai cél, nem meglévő állomány.",
+     "sources": [
+      {
+       "name": "Sanghaj önkormányzata",
+       "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+       "date": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "title": "Évzáró számok: Kína viszi a piacot, de nem mindegy, mit számolunk",
+     "body": "A kínai ipari minisztériumhoz tartozó CCID szerint 2026 első felében több mint 40 ezer humanoid készült Kínában, egész évre 100 ezer fölöttit várnak, és a világ szállításainak több mint 90%-át Kínának tulajdonítják. A Counterpoint az első kilenc hónapra több mint 38 ezer darabos globális szállítást mért; a harmadik negyedévben az AgiBot 28,8%-kal, a Unitree 26,1%-kal, a UBTech 19,8%-kal részesedett.",
+     "why": "Gyártás, szállítás és ténylegesen dolgozó robot három külön szám – a Counterpoint a kerekes gépeket is beleszámolja.",
+     "sources": [
+      {
+       "name": "Tencent News",
+       "url": "https://news.qq.com/rain/a/20261228A0CAQ100",
+       "date": "2026-12-28"
+      },
+      {
+       "name": "Humanoids Daily (háttér)",
+       "url": "https://www.humanoidsdaily.com/news/counterpoint-q3-2026-humanoid-shipments-agibot-ubtech",
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "title": "5000 fogyasztói humanoid Szucsouból",
+     "body": "A Lexiang (Yuandian Robotics) dec. 29-én ünnepelte 5000 darab M1 fogyasztói humanoid legyártását és átadását Szucsouban. A beszámoló szerint óvodákban, idősgondozásban és otthonokban használják őket. Kihasználtsági és bevételi adatot a cég nem közölt.",
+     "why": "A fogyasztói humanoid Kínában már sorozattermék – az olcsó, egyszerű gépek a háztartási piacon is megjelennek.",
+     "sources": [
+      {
+       "name": "Eastmoney",
+       "url": "https://finance.eastmoney.com/a/202612313969033674.html",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Humanoids Daily",
+       "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-agibot-nora-ubtech-5000-december-29",
+       "date": "2026-12-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "startup",
+   "title": "Startup-ökoszisztéma",
+   "items": [
+    {
+     "title": "183 új amerikai unikornis 2026-ban",
+     "body": "A TechCrunch listáján 183 olyan amerikai, kockázati tőkével finanszírozott cég szerepel, amely 2026-ban lépte át az 1 milliárd dolláros értékelést. A Jeff Bezos társalapította Prometheus kb. 41 milliárd dollárt ér, a Discovery Loop pedig 1,2 milliárd dolláros magvető kört zárt kb. 10 milliárdos értékelésen.",
+     "why": "Egy milliárdos magvető kör mutatja, mennyire átalakultak az AI-ban a „korai fázis” méretei – és mennyire koncentrált a pénz.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "„AI-temető”: a boom vesztesei",
+     "body": "A TechCrunch listát vezet a megszűnt AI-cégekről és termékekről. Az indiai Rocket december végén zárt be, miután a befektetők kihátráltak egy körből; a 2022-ben 110 millió dolláros értékelést kapott Mem jan. 15-én zár; a 2023-ban 1 milliárd dolláros értéken tőkét bevont Character.ai októberben csődöt jelentett.",
+     "why": "A bevont tőke nem garancia – aki AI-eszközökre épít folyamatot, tartson tartaléktervet.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Az amerikai állam még egy AI-startupban szerez opciót",
+     "body": "Az amerikai légügyi hatóság (FAA) előzetes költség nélkül legfeljebb 10%-os részesedésre szóló opciót kapott az Air Space Intelligence légiforgalmi AI-cégben. A cég októberben 325 millió dollárt vont be 3 milliárdos értékelésen, júniusban pedig kb. 875 millió dolláros, 12 éves FAA-szerződést nyert.",
+     "why": "Az állam egyszerre vevő, szabályozó és leendő tulajdonos – ez érdekütközési kérdéseket vet fel.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Reuters (WSJ alapján, cím/lead)",
+       "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Hongkong: szárnyaló kínai chiptervezők, halasztó robotcégek",
+     "body": "A CVA Innovation 107,8%-kal, az XTX Technology 60,4%-kal a kibocsátási ár felett nyitott, együtt 973,1 millió hongkongi dollárt (kb. 124 millió USD) vontak be (nyitóárak, kisebb forrás). Közben két robotikai cég, a PRM Technology és a Youibot a piaci körülményekre hivatkozva elhalasztotta a tőzsdei bevezetését.",
+     "why": "A pénz bőséges, de válogatós: a chipre nagy a kereslet, a robotikára már óvatosabb a befektető.",
+     "sources": [
+      {
+       "name": "Atin Ito News",
+       "url": "https://atinitonews.com/2026/12/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts",
+       "date": "2026-12-30"
+      },
+      {
+       "name": "Gasgoo (Youibot, kivonat)",
+       "url": "https://autonews.gasgoo.com/articles/icv/youibot-announces-postponement-of-hong-kong-ipo-2138156514741170176",
+       "date": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "title": "Magyar fintech szövetség: angyalbefektetői adókedvezményt kérnek",
+     "body": "Ács Zoltán, a MAFISZ elnöke szerint a jogi környezet javításával lehetne a leggyorsabban fellendíteni a fintech- és startupszektort. Javasolják az angyalbefektetések adókedvezményét, és hogy külföldi befektetők is beszállhassanak az innovatív cégeket finanszírozó alapokba. A kormány december elején kb. 250 milliárd forint pályázati forrást jelentett be a következő 18 hónapra.",
+     "why": "Az állami pénz adott, a nyitott kérdés 2027-ben a magántőke bevonása – egy angyaladó-kedvezmény közvetlenül segítené a pre-seed cégeket.",
+     "sources": [
+      {
+       "name": "Portfolio (MTI)",
+       "url": "https://www.portfolio.hu/bank/20261231/magyar-fintech-szovetseg-oriasi-lehetoseget-nyithat-meg-magyarorszagnak-a-jogszabalyi-kornyezet-javitasa-886433",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "2027-es tőzsdei várólista: az OpenAI a főpróba (háttér)",
+     "body": "A Crunchbase 15 IPO-jelöltet nevez meg, köztük az OpenAI-t, a Canvát, az Ourát és az Andurilt. Az OpenAI bizalmasan már beadta a tervezetet, dátum nincs; a Morningstar által idézett PitchBook-elemzők 2027 közepe–vége előtt nem várják. A Renaissance Capital szerint 2026-ban a bevont IPO-tőke rekord volt, de a bevezetések száma 36%-kal csökkent.",
+     "why": "Ha az OpenAI bevezetése csúszik vagy gyengén sikerül, az a késői fázisú értékeléseket és a korai befektetők kedvét is érintheti.",
+     "sources": [
+      {
+       "name": "Crunchbase News (háttér)",
+       "url": "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord/",
+       "date": "2026-12"
+      },
+      {
+       "name": "Morningstar (kivonat)",
+       "url": "https://www.morningstar.com/markets/after-record-breaking-year-can-ipo-market-continue-boom-2027",
+       "date": "2026-12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kvantum",
+   "title": "Kvantum és deep tech",
+   "items": [
+    {
+     "title": "Ma élesedik az NSA kvantumbiztos beszerzési szabálya",
+     "body": "2027. jan. 1-jétől az amerikai nemzetbiztonsági rendszerek új beszerzéseinek főszabály szerint meg kell felelniük a CNSA 2.0 kvantumbiztos előírásnak (kivételekkel). Az amerikai kormány dec. 30–31-i újabb közleménye azonnali lépést kér a DSA, az elavult Diffie–Hellman-csoportok és a párosításalapú elliptikus kriptográfia ügyében, gyors átállást pedig a P-256 és az Ed25519 esetében.",
+     "why": "Aki amerikai védelmi vagy kormányzati láncba szállít, annak most már szerződéses kérdés a kvantumbiztos titkosítás.",
+     "sources": [
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "NSA CNSA 2.0 GYIK (kivonat)",
+       "url": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf",
+       "date": "2026-09"
+      }
+     ]
+    },
+    {
+     "title": "Franciaország: decemberben 163 millió euró magán- és 108 millió állami kvantumpénz",
+     "body": "A Quandela 130 millió eurót vont be, a Quobly további 25 milliót (A-köre így 140 millió), a Silent Waves 8 milliót. A PROQCIMA védelmi program második szakaszában az Alice & Bob, a Quandela és a Quobly egyenként 36 millió eurót kap. Havi összesítő, a tételek nem mind az ünnepi napokból.",
+     "why": "Európai minta: az állami megrendelés és a kockázati tőke együtt épít iparágat.",
+     "sources": [
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Fujitsu: ötéves kvantumprogram, állami keresletösztönzést kér",
+     "body": "A Digitimes szerint a Fujitsu a kormánytól a kvantumszámítás iránti kereslet felépítéséhez is segítséget kér (fizetős, lead alapján). Egy Nikkei-interjúra hivatkozó, ellenőrizetlen másodlagos beszámoló szerint a cég öt év alatt 300 milliárd jent (kb. 1,85 milliárd dollárt) fordít kvantumra, 2030-ra több mint 10 ezer fizikai qubitet céloz, nyereséget csak 2030 után vár.",
+     "why": "Japán saját ellátási láncot épít – és a lassú megtérülés miatt a kereslet is állami segítségre szorul.",
+     "sources": [
+      {
+       "name": "Digitimes (fizetős, lead alapján)",
+       "url": "https://www.digitimes.com/news/a20261231VL206/fujitsu-government-quantum-computing-investment-demand.html",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "SocialNews.XYZ (másodlagos, ellenőrizetlen)",
+       "url": "https://www.socialnews.xyz/2026/12/31/fujitsu-to-invest-1-85-billion-in-quantum-computing-over-five-years-to-build-japans-own-supply-chain/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Hongkong: 150 km-nél hosszabb kvantumtitkosított hálózat meglévő üvegszálon",
+     "body": "A hongkongi PolyU a China Mobile Hong Konggal és a Hong Kong Broadband Networkkel chipalapú kvantumkulcs-elosztó hálózatot mutatott be, amely a kulcselosztást post-kvantum kriptográfiával és AES-sel kombinálja. A hálózat még telepítés és tesztelés alatt áll; a „világelső” jelző az egyetem saját állítása.",
+     "why": "A pénzügyi szektor valós alkalmazási terep: a hongkongi jegybank 2030-ra célozza a bankszektor kvantumfelkészültségét.",
+     "sources": [
+      {
+       "name": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "MIT: AI-val tervezett szupravezetők erősebb fúziós mágnesekhez",
+     "body": "MIT-kutatók megerősítéses tanulással keresték a szupravezető anyagok kedvező hibamintázatait. Szimulációban a vékonyrétegek maximális áramsűrűsége kb. 15-szörösére nőtt a véletlenszerű hibaelrendezéshez, és közel 50%-kal a hibamentes anyaghoz képest. Szimulációs eredmény, nem megépített mágnes.",
+     "why": "Erősebb mágnesekkel kisebb, potenciálisan olcsóbb fúziós reaktor építhető – az AI a deep tech más területeit is gyorsítja.",
+     "sources": [
+      {
+       "name": "MIT News",
+       "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+       "date": "2026-12-31"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magyarorszag",
+   "title": "Magyarország",
+   "items": [
+    {
+     "title": "Nyugdíjminimum: 28 500-ról 120 ezer forintra, jön a nyugdíjas SZÉP-kártya",
+     "body": "Január 1-jétől az öregségi nyugdíjminimum 120 ezer forint, a Pénzcentrum szerint 123 milliárd forintos kerettel. A nyugdíjak 3%-kal nőnek. Bevezetik a nyugdíjas SZÉP-kártyát: 2027-ben a teljes összeg 25%-ával, amely 2030-ra éri el a 100%-ot. Az egészségügyben átlagosan 15%-os alapbéremelés jön, az első emelt bér februárban érkezik.",
+     "why": "A legszegényebb idősek jövedelme ugrásszerűen nő, ami főleg az alapfogyasztásban és a helyi szolgáltatásokban jelenhet meg – miközben a 7,5% körüli hiányt tartósan terheli.",
+     "sources": [
+      {
+       "name": "Pénzcentrum",
+       "url": "https://www.penzcentrum.hu/gazdasag/20270101/dontott-az-orszaggyules-ezeket-a-valtozasokat-hozta-el-januar-1-je-2027-ben-magyarorszagon-a-cirkuszi-allatoktol-a-zold-rendszamos-parkolason-at-a-nyugdijas-juttatasokig-1211613",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Visszatér a ténylegesen fizetendő reklámadó",
+     "body": "Hét és fél év 0% után sávos kulcsok élnek: 500 millió forint reklámbevételig 0%, 500 millió és 10 milliárd között 2,5%, 10 és 40 milliárd között 4,5%, 40 milliárd fölött 7,5%.",
+     "why": "A kisvállalkozás közvetlenül nem fizeti, de a nagy platformok és médiacégek átháríthatják a hirdetési árakban.",
+     "sources": [
+      {
+       "name": "Pénzcentrum",
+       "url": "https://www.penzcentrum.hu/gazdasag/20270101/dontott-az-orszaggyules-ezeket-a-valtozasokat-hozta-el-januar-1-je-2027-ben-magyarorszagon-a-cirkuszi-allatoktol-a-zold-rendszamos-parkolason-at-a-nyugdijas-juttatasokig-1211613",
+       "date": "2027-01-01"
+      },
+      {
+       "name": "444 (háttér)",
+       "url": "https://444.hu/2026/10/28/2027-januarjarol-ismet-bevezetik-a-reklamadot",
+       "date": "2026-10-28"
+      }
+     ]
+    },
+    {
+     "title": "Nyugtaadat: lejárt a türelmi idő, januártól bírság jöhet",
+     "body": "A szeptember 1-jén indult nyugtaadat-szolgáltatási kötelezettség négy hónapos szankciómentes időszaka dec. 31-én véget ért. A papír- és gépi nyugtát adóknak januártól szabályosan kell adatot szolgáltatniuk, az e-pénztárgépet használóknak nincs külön teendőjük. A bírság összegét a Telex cikke nem közli.",
+     "why": "Kezdő vállalkozónak azonnali, gyakorlati teendő: ellenőrizni, hogy a nyugtaadás módja megfelel-e.",
+     "sources": [
+      {
+       "name": "Telex",
+       "url": "https://telex.hu/belfold/2026/12/30/nav-nyugtaadat-szolgaltatas-januar-1-birsag",
+       "date": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "title": "Baka András újévi üzenete: a hatalom önkorlátozásáról",
+     "body": "A köztársasági elnök szerint „2027 az építkezés és az egymásra találás esztendeje legyen”, és a kivételes felhatalmazással bíró kormány is tartsa tiszteletben a korlátait. Magyar Péter miniszterelnök újévi beszédét jan. 1-jén délre ígérte; tartalmáról az adás készültekor még nem volt információ.",
+     "why": "A politikai kiszámíthatóság befektetői szempont is, különösen egy kivételes felhatalmazással bíró kormány idején.",
+     "sources": [
+      {
+       "name": "Portfolio",
+       "url": "https://www.portfolio.hu/gazdasag/20270101/tisza-kormany-fontos-uzenetet-kuldott-a-koztarsasagi-elnok-nagy-valtozasokkal-indul-2027-886537",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Forint 2027: az elemzők 350–380 közé várják az eurót",
+     "body": "A 2027 végére adott előrejelzések: ING 360, Erste 350–360, Bank of America 354, Akcenta 365–380 forint/euró. Az Economx szerint a hiány romlása vagy egy energiasokk visszavihetné a forintot a 400-as szint közelébe.",
+     "why": "Az exportőrnek és az importőrnek is ez a tervezési sáv – a fő kockázat az energia és a költségvetés.",
+     "sources": [
+      {
+       "name": "Economx",
+       "url": "https://www.economx.hu/gazdasag/2026/12/31/forint-euro-dollar-devizapiac-2026-arfolyam-elorejelzes-2027/",
+       "date": "2026-12-31"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "title": "Európai Unió",
+   "items": [
+    {
+     "title": "Ma életbe lépett a teljes uniós orosz LNG-tilalom",
+     "body": "Január 1-jétől a hosszú távú szerződéses orosz LNG sem hozható be. 2025-ben az uniós LNG-import kb. 14%-a volt orosz és 58%-a amerikai. A vezetékes gáz hosszú távú szerződéseire 2027. szept. 30. a határidő, egyes esetekben novemberig halasztható. Az Euronews szerint az elemzők nem várnak olcsóbb számlákat, a tárolók rekordalacsony szinten vannak.",
+     "why": "Az őszi vezetékes határidő főleg Magyarországot és Szlovákiát érinti; nő az amerikai LNG-től való függés.",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Litvánia vette át az EU Tanácsának elnökségét",
+     "body": "Június 30-ig Litvánia elnököl, júliustól Görögország. Fő feladata a 2028–2034-es uniós költségvetés tárgyalása, emellett a védelem, a bővítés és Ukrajna támogatása. A 45 milliárd eurós 2027-es ukrán hitelről szóló döntés is januárra csúszott.",
+     "why": "A következő hétéves uniós pénzosztás a magyar forrásokat közvetlenül érinti.",
+     "sources": [
+      {
+       "name": "Ukrajinszka Pravda (háttér)",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067156/",
+       "date": "2026-12-10"
+      },
+      {
+       "name": "Euromaidan Press (háttér)",
+       "url": "https://euromaidanpress.com/2026/12/11/ukraine-passes-2027-budget-putting-108-billion-into-defense-though-a-new-eu-loan-behind-it-stalls-until-january/",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "title": "Német minimálbér: 14,60 euró óránként",
+     "body": "Január 1-jétől a német minimálbér 13,90-ről 14,60 euróra nő (kb. +5%). A minijob havi határa 603-ról 633 euróra, az első éves tanoncok minimuma 724-ről 764 euróra emelkedik. Friedrich Merz kancellár újévi beszédében azt mondta, a német gazdaság ismét nő, és vállalati könnyítéseket, valamint egészségügyi, ápolási és nyugdíjreformot ígért.",
+     "why": "Drágul a munkaerő a magyar beszállítói lánc fő piacán – ez a bérarbitrázs miatt a magyar gyáraknak előny is lehet.",
+     "sources": [
+      {
+       "name": "IHK Hannover (kivonat alapján)",
+       "url": "https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/mindestlohn-steigt-zum-1-januar-2027-auf-14-60-euro-7253232",
+       "date": "2026-12"
+      },
+      {
+       "name": "Euronews DE",
+       "url": "https://de.euronews.com/2026/12/31/neujahrsansprache-das-wunscht-sich-friedrich-merz-fur-2027",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Franciaországnak 2024 óta először van költségvetése január 1-jén",
+     "body": "A 2027-es költségvetési törvényeket dec. 31-én hirdették ki, miután a kormány hétszer élt a szavazás nélküli elfogadást lehetővé tevő 49.3-as cikkel. A hiánycél a GDP 5%-a a 2026-ra várt 5,4% után. Egyetlen, kisebb forrás alapján.",
+     "why": "Az eurózóna második gazdaságában az elnökválasztás évében csökken a bizonytalanság – a magyar 7,5% körüli hiánnyal is összevethető.",
+     "sources": [
+      {
+       "name": "Entrevue",
+       "url": "https://entrevue.fr/en/politique-economique/budget-2027-la-france-retrouve-un-budget-au-1er-janvier-pour-la-premiere/",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "A karbonvám Norvégiára és Izlandra is kiterjed",
+     "body": "Január 1-jétől a két országban is az uniós CBAM-szabályok érvényesek; az évi 50 tonnás mentességi küszöb összevontan számít. Az első éves CBAM-bevallás a 2026-os importról 2027. szept. 30-ig esedékes.",
+     "why": "Az acélt, alumíniumot, cementet vagy műtrágyát importáló kisvállalkozónak most kell rendbe tennie a 2026-os adatait.",
+     "sources": [
+      {
+       "name": "Eunews (háttér)",
+       "url": "https://www.eunews.it/en/2026/11/18/the-cbam-is-being-extended-to-norway-and-iceland-new-import-rules-from-2027/",
+       "date": "2026-11-18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "title": "USA",
+   "items": [
+    {
+     "title": "Ma életbe lépett a 15%-os amerikai rézvám",
+     "body": "A dec. 30-án aláírt, nemzetbiztonsági alapú (Section 232) proklamáció jan. 1-jétől 15%, 2028-tól 30% vámot vet ki a finomított rézre. Az amerikai rézár az AP szerint 10,1%-ot ugrott (más források 11–18%-ot írnak), a Freeport-McMoRan részvénye kb. 12,5–13%-ot. Ugyanez az AP-összefoglaló szerint Trump legalább 15 évre kitiltotta a kínai járműveket.",
+     "why": "A réz a hálózatok, adatközpontok, autók és a villanyszerelés alapanyaga; a 2028-as emelés előtti amerikai felhalmozás máshol, Európában is szűkítheti a kínálatot.",
+     "sources": [
+      {
+       "name": "Proactive (Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rally-trump-tariff-152900544.html",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "AP (Springfield News-Sun)",
+       "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Jövő héten demokrata többségű Kongresszus alakul",
+     "body": "A demokraták mindkét házat átveszik; bejelentett első céljaik a Medicaid-vágások visszafordítása, Trump vámjainak eltörlése és az iráni háború lezárása. Trump várhatóan vétózna, így gyors fordulat nem valószínű. Gyengébb, az időablaknál régebbi forrás alapján; a Reuters is említi a jövő heti hatalomátvételt.",
+     "why": "Vámokban és háborúban intézményi ütközés jön – ez a kereskedelempolitikai bizonytalanságot 2027-ben is fenntartja.",
+     "sources": [
+      {
+       "name": "eAwaz (háttér, gyengébb forrás)",
+       "url": "https://eawaz.com/usa-news/democrats-2027-agenda-iran-war-tariffs/",
+       "date": "2026-12-19"
+      },
+      {
+       "name": "Reuters (Arab News)",
+       "url": "https://arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Életbe lép a Medicaid munkavégzési feltétele",
+     "body": "A 2025-ös költségvetési törvény szerint az érintett államoknak legkésőbb 2027. jan. 1-jétől alkalmazniuk kell a munkavégzési követelményt a 19–64 éves, a bővítés révén jogosult felnőttekre, mentességekkel. Az érintett államok számáról a források eltérnek.",
+     "why": "Sokan elveszíthetik a biztosításukat, a téma azonnal az új Kongresszus elé kerül.",
+     "sources": [
+      {
+       "name": "CMS (háttér, kivonat alapján)",
+       "url": "https://cms.gov/newsroom/press-releases/cms-launches-nationwide-framework-implement-medicaid-work-requirements",
+       "date": "2026-06-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kina",
+   "title": "Kína",
+   "items": [
+    {
+     "title": "Hszi újévi beszéde: 148 billió jüanos GDP, AI, robotika, Tajvan",
+     "body": "Hszi Csin-ping szerint a 2026-os GDP várhatóan mintegy 148 billió jüan lesz. Kiemelte az „új hármast” – mesterséges intelligencia, robotika, innovatív gyógyszerek –, a Kína kezdeményezte AI-együttműködési világszervezetet, méltatta a kínai–orosz–amerikai csúcsot, és a tajvaniakat az „újraegyesítésben” való részvételre hívta. 2027-ben tartják a 21. pártkongresszust.",
+     "why": "A kongresszus évében Peking a stabilitást és a technológiai önállóságot teszi előre – a robotika és az AI állami prioritás marad.",
+     "sources": [
+      {
+       "name": "Kínai kormányportál",
+       "url": "https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Tajvan elnöke válaszolt – és Trumpnak is odaszúrt",
+     "body": "Laj Csing-tö békét és a status quo fenntartását sürgette, de a védelem erősítését is. Név nélkül bírálta Trump megfogalmazását, amely összemosta Tajvant Kínával: szerinte a „Made in Taiwan” alapvetően más, mint a „Made in China”.",
+     "why": "A chipellátás kulcsszereplője nyíltan jelzi, hogy az amerikai retorika is aggasztja.",
+     "sources": [
+      {
+       "name": "AP (WTOP)",
+       "url": "https://wtop.com/world/2027/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Kínai ipar: harmadik zsugorodó hónap, eső gyári árak",
+     "body": "A hivatalos feldolgozóipari beszerzésimenedzser-index decemberben 49,5 lett (előtte 49,4), a várakozásnak megfelelően, de 50 alatt. Az új exportrendelések 48,5-re, a kisvállalati index 47,0-ra, a gyári átadási árak indexe 45,2-re esett; a nagyvállalatoké 50,8. A nem feldolgozóipari index 50,0, az összetett 50,4.",
+     "why": "A gyenge kereslet és az eső árak olcsóbb kínai exportot jelezhetnek – ez Európában árnyomás, a német láncon át a magyar beszállítóknak kereslethiány.",
+     "sources": [
+      {
+       "name": "StockAnalysis (NBS-adatok)",
+       "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "FXStreet",
+       "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132",
+       "date": "2026-12-31"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vilag",
+   "title": "Világpolitika",
+   "items": [
+    {
+     "title": "Irán: Trump szerint nem küszöbön a csapás, Teherán regionális egyeztetést hív",
+     "body": "Trump szerint nincs azonnali akció, de Irán „rosszul viselkedik”; Aragcsi iráni külügyminiszter szerint „készen állnak a háborúra”. Az Axios szerint vasárnap Irán Katar, Törökország, Szaúd-Arábia, Egyiptom és Pakisztán külügyminisztereivel egyeztet. Irán szerint már kilenc tanker gyulladt ki aknáktól, ezt a Reuters nem tudta megerősíteni; Szaúd-Arábia egy Rijádra kilőtt húszi rakéta megsemmisítéséről számolt be.",
+     "why": "A hétvégi egyeztetés dönthet a hétfői olajárról.",
+     "sources": [
+      {
+       "name": "Reuters (Arab News)",
+       "url": "https://arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Ukrajna: a háború legnagyobb fogolycseréje a tűzszünet alatt",
+     "body": "Oldalanként 350 katonát cseréltek ki, az AP szerint ez az eddigi legnagyobb csere; a tűzszünet alatt kölcsönös vádak hangzottak el. Jan. 7. körül újabb 500–500 fős csere, jan. 6–8. között újabb tűzszünet, januárban tárgyalás jöhet Abu-Dzabiban. Újévi beszédében Putyin győzelmet ígért, Zelenszkij kitartást kért, és közölte: 2026-ban 3738 ember tért haza a fogságból.",
+     "why": "A humanitárius csatorna működik, de a fő kérdésekben nincs áttörés – a háborús kockázati felár marad.",
+     "sources": [
+      {
+       "name": "AP (PBS)",
+       "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
+       "date": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "title": "Gáza: halálos izraeli csapások újév hajnalán",
+     "body": "Helyi egészségügyi források szerint legalább 12–14 ember halt meg. A gázai egészségügyi minisztérium szerint a 2025. októberi tűzszünet óta legalább 1820 palesztint öltek meg; a számok függetlenül nem ellenőrzöttek. Izrael áprilisig adott határidőt a Hamász lefegyverzésére.",
+     "why": "A tűzszünet törékeny, a Közel-Kelet több frontja egyszerre feszült.",
+     "sources": [
+      {
+       "name": "AP (AccessNorthGA, kivonat alapján)",
+       "url": "https://accessnorthga.com/ap_article/israeli-strikes-kill-14-palestinians-and-other-mideast-news",
+       "date": "2027-01-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palyazatok",
+   "title": "Pályázatok",
+   "items": [
+    {
+     "title": "Ma nincs új vagy sürgős pályázat kezdőknek",
+     "body": "Az időablakban nem jelent meg új kiírás, és nem találtunk eddig el nem hangzott, közeli határidejű felhívást ötletfázisú vagy induló vállalkozásoknak. Emlékeztetőként: a már ismertetett START Program határideje jan. 17., a női vezetésű startupoknak szóló Rocket Up 2027 piaclépési programé jan. 22. (pénzdíj nélkül, piacra lépési terv és Slush-belépő).",
+     "why": "Ünnepi időszak: az új kiírások jellemzően január közepétől jönnek.",
+     "sources": [
+      {
+       "name": "Pafi (Rocket Up 2027)",
+       "url": "https://pafi.hu/p/rocket-up-2027-take-your-startup-to-a-new-european-market",
+       "date": "2026-11-19"
+      }
+     ]
+    },
+    {
+     "title": "Politikusi posztok – Magyar Péter",
+     "body": "Saját poszt (dec. 31. reggel, Facebook, cikkekből): megszakította ausztriai szabadságát a zalaszentbalázsi gyilkosság miatt, ahol egy 56 éves férfi engedély nélküli fegyverrel megölt egy kilencéves roma kislányt; a belügyminiszterrel a helyszínre ment, és vizsgálatot kért az esetleges mulasztásokról. Róla szóló cikk (dec. 31., 20 óra): rendkívüli beszédében elítélte a gyilkosságot, azt mondta, a roma közösség és minden állampolgár védelmet érdemel, utasította a rendőrséget a teljes körű nyomozásra és saját fellépésének felülvizsgálatára. Saját poszt (jan. 1. reggel): újévi jókívánság; újévi beszédét délre ígérte. Gazdasági vonatkozás nincs; a közbiztonság került napirendre.",
+     "why": "A következő napokban ez az ügy uralhatja a belpolitikát, háttérbe szorítva a januári gazdasági intézkedéseket.",
+     "sources": [
+      {
+       "name": "MTI",
+       "url": "https://mti.hu/hirek/2026/12/31/gyermekgyilkossag-zalaban-magyar-peter-nem-tortenhet-meg-egy-ilyen-tragedia-0",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Index",
+       "url": "https://index.hu/belfold/2026/12/31/magyar-peter-miniszterelnok-zalaszentbalazs-tragedia/",
+       "date": "2026-12-31"
+      },
+      {
+       "name": "Reakció",
+       "url": "https://reakcio.hu/20270101-magyar-peter-bekes-boldog-uj-esztendot-kivanok-minden-magyarnak-itthon-es-szerte-a-nagyvilagban-isten-aldja-magyarorszagot",
+       "date": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "title": "Politikusi posztok – Kapitány István és Tanács Zoltán",
+     "body": "Kapitány István (saját Facebook-poszt, dec. 31., a VG beszámolója alapján): az ipari energiatároló-kapacitás a tavalyi kb. 146 megawattról november végére 1000 megawatt fölé nőtt, ezt eredetileg 2030-ra tervezték; a 2030-as évek elejére 3000–4000 megawattot vár. A 105 milliárd forintos lakossági tárolóprogramban legfeljebb 1,8 millió, új napelemmel 2,5 millió forint a támogatás. Tanács Zoltán: az időablakban sem saját posztot, sem róla szóló cikket nem találtunk.",
+     "why": "Gyorsan bővülő piac energetikai telepítőknek és szolgáltatóknak – a kereslet viszont nagyrészt támogatásfüggő.",
+     "sources": [
+      {
+       "name": "Világgazdaság",
+       "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/kapitany-istvan-energiatarolok-teljesitmeny-2026",
+       "date": "2026-12-31"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "title": "Irán – olaj – hozam – dollár – forint",
+   "body": "Az iráni csapás lehetősége egy nap alatt 7%-kal drágította a Brentet, az inflációs félelem 5,21%-ra emelte az amerikai tízéves hozamot, és a dollár 2015 óta legerősebb évét zárta. A forint ezért kettős: az euróval szemben november eleje óta nem látott erős szinten, a dollárral szemben gyengébb – a dollárban árazott energia és alapanyag drágább a magyar cégeknek."
+  },
+  {
+   "title": "Orosz LNG-tilalom – alacsony tárolók – magyar energiaátállás",
+   "body": "A teljes orosz LNG-tilalom rekordalacsony tárolói szint és hormuzi zavarok idején lép életbe, a vezetékes gáz őszi határideje pedig Magyarországot közvetlenül érinti. Ebben a fényben kap súlyt Kapitány István adata: az ipari energiatároló-kapacitás egy év alatt 146-ról 1000 megawatt fölé nőtt."
+  },
+  {
+   "title": "Réz – adatközpontok – áram",
+   "body": "A 15%-os amerikai rézvám épp akkor drágítja a hálózatok és adatközpontok alapanyagát, amikor az AI-beruházások szűk keresztmetszete az áram lett (Xcel 8 milliárdos szerződés, NRG saját gázerőmű, űrbeli adatközpont-engedély). Az AI-capex így egyszerre hajtja a réz-, a gáz- és az áramkeresletet."
+  },
+  {
+   "title": "Három AI-szabálykönyv, két ipari stratégia",
+   "body": "Ma élesednek az amerikai állami AI-törvények és a Kínába irányuló chipexport-törvény, Kína pedig közzétette saját AI-törvénytervezetét ellenintézkedési záradékkal, miközben az EU a magas kockázatú szabályokat decemberre halasztotta. Hszi „új hármasa” (AI, robotika, gyógyszer) és Sanghaj 20 ezer robotos terve mutatja: Peking a keresletet is szervezi, Washington inkább korlátoz és részesedést szerez (FAA–Air Space Intelligence)."
+  },
+  {
+   "title": "Bőséges, de válogatós tőke",
+   "body": "183 új amerikai unikornis és milliárdos magvető körök mellett nő az „AI-temető”, Hongkongban a chiptervezők szárnyalnak, a robotcégek halasztanak, a Tesla pedig videót mutat, nem árat. Magyar oldalon a MAFISZ angyalbefektetői adókedvezményt kér: az állami pénz mellé magántőke kellene."
+  }
+ ],
+ "opportunities": [
+  {
+   "title": "Nyugtaadat- és pénztárgép-átállási segítség kisvállalkozóknak",
+   "body": "Lejárt a türelmi idő: a papír- és gépi nyugtát adó boltoknak, szolgáltatóknak most kell rendbe tenniük az adatszolgáltatást – könyvelőknek, IT-szolgáltatóknak gyors, csomagolható szolgáltatás.",
+   "risk": "Sok a kész szoftver, a kereslet rövid életű lehet, és a NAV-gyakorlat még kialakulóban van."
+  },
+  {
+   "title": "Szolgáltatások a nyugdíjas SZÉP-kártyára és az emelt nyugdíjminimumra",
+   "body": "Új vásárlóerő jelenik meg az idősek körében: helyi vendéglátás, egészségmegőrzés, rekreáció, SZÉP-kártya-elfogadás.",
+   "risk": "2027-ben csak az összeg 25%-a érkezik, az elfogadóhelyi szabályokat ellenőrizni kell, a többletet a háztartások megtakaríthatják."
+  },
+  {
+   "title": "AI-megfelelési és adatvédelmi átvilágítás exportáló szoftvercégeknek",
+   "body": "A New York-i, kaliforniai és coloradói szabályok ma élesednek, a Codex- és Claude Desktop-ügy pedig megmutatta, hogy a beállítások sem garancia: eszközleltár, szabálytérkép, beállítás-ellenőrzés kkv-knak.",
+   "risk": "Gyorsan változó jog, szakjogász kell; az amerikai szabályok hazai ügyfeleket nem kötnek."
+  },
+  {
+   "title": "Energiatároló-telepítés és -karbantartás",
+   "body": "Az ipari kapacitás egy év alatt megsokszorozódott, a lakossági program 105 milliárdos keretű, az orosz gáz kivezetése pedig tartós keresletet ígér.",
+   "risk": "A kereslet támogatásfüggő, a program kifutásával visszaeshet; erős a verseny és az árnyomás."
+  },
+  {
+   "title": "Árkiigazítási záradék réz- és energiaárra",
+   "body": "Villanyszerelőknek, építőipari és elektronikai kkv-knak érdemes az árajánlatokba réz- és energiaár-indexálást tenni, a beszerzés egy részét előre lekötni.",
+   "risk": "Iráni enyhülés vagy vámmentességek esetén az árak visszaeshetnek, és a lekötött beszerzés drágának bizonyul."
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Péntek (jan. 1.)",
+   "what": "Újév, a tőzsdék zárva; életbe lép a 15%-os amerikai rézvám, a teljes uniós orosz LNG-tilalom, a CBAM norvég–izlandi kiterjesztése, amerikai állami AI-törvények, a nyugdíjminimum és a reklámadó; Litvánia átveszi az EU Tanácsának elnökségét; Magyar Péter újévi beszéde délben"
+  },
+  {
+   "when": "Vasárnap (jan. 3.)",
+   "what": "Irán regionális külügyminiszteri egyeztetése (Katar, Törökország, Szaúd-Arábia, Egyiptom, Pakisztán)"
+  },
+  {
+   "when": "Hétfő (jan. 4.)",
+   "what": "Végleges német és euróövezeti feldolgozóipari beszerzésimenedzser-index; a BÉT és Wall Street újra nyit"
+  },
+  {
+   "when": "Kedd (jan. 5.)",
+   "what": "Francia és német decemberi infláció; amerikai ISM feldolgozóipar (várakozás 55,0); JOLTS"
+  },
+  {
+   "when": "Szerda (jan. 6.)",
+   "what": "Euróövezeti inflációs gyorsbecslés (várakozás 3,7%); ADP; CES Las Vegas (jan. 6–9.); újabb orosz–ukrán tűzszünet (jan. 6–8.)"
+  },
+  {
+   "when": "Csütörtök (jan. 7.)",
+   "what": "Amerikai ISM szolgáltatás; várható újabb 500–500 fős fogolycsere"
+  },
+  {
+   "when": "Péntek (jan. 8.)",
+   "what": "Amerikai munkaerőpiaci jelentés (várakozás +70 ezer, munkanélküliség 4,1%)"
+  },
+  {
+   "when": "Később",
+   "what": "START Program határidő jan. 17.; Rocket Up 2027 jan. 22.; Fed-döntés jan. 26–27. (85% esély emelésre); kínai AI-törvény véleményezése jan. 29-ig"
+  }
+ ]
+}
